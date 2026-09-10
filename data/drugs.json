@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "paracetamol",
+    "name": {
+      "th": "พาราเซตามอล",
+      "en": "Paracetamol"
+    },
+    "category": "paracetamol",
+    "photo": "images/ee18c77e498c929d46.jpg",
+    "structure": "images/f84a7124537eb79fbd.png",
+    "indications": {
+      "th": "บรรเทาอาการปวดเล็กน้อยถึงปานกลาง และลดไข้",
+      "en": "Relieves mild to moderate pain and reduces fever."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: 500–1000 มก. ทุก 4–6 ชั่วโมง ไม่เกิน 4000 มก. ต่อวัน",
+      "en": "Adults: 500–1000 mg every 4–6 hours, not exceeding 4000 mg per day."
+    },
+    "sideEffects": {
+      "th": "พบได้น้อย อาจมีผื่นแพ้ คลื่นไส้ การใช้เกินขนาดเป็นพิษต่อตับ",
+      "en": "Rare; may include rash or nausea. Overdose is toxic to the liver."
+    },
+    "warnings": {
+      "th": "หลีกเลี่ยงการดื่มแอลกอฮอล์ ระวังในผู้ป่วยโรคตับ ห้ามใช้เกินขนาด",
+      "en": "Avoid alcohol. Use with caution in liver disease. Do not exceed the recommended dose."
+    },
+    "efficacy": {
+      "score": 3,
+      "th": "แก้ปวดเล็กน้อย-ปานกลางได้ดี ลดไข้ได้ดี แต่ไม่มีฤทธิ์ต้านอักเสบ โดยรวมไม่ด้อยกว่า NSAIDs ในหลายสถานการณ์ (ผ่าตัดช่องท้อง/นรีเวช, ผ่าตัดกระดูก, ปิด PDA ในทารกคลอดก่อนกำหนด) และเทียบเท่าไอบูโพรเฟนสำหรับไข้และปวดในเด็ก (พารา 15 มก./กก. ≈ ไอบูโพรเฟน 10 มก./กก.) แต่ด้อยกว่า NSAIDs ในการปวดหลังผ่าฟันและอาการปวดจากการอักเสบ การใช้ร่วมกับ NSAIDs ให้ผลแก้ปวดดีกว่าใช้พาราอย่างเดียว และลดการใช้ยากลุ่มโอปิออยด์ราว 33-46%",
+      "en": "Good for mild-moderate pain and fever; no anti-inflammatory action. Overall non-inferior to NSAIDs in many settings (abdominal/gynecological surgery, orthopedic surgery, PDA closure in preterm infants) and equivalent to ibuprofen for fever and pain in children (paracetamol 15 mg/kg ≈ ibuprofen 10 mg/kg). Inferior to NSAIDs for post-dental-surgery pain and inflammatory pain. Combining with an NSAID gives better analgesia than paracetamol alone and cuts opioid use by ~33-46%.",
+      "source": "https://docs.google.com/document/d/15G8tNLRctH4rGV1Hy7GtKI0q90lo5Ttb2HJLhR3y3Y8/edit?usp=sharing"
+    },
+    "safety": {
+      "score": 5,
+      "th": "เมื่อใช้ตามขนาด พาราเซตามอลปลอดภัยกว่ายากลุ่ม NSAID แทบทุกระบบของร่างกาย — ไม่ระคายกระเพาะ ไม่กระทบการแข็งตัวของเลือด ใช้ได้ในผู้ป่วยโรคไต หญิงตั้งครรภ์ และเด็ก จุดอ่อนเดียวที่ร้ายแรงคือ 'ตับ' เมื่อได้รับเกินขนาด ซึ่งเป็นสาเหตุอันดับหนึ่งของภาวะตับวายเฉียบพลันในสหรัฐฯ และอังกฤษ\n\n- ตับ เมื่อใช้ขนาดปกติ: ปลอดภัยดีที่ไม่เกิน 4 กรัมต่อวัน ใช้ได้แม้ในผู้ป่วยตับแข็งด้วยความระมัดระวัง ภาวะตับเสียหายจากขนาดปกติพบได้แต่น้อยมาก (ราว 0.4 รายต่อประชากรล้านคนต่อปี) และมักสัมพันธ์กับอาการแพ้ ในอาสาสมัครสุขภาพดีที่ได้ยา 4 กรัมต่อวันนาน 14 วัน พบค่าเอนไซม์ตับสูงขึ้นถึง 1 ใน 3 แต่ไม่มีใครตับวาย — คำว่า 'ค่าตับขึ้น' กับ 'ตับวาย' ไม่ใช่สิ่งเดียวกัน\n- ตับ เมื่อได้รับเกินขนาด: ขนาดที่เริ่มเป็นพิษอยู่ที่ราว 125–150 มก./กก. หรือ 10–15 กรัมในผู้ใหญ่ กลไกคือสาร NAPQI ทำลายเซลล์ตับ ร่วมกับความเสียหายของไมโทคอนเดรียและการอักเสบ ข่าวดีคือกว่า 90% ของผู้ได้รับเกินขนาดหายเป็นปกติถ้าได้ยาต้านพิษ N-acetylcysteine เร็ว (รอดชีวิตมากกว่า 80% ถ้าให้ภายใน 12 ชั่วโมง เทียบกับ 48% ถ้าไม่ได้รับ) และภาวะตับวายจากพาราเซตามอลมีโอกาสฟื้นเองสูงกว่าตับวายจากสาเหตุอื่น\n- ไต: กระทบไตน้อยมาก และเป็นยาแก้ปวดหลักที่แนะนำในผู้ป่วยโรคไตเรื้อรัง ต่างจาก NSAID ที่เสี่ยงไตวายเฉียบพลัน ในไตวายระยะท้ายควรเว้นระยะห่างระหว่างมื้อยาให้นานขึ้น\n- กระเพาะอาหารและการแข็งตัวของเลือด: ไม่ทำลายเยื่อบุกระเพาะและไม่กระทบเกล็ดเลือด จึงเหมาะกับผู้มีประวัติแผลในกระเพาะ ผู้มีภาวะเลือดออกง่าย และช่วงผ่าตัด (หลังผ่าตัดต่อมทอนซิลมีเลือดออกเพียง 0.3–0.5% เทียบกับแอสไพริน 3–4%) ข้อสังเกต: การใช้ต่อเนื่องหลายวันอาจทำให้คลื่นไส้หรือปวดท้องได้บ้าง แต่ยังน้อยกว่าไดโคลฟีแนคมาก\n- หัวใจและทางเดินหายใจ: สมาคมโรคหัวใจสหรัฐฯ แนะนำพาราเซตามอลมากกว่า NSAID ในผู้ป่วยโรคหลอดเลือดหัวใจ แต่การใช้เป็นประจำอาจทำให้ความดันโลหิตสูงขึ้นเล็กน้อย และผู้ป่วยหืดที่แพ้แอสไพรินราว 16–20% อาจมีหลอดลมตีบ (อาการมักไม่รุนแรง)\n- กลุ่มเสี่ยงที่ควรระวังเป็นพิเศษ: ผู้ที่ทุพโภชนาการหรืออ้วน ผู้กินยาสูตรผสมหลายตัวที่มีพาราเซตามอลซ้ำซ้อน ผู้ใช้ยาบางชนิด (ฟีโนบาร์บิทัล ไพรมิโดน ไอโซไนอาซิด) และการให้ยาทางหลอดเลือดในเด็กซึ่งเคยมีการให้ผิดพลาด 10 เท่าจากการสับสนหน่วย มก. กับ มล.\n- ตั้งครรภ์และให้นมบุตร: ถือว่าปลอดภัย ผ่านน้ำนมน้อยมาก และการทบทวนล่าสุด (รวมการศึกษาเปรียบเทียบพี่น้องในสวีเดน) ไม่พบความเชื่อมโยงเชิงสาเหตุกับออทิซึมหรือสมาธิสั้น\n\nหมายเหตุ: สังเคราะห์จากงานทบทวนวิชาการ 12 ฉบับ (ค.ศ. 2000–2026) หลักฐานระดับสูงสุด (meta-analysis ของ RCT) จำกัดอยู่ที่ทารกคลอดก่อนกำหนด ส่วนความปลอดภัยในผู้ใหญ่ทั่วไปอาศัยการศึกษาเชิงสังเกตเป็นหลัก",
+      "en": "At recommended doses, paracetamol is safer than NSAIDs across almost every body system — no stomach irritation, no effect on blood clotting, usable in kidney disease, pregnancy, and children. Its one serious weakness is the liver in overdose, which is the leading cause of acute liver failure in the US and UK.\n\n- Liver at normal doses: safe at up to 4 g per day, and usable even in cirrhosis with care. Liver injury from normal doses does occur but is very rare (about 0.4 cases per million people per year) and is often linked to a hypersensitivity reaction. In healthy volunteers given 4 g/day for 14 days, liver-enzyme levels rose in up to a third — but none developed liver failure. A raised enzyme level is not the same as liver failure.\n- Liver in overdose: toxicity starts at roughly 125–150 mg/kg, or 10–15 g in an adult. The mechanism is the NAPQI metabolite damaging liver cells, together with mitochondrial injury and inflammation. The good news: over 90% of people who overdose recover fully if given the antidote N-acetylcysteine early (survival over 80% if given within 12 hours, versus 48% without it), and paracetamol-induced liver failure has a higher chance of recovering on its own than liver failure from other causes.\n- Kidneys: very little kidney effect, and it is the preferred painkiller in chronic kidney disease — unlike NSAIDs, which risk acute kidney injury. In advanced kidney failure the interval between doses should be lengthened.\n- Stomach and blood clotting: it does not damage the stomach lining and does not affect platelets, making it suitable for people with a history of ulcers, bleeding tendencies, and the surgical period (post-tonsillectomy bleeding is only 0.3–0.5%, versus 3–4% for aspirin). Note: several days of continuous use may cause some nausea or stomach ache, though far less than diclofenac.\n- Heart and airways: the American Heart Association recommends paracetamol over NSAIDs in coronary artery disease, but regular use may raise blood pressure slightly, and about 16–20% of aspirin-sensitive asthmatics may get bronchospasm (usually mild).\n- Groups needing extra caution: people who are malnourished or obese, those taking several combination products that each contain paracetamol, users of certain drugs (phenobarbital, primidone, isoniazid), and intravenous dosing in children — where 10-fold errors have happened from confusing mg with ml.\n- Pregnancy and breastfeeding: considered safe, passes into breast milk only in tiny amounts, and recent reviews (including a Swedish sibling-comparison study) find no causal link with autism or ADHD.\n\nNote: synthesised from 12 review articles (2000–2026). The highest-level evidence (a meta-analysis of RCTs) is limited to preterm infants; safety in the general adult population rests mainly on observational studies."
+    },
+    "interactions": {
+      "th": "พาราเซตามอลแทบไม่มีปฏิกิริยาที่ทำให้ประสิทธิภาพลดลง — ปฏิกิริยาที่ต้องระวังเกือบทั้งหมดเป็นเรื่องการเร่งเส้นทางเปลี่ยนยาไปเป็นสาร NAPQI ซึ่งเป็นพิษต่อตับ\n\nไอโซไนอาซิด (ยารักษาวัณโรค): การศึกษาในหนูพบว่าเหนี่ยวนำเอนไซม์ CYP2E1 ทำให้ระดับยาในเลือดลดลงอย่างมีนัยสำคัญ และเพิ่มพิษต่อตับและไต (AST/ALT และ blood urea สูงกว่ากลุ่มควบคุม พร้อมพยาธิสภาพที่รุนแรงกว่า) ยังไม่ได้ยืนยันในคน จึงควรระวังเป็นพิเศษเมื่อใช้พาราเซตามอลขนาดสูงหรือต่อเนื่องนานในผู้ป่วยที่ได้ไอโซไนอาซิด\n\nแอลกอฮอล์: จังหวะการดื่มเป็นตัวชี้ขาด — ดื่มพร้อมกับพาราเซตามอลกลับ \"ยับยั้ง\" การสร้างสารพิษ (toxic metabolite ลดลงราว 72%) ส่วนผู้ดื่มสุราเรื้อรังมีการเหนี่ยวนำเอนไซม์เพียงเล็กน้อยและสั้น (~2 เท่า หายไปหลังงดเหล้า 5–10 วัน) การศึกษาแบบมีกลุ่มควบคุมในผู้ดื่มเรื้อรังช่วงหยุดเหล้าที่ได้พารา 1 ก. × 4/วัน นาน 2 วัน ไม่พบความผิดปกติของตับ/ไต อย่างไรก็ตามผู้ดื่มสุราจัดยังถือเป็นกลุ่มเสี่ยงสูงเมื่อได้รับยาเกินขนาด และต้องให้ N-acetylcysteine ตามเกณฑ์\n\nวาร์ฟาริน: การใช้พาราเซตามอลต่อเนื่องขนาดสูงอาจเพิ่มฤทธิ์ต้านการแข็งตัวของเลือด ควรติดตามค่า INR\n\nยาสูตรผสมที่มีพาราเซตามอลผสมอยู่แล้ว: เสี่ยงได้รับซ้ำซ้อนโดยไม่ตั้งใจจนเกินขนาดสะสมและเป็นพิษต่อตับ ระวังเป็นพิเศษในผู้ที่ทุพโภชนาการหรืออ้วน\n\nNSAIDs และโอปิออยด์: การใช้ร่วมกับ NSAID เป็นปฏิกิริยาเชิงบวก เสริมฤทธิ์แก้ปวดและลดการใช้โอปิออยด์ราว 33–46% โดยไม่เพิ่มผลข้างเคียงอย่างมีนัยสำคัญ แต่ไม่แนะนำให้แบบสลับเวลา (alternating) เพราะไม่มีข้อได้เปรียบและเสี่ยงให้ยาผิด\n\nข้อจำกัดของหลักฐาน: มิติปฏิกิริยาระหว่างยาของพาราเซตามอลมีหลักฐานค่อนข้างอ่อน — ยังไม่มี RCT หรือ meta-analysis ที่ออกแบบมาเพื่อศึกษาปฏิกิริยาโดยตรง ข้อมูลข้างต้นสังเคราะห์จากการทดลองในสัตว์และบทปริทัศน์\n\nแหล่งอ้างอิง (การสังเคราะห์เปรียบเทียบจาก 5 เปเปอร์): https://docs.google.com/document/d/1xPw-q-UjRPZG2T57wi3o2QFXDN3sPAdlHhs9gQJ2a_I/edit?usp=sharing",
+      "en": "Paracetamol has almost no efficacy-reducing interactions — nearly every interaction of concern comes down to accelerating its conversion to NAPQI, the hepatotoxic metabolite.\n\nIsoniazid (anti-tuberculosis drug): a rat study found it induces CYP2E1, significantly lowering blood paracetamol levels while increasing liver and kidney toxicity (higher AST/ALT and blood urea than controls, with worse histopathology). Not yet confirmed in humans, so use extra caution with high-dose or prolonged paracetamol in patients on isoniazid.\n\nAlcohol: timing is decisive — taken together with paracetamol, ethanol actually \"inhibits\" toxic activation (toxic metabolite down ~72%). Chronic drinkers show only mild, short-lived enzyme induction (~2-fold, gone 5–10 days after stopping). A controlled study in chronic drinkers during withdrawal given paracetamol 1 g × 4/day for 2 days found no liver or renal abnormality. Even so, heavy drinkers remain a high-risk group in overdose and should receive N-acetylcysteine per protocol.\n\nWarfarin: prolonged high-dose paracetamol may enhance the anticoagulant effect; monitor INR.\n\nCombination products already containing paracetamol: risk of unintentional double-dosing leading to cumulative overdose and liver toxicity; especially watch in malnourished or obese patients.\n\nNSAIDs and opioids: combining with an NSAID is a beneficial interaction — additive analgesia and ~33–46% opioid sparing without a significant rise in adverse events. Alternating the two on a schedule is not recommended (no advantage, higher dosing-error risk).\n\nEvidence limitations: the drug-interaction evidence for paracetamol is relatively weak — no RCT or meta-analysis was designed to study interactions directly. The above is synthesised from an animal study and review articles.\n\nSource (comparative synthesis of 5 papers): https://docs.google.com/document/d/1xPw-q-UjRPZG2T57wi3o2QFXDN3sPAdlHhs9gQJ2a_I/edit?usp=sharing",
+      "list": [
+        {
+          "with": {
+            "th": "แอลกอฮอล์",
+            "en": "Alcohol"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ดื่มพร้อมกับยาไม่ได้เพิ่มพิษ (กลับช่วยลดสารพิษที่ทำร้ายตับด้วยซ้ำ) แต่คนที่ดื่มหนักเป็นประจำ หากกินยาเกินขนาดจะเสี่ยงตับเสียหายมากกว่าคนทั่วไป การใช้ยาตามขนาดปกติถือว่าปลอดภัย",
+            "en": "Drinking at the same time as the dose does not increase toxicity (it may even lower the liver-damaging metabolite). But heavy regular drinkers who overdose face a higher risk of liver damage. Normal-dose use is considered safe."
+          },
+          "evidence": {
+            "th": "หลักฐานในคน (ระดับปานกลาง)",
+            "en": "Human evidence (moderate)"
+          },
+          "detail": {
+            "th": "แอลกอฮอล์เฉียบพลันยับยั้ง oxidative metabolism ทำให้ toxic metabolite ลดลงราว 72% การดื่มเรื้อรังเหนี่ยวนำ CYP2E1 เพียง ~2 เท่าและสั้น (หายใน 5–10 วันหลังงดเหล้า) การศึกษาแบบมีกลุ่มควบคุมในผู้ดื่มเรื้อรัง 60 รายช่วงหยุดเหล้า ได้พารา 1 ก. × 4/วัน 2 วัน ไม่พบความผิดปกติของตับ/ไต อย่างไรก็ตามผู้ดื่มสุราจัดที่ได้รับยาเกินขนาดยังถือเป็นกลุ่มเสี่ยงสูงและต้องได้ N-acetylcysteine ตามเกณฑ์",
+            "en": "Acute ethanol inhibits oxidative metabolism, cutting the toxic metabolite by ~72%. Chronic drinking induces CYP2E1 only ~2-fold and briefly (gone 5–10 days after stopping). A controlled study of 60 chronic drinkers during withdrawal given paracetamol 1 g × 4/day for 2 days found no liver or renal abnormality. Even so, heavy drinkers who overdose remain high-risk and should receive N-acetylcysteine per protocol."
+          }
+        },
+        {
+          "with": {
+            "th": "ไอโซไนอาซิด (ยารักษาวัณโรค)",
+            "en": "Isoniazid (tuberculosis drug)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "การศึกษาในหนูพบว่าใช้ร่วมกันอาจเพิ่มภาระต่อตับและไต ยังไม่มีการยืนยันในคน ถ้าคุณกำลังรักษาวัณโรค ควรใช้พาราเซตามอลเท่าที่จำเป็นและไม่เกินขนาด",
+            "en": "A rat study suggests combined use may add strain on the liver and kidneys. Not yet confirmed in humans. If you are being treated for tuberculosis, use paracetamol only as needed and never above the recommended dose."
+          },
+          "evidence": {
+            "th": "ทดลองในหนู (ยังไม่ยืนยันในคน)",
+            "en": "Animal study (not confirmed in humans)"
+          },
+          "detail": {
+            "th": "ในหนู Wistar ที่ได้ยา 60 วัน ไอโซไนอาซิดเหนี่ยวนำ CYP2E1 ทำให้ระดับยาในเลือดลดลงอย่างมีนัยสำคัญ และค่า AST/ALT กับ blood urea สูงกว่ากลุ่มควบคุม พร้อมพยาธิสภาพของตับที่รุนแรงกว่า ผู้วิจัยระบุเองว่าต้องยืนยันด้วยการศึกษาทางคลินิกต่อไป",
+            "en": "In Wistar rats dosed for 60 days, isoniazid induced CYP2E1, significantly lowering blood drug levels while AST/ALT and blood urea rose above controls, with worse liver histopathology. The authors state clinical studies are still needed to confirm this."
+          }
+        },
+        {
+          "with": {
+            "th": "วาร์ฟาริน (ยาต้านการแข็งตัวของเลือด)",
+            "en": "Warfarin (blood thinner)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "กินยานี้ขนาดสูงติดต่อกันหลายวันอาจทำให้เลือดออกง่ายขึ้น กินเป็นครั้งคราวตามขนาดปกติมักไม่เป็นไร ถ้าต้องกินประจำควรแจ้งแพทย์เพื่อติดตามค่าการแข็งตัวของเลือด (INR)",
+            "en": "Taking high doses for several days in a row can make bleeding more likely. Occasional normal-dose use is usually fine; if you need it regularly, tell your doctor so your clotting level (INR) can be monitored."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาสูตรผสมที่มีพาราเซตามอลอยู่แล้ว",
+            "en": "Combination cold & flu products"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ยาแก้หวัดและแก้ปวดหลายสูตรมีพาราเซตามอลผสมอยู่ ถ้ากินหลายอย่างพร้อมกันอาจได้รับเกินขนาดโดยไม่รู้ตัว อ่านฉลากทุกครั้งและรวมปริมาณทั้งวันไม่ให้เกิน 4,000 มก.",
+            "en": "Many cold and pain products already contain paracetamol. Taking several at once can push you over the limit without realising. Read every label and keep the daily total under 4,000 mg."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาแก้อักเสบกลุ่ม NSAID (เช่น ไอบูโพรเฟน)",
+            "en": "NSAIDs such as ibuprofen"
+          },
+          "level": "good",
+          "plain": {
+            "th": "ใช้ร่วมกันได้ และช่วยแก้ปวดได้ดีกว่าการใช้อย่างใดอย่างหนึ่งเพียงตัวเดียว มักใช้หลังผ่าตัดเพื่อลดการใช้ยากลุ่มมอร์ฟีน ไม่ควรกินแบบสลับเวลาไปมาเพราะสับสนและให้ยาผิดได้ง่าย",
+            "en": "They work well together and relieve pain better than either alone. Often used after surgery to cut opioid use. Avoid alternating them on a schedule — it causes confusion and dosing errors."
+          },
+          "evidence": {
+            "th": "หลักฐานในคน (ระดับดี)",
+            "en": "Human evidence (good)"
+          },
+          "detail": {
+            "th": "ยืนยันจากหลาย RCT โดยเฉพาะหลังผ่าตัด/ตัดต่อมทอนซิล การใช้ร่วมลดการใช้โอปิออยด์ราว 33–46% โดยไม่เพิ่มผลข้างเคียงอย่างมีนัยสำคัญ",
+            "en": "Confirmed by multiple RCTs, particularly after surgery/tonsillectomy. Combined use reduces opioid consumption by ~33–46% without a significant rise in adverse events."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาแก้ปวดกลุ่มโอปิออยด์ (มอร์ฟีน)",
+            "en": "Opioids (morphine)"
+          },
+          "level": "good",
+          "plain": {
+            "th": "การเสริมพาราเซตามอลช่วยลดขนาดมอร์ฟีนที่ต้องใช้ราว 1 ใน 3 แต่ไม่ได้แปลว่าผลข้างเคียงของมอร์ฟีนจะลดลงตามสัดส่วนเสมอไป",
+            "en": "Adding paracetamol lets patients use about a third less morphine, though that does not always mean opioid side effects drop proportionally."
+          },
+          "evidence": {
+            "th": "ข้อสังเกตจากบทปริทัศน์",
+            "en": "Observation from a review"
+          }
+        }
+      ],
+      "note": {
+        "th": "หลักฐานเรื่องปฏิกิริยาระหว่างยาของพาราเซตามอลยังค่อนข้างจำกัด — ยังไม่มี RCT หรือ meta-analysis ที่ออกแบบมาเพื่อศึกษาปฏิกิริยาโดยตรง ข้อมูลข้างต้นสังเคราะห์จากการทดลองในสัตว์และบทปริทัศน์",
+        "en": "The drug-interaction evidence for paracetamol is still limited — no RCT or meta-analysis was designed to study interactions directly. The above is synthesised from an animal study and review articles."
+      },
+      "source": "https://docs.google.com/document/d/1xPw-q-UjRPZG2T57wi3o2QFXDN3sPAdlHhs9gQJ2a_I/edit?usp=sharing"
+    },
+    "price": {
+      "range": {
+        "th": "1–3 บาท/เม็ด",
+        "en": "0.03–0.09 USD/tab"
+      },
+      "level": 1
+    },
+    "summary": {
+      "th": "ยาแก้ปวดลดไข้ที่ปลอดภัยที่สุดตัวหนึ่ง ใช้ได้แม้ในเด็กและหญิงตั้งครรภ์ ไม่ระคายกระเพาะ แต่ไม่ลดการอักเสบ จุดสำคัญที่สุดคือห้ามกินเกินวันละ 4,000 มก. เพราะเกินขนาดทำลายตับได้",
+      "en": "One of the safest painkillers and fever reducers — usable even in children and pregnancy, and gentle on the stomach — but it does not reduce inflammation. The key rule: never exceed 4,000 mg per day, as overdose damages the liver."
+    },
+    "properties": {
+      "th": "พาราเซตามอลออกฤทธิ์ที่ระบบประสาทส่วนกลาง (สมองและไขสันหลัง) เป็นหลัก จึงแก้ปวดและลดไข้ได้ดี แต่แทบไม่ลดการอักเสบที่เนื้อเยื่อ ต่างจากยากลุ่ม NSAID ที่ออกฤทธิ์ตรงบริเวณที่อักเสบ ที่น่าแปลกคือแม้ใช้กันมากว่า 100 ปี นักวิทยาศาสตร์ก็ยังไม่ทราบแน่ชัดว่ายานี้ออกฤทธิ์ผ่านกลไกใด\n\n- กลไกที่ยังถกเถียง: มีหลายทฤษฎีที่ยังไม่มีข้อสรุป — (1) ยาถูกเปลี่ยนในสมองเป็นสาร AM404 ที่กระตุ้นตัวรับ TRPV1 และระบบเอนโดแคนนาบินอยด์ (2) ยับยั้งเอนไซม์ COX รูปพิเศษในสมอง ทำให้สารก่อปวด/ไข้ (prostaglandin) ในระบบประสาทลดลง (3) เสริมระบบเซโรโทนินจากก้านสมองที่ช่วยกดความเจ็บปวด งานวิจัยเกือบทั้งหมดเป็นการทดลองในสัตว์ ยังไม่พิสูจน์ในคน และงานทบทวนทุกฉบับยอมรับตรงกันว่ายังไม่รู้\n- ฤทธิ์ต้านการอักเสบ: อ่อนมากหรือไม่มีเลย เป็นข้อที่งานวิจัยเห็นพ้องกันมากที่สุด จึงไม่เหมาะกับอาการปวดที่มีการอักเสบเด่น เช่น ข้ออักเสบ หรือปวดหลังถอนฟัน\n- การดูดซึมและการกระจายตัว: ละลายในไขมันดีและผ่านเข้าสมองได้เร็ว จับกับโปรตีนในเลือดต่ำจึงเกิดปฏิกิริยากับยาอื่นน้อย ดูดซึมทางปากราว 63–89% แต่ทางเหน็บทวารหนักแปรปรวนมาก (24–98%) ทำให้คาดเดาผลได้ยาก\n- ขนาดยาและช่วงปลอดภัย: ผู้ใหญ่น้ำหนักเกิน 50 กก. สูงสุด 1 กรัม วันละ 4 ครั้ง (ไม่เกิน 4 กรัม/วัน) เด็กคำนวณตามน้ำหนักราว 15 มก./กก. ช่วงระหว่างขนาดที่ได้ผลกับขนาดที่เป็นพิษแคบกว่ายาแก้ปวดทั่วไป จึงต้องระวังการได้รับซ้ำซ้อน สาร NAPQI คือตัวการที่ทำลายตับเมื่อได้รับเกินขนาด\n- การลดอุณหภูมิ: ในขนาดสูง ยานี้ลดอุณหภูมิร่างกายได้จริง (ในคนราว 0.4°C) ไม่ใช่แค่ลดไข้ ต่างจาก NSAID และยากลุ่ม COX-2 ที่ไม่ลดอุณหภูมิพื้นฐาน\n\nหมายเหตุ: สังเคราะห์จากงานทบทวนวิชาการ 8 ฉบับ (ค.ศ. 2000–2026) หลักฐานเรื่องกลไกเกือบทั้งหมดมาจากการทดลองในสัตว์และหลอดทดลอง จึงยังใช้เป็นข้อเท็จจริงทางคลินิกไม่ได้",
+      "en": "Paracetamol acts mainly on the central nervous system (brain and spinal cord), which is why it relieves pain and lowers fever well but barely reduces tissue inflammation — unlike NSAIDs, which act at the site of inflammation itself. Remarkably, after more than 100 years of use, scientists still do not know exactly how it works.\n\n- The mechanism is still debated: several unsettled theories exist — (1) the drug is converted in the brain to a substance called AM404 that activates TRPV1 receptors and the endocannabinoid system; (2) it blocks a special form of the COX enzyme in the brain, lowering the pain/fever chemical (prostaglandin) in the nervous system; (3) it boosts the pain-suppressing serotonin pathway from the brainstem. Almost all of this evidence is from animal studies, none proven in humans, and every review agrees the answer is still unknown.\n- Anti-inflammatory action: very weak or absent — the point studies agree on most. It is a poor choice for pain where inflammation dominates, such as arthritis or post-dental-extraction pain.\n- Absorption and distribution: fat-soluble and crosses into the brain quickly; low blood-protein binding, so it has few drug interactions. Oral absorption is about 63–89%, but the rectal route varies widely (24–98%), making its effect hard to predict.\n- Dosing and safety margin: adults over 50 kg, up to 1 g four times a day (max 4 g/day); children are dosed by weight at about 15 mg/kg. The gap between the effective dose and the toxic dose is narrower than for most painkillers, so accidental double-dosing must be avoided. The metabolite NAPQI is what damages the liver in overdose.\n- Temperature lowering: at high doses it genuinely lowers body temperature (about 0.4°C in humans), not just fever — unlike NSAIDs and COX-2 drugs, which do not lower baseline temperature.\n\nNote: synthesised from 8 review articles (2000–2026). Almost all mechanistic evidence comes from animal and test-tube studies, so it cannot yet be treated as established clinical fact."
+    },
+    "references": [
+      {
+        "cite": "Katsaras DN, et al. Comparative safety and efficacy of paracetamol versus NSAIDs in neonates with patent ductus arteriosus: a systematic review and meta-analysis of RCTs. Br J Clin Pharmacol. 2022;88(7):3078–3100.",
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.15291"
+      },
+      {
+        "cite": "Milani GP, et al. Efficacy and safety of paracetamol and NSAIDs for fever and pain management in children with chronic diseases: a narrative review. Children. 2026;13:71.",
+        "url": "https://www.mdpi.com/2227-9067/13/1/71"
+      },
+      {
+        "cite": "Hyllested M, et al. Comparative effect of paracetamol, NSAIDs or their combination in postoperative pain management: a qualitative review. Br J Anaesth. 2002;88(2):199–214.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11878654/"
+      },
+      {
+        "cite": "Prescott LF. Paracetamol, alcohol and the liver. Br J Clin Pharmacol. 2000;49(4):291–301.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4753969/"
+      },
+      {
+        "cite": "Dahiya N, et al. A study of paracetamol and isoniazid drug interaction. Int J Basic Clin Pharmacol. 2014;3(5):807–811.",
+        "url": "https://www.ijbcp.com/index.php/ijbcp/article/view/1103"
+      },
+      {
+        "cite": "Mallet C, Desmeules J, Pegahi R, Eschalier A. An updated review on the metabolite (AM404)-mediated central mechanism of action of paracetamol. J Pain Res. 2023;16:1081–1094.",
+        "url": "https://www.dovepress.com/an-updated-review-on-the-metabolite-am404-mediated-central-mechanism-o-peer-reviewed-fulltext-article-JPR"
+      },
+      {
+        "cite": "Sharma CV, Mehta V. Paracetamol: mechanisms and updates. BJA Education (Contin Educ Anaesth Crit Care Pain). 2014;14(4):153–158.",
+        "url": "https://www.bjaed.org/article/S1743-1816(17)30088-4/fulltext"
+      },
+      {
+        "cite": "Ayoub SS. Paracetamol (acetaminophen): the old drug with new mechanisms of action. Temperature. 2021;8(4):351–371.",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/23328940.2021.1886392"
+      },
+      {
+        "cite": "Chun LJ, Tong MJ, Busuttil RW, Hiatt JR. Acetaminophen hepatotoxicity and acute liver failure. J Clin Gastroenterol. 2009;43(4):342–349.",
+        "url": "https://gastroliver.medicine.ufl.edu/files/2012/07/AcetaminophenReview.pdf"
+      },
+      {
+        "cite": "Liao J, et al. Acetaminophen-induced liver injury: molecular mechanism and treatments from natural products. Front Pharmacol. 2023;14:1122632.",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1122632/full"
+      },
+      {
+        "cite": "Kalsi SS, Wood DM, Waring WS, Dargan PI. Does cytochrome P450 liver isoenzyme induction increase the risk of liver toxicity after paracetamol overdose? Open Access Emerg Med. 2011;3:69–76.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3150324/"
+      },
+      {
+        "cite": "Sabaté M, et al. Paracetamol in therapeutic dosages and acute liver injury: causality assessment in a prospective case series. BMC Gastroenterol. 2011;11:80.",
+        "url": "https://upload.medbullets.com/journalclub/pubmed_central/10759684.pdf"
+      }
+    ],
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ออกฤทธิ์ที่ระบบประสาทส่วนกลาง แก้ปวดและลดไข้ได้ดี ไม่ลดการอักเสบ กลไกที่แท้จริงยังไม่มีข้อสรุปแม้ใช้มากว่า 100 ปี",
+          "en": "Acts on the central nervous system; relieves pain and fever well but not inflammation. The true mechanism is still unsettled after 100+ years of use."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "แก้ปวดเล็กน้อยถึงปานกลางและลดไข้ได้ดี เทียบเท่า NSAIDs ในหลายสถานการณ์ แต่ด้อยกว่าเมื่อความปวดมีการอักเสบเด่น",
+          "en": "Good for mild-to-moderate pain and fever; non-inferior to NSAIDs in many settings, but weaker when pain is inflammatory."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยสูงเมื่อใช้ตามขนาด ไม่ระคายกระเพาะ ใช้ได้ในเด็ก หญิงตั้งครรภ์ และโรคไต จุดอ่อนเดียวคือตับเมื่อได้รับเกินขนาด",
+          "en": "Very safe at recommended doses — no stomach irritation, usable in children, pregnancy and kidney disease. Its one weakness is the liver in overdose."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ปฏิกิริยาน้อย ที่ต้องระวัง: แอลกอฮอล์ (ตามจังหวะการดื่ม), วาร์ฟาริน, ไอโซไนอาซิด และยาสูตรผสมที่มีพาราเซตามอลซ้ำซ้อน ใช้ร่วมกับ NSAID ได้",
+          "en": "Few interactions. Watch: alcohol (timing-dependent), warfarin, isoniazid, and combination products that double up on paracetamol. Safe to combine with an NSAID."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ตัวเลือกแรกสำหรับไข้และปวดทั่วไป โดยเฉพาะผู้ที่เสี่ยงโรคกระเพาะ โรคไต ภาวะเลือดออก หญิงตั้งครรภ์ และเด็ก",
+          "en": "First choice for fever and general pain, especially in people at risk of stomach, kidney or bleeding problems, in pregnancy, and in children."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ibuprofen",
+    "name": {
+      "th": "ไอบูโพรเฟน",
+      "en": "Ibuprofen"
+    },
+    "category": "nsaids",
+    "photo": "images/814df91b65d9f1d260.jpg",
+    "structure": "images/b2af809f07293a6ae0.png",
+    "indications": {
+      "th": "บรรเทาอาการปวด ลดไข้ และลดการอักเสบ เช่น ปวดกล้ามเนื้อ ปวดข้อ ปวดประจำเดือน",
+      "en": "Relieves pain, reduces fever, and treats inflammation such as muscle pain, joint pain, and menstrual cramps."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: 200–400 มก. ทุก 4–6 ชั่วโมง ไม่เกิน 1200 มก. ต่อวัน (ซื้อเอง) หรือไม่เกิน 2400 มก. ต่อวัน (ตามแพทย์สั่ง)",
+      "en": "Adults: 200–400 mg every 4–6 hours, max 1200 mg/day (OTC) or 2400 mg/day (prescription)."
+    },
+    "sideEffects": {
+      "th": "ระคายเคืองทางเดินอาหาร คลื่นไส้ ปวดท้อง เสี่ยงแผลในกระเพาะ อาจมีบวม",
+      "en": "GI irritation, nausea, stomach pain, risk of ulcers, possible fluid retention."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่แพ้ NSAIDs ระวังในผู้ป่วยโรคไต โรคหัวใจ แผลในกระเพาะอาหาร ควรรับประทานพร้อมอาหาร",
+      "en": "Contraindicated in NSAID allergy. Use with caution in kidney disease, heart disease, or peptic ulcers. Take with food."
+    },
+    "efficacy": {
+      "score": 4,
+      "th": "ไอบูโพรเฟนเป็นยากลุ่ม NSAID ที่ 'สมดุลที่สุด' ไม่ใช่แรงที่สุด — ได้อันดับต้นๆ ทั้งด้านประสิทธิภาพและความปลอดภัยพร้อมกัน เด่นในอาการปวดที่มีการอักเสบ เช่น ปวดประจำเดือนและปวดหลังถอนฟัน และเทียบเท่าพาราเซตามอลในการลดไข้และปวดทั่วไป\n\n- ปวดหลังผ่าตัดและทำหัตถการ: จากการทบทวน RCT 41 ฉบับ ต้องให้ยาเพียงราว 2.7 คนจึงมีผู้หายปวดเพิ่มขึ้น 1 คน (ดีกว่าพาราเซตามอลที่ราว 4.6 คน) และเหนือกว่าอย่างชัดเจนในการผ่าตัดในช่องปาก\n- ปวดประจำเดือนปฐมภูมิ: การวิเคราะห์เครือข่ายจาก RCT 35 ฉบับ (4,383 คน) จัดไอบูโพรเฟนเป็นยาที่ซื้อได้เองที่ 'เหมาะสมที่สุด' เพราะได้อันดับ 2 พร้อมกันทั้งด้านได้ผล (OR ราว 10 เท่าของยาหลอก) และด้านความปลอดภัย ขนาด 200–400 มก. ทุก 4–6 ชั่วโมง (ไม่เกิน 1,200 มก./วัน)\n- ลดไข้และปวดทั่วไปในเด็ก: ขนาด 10 มก./กก. ได้ผลเทียบเท่าพาราเซตามอล 15 มก./กก. แต่ให้ฤทธิ์ต้านการอักเสบที่พาราเซตามอลไม่มี\n- ถอนฟันน้ำนมในเด็ก (RCT แบบปิดสามทาง): เป็นยาเดียวที่ลดความเจ็บขณะฉีดยาชาได้อย่างมีนัยสำคัญ และลดปวดหลังถอนฟันได้ดีกว่าทั้งพาราเซตามอลและยาหลอก (ช่วง 1–2 ชั่วโมงแรกยังไม่ต่างกันเพราะยาชายังไม่หมดฤทธิ์)\n- ปิดหลอดเลือด PDA ในทารกคลอดก่อนกำหนด: ได้ผลเทียบเท่าพาราเซตามอลและอินโดเมทาซิน (หลักฐานระดับสูง) มีเพียงกลุ่มย่อยทารกน้ำหนักต่ำกว่า 1,000 กรัม ที่ 1 การศึกษาชี้ว่าไอบูโพรเฟนดีกว่า\n- เทียบกับยาตัวอื่น: ไดโคลฟีแนคอาจได้ผลมากกว่าเล็กน้อยแต่ไม่ถึงขั้นชี้ขาด และความปลอดภัยแย่กว่ามาก ('ดาบสองคม') ส่วนแอสไพรินในปวดประจำเดือนแทบไม่ต่างจากยาหลอก จึงถือว่าไอบูโพรเฟนสมดุลที่สุด\n- ใช้ร่วมกับพาราเซตามอล: ได้ผลแก้ปวดดีกว่าการใช้อย่างใดอย่างหนึ่งเพียงตัวเดียว โดยไม่เพิ่มผลข้างเคียงอย่างมีนัยสำคัญ และช่วยลดการใช้ยากลุ่มโอปิออยด์ราว 33–46%\n\nหมายเหตุ: มิติประสิทธิภาพมีหลักฐานแข็งแรง — network meta-analysis 35 RCT, meta-analysis 20 RCT และการทบทวน RCT 41 ฉบับ เอกสารหลักระบุว่าไม่มีผลประโยชน์ทับซ้อน สังเคราะห์จาก 14 เปเปอร์ (ค.ศ. 2002–2026)",
+      "en": "Ibuprofen is the 'best-balanced' NSAID rather than the strongest — it ranks near the top for effectiveness and safety at the same time. It stands out for inflammatory pain such as menstrual cramps and post-dental-extraction pain, and matches paracetamol for fever and general pain.\n\n- Post-surgical and procedural pain: across a review of 41 RCTs, only about 2.7 people need treatment for one extra person to get pain relief (better than paracetamol at about 4.6), and it is clearly superior for dental surgery.\n- Primary menstrual pain: a network meta-analysis of 35 RCTs (4,383 women) rates ibuprofen the 'optimal' over-the-counter choice because it ranks second on both effectiveness (about 10x the odds of placebo) and safety. Dose 200–400 mg every 4–6 hours (max 1,200 mg/day).\n- Fever and general pain in children: 10 mg/kg works as well as paracetamol 15 mg/kg, while adding the anti-inflammatory action paracetamol lacks.\n- Primary-molar extraction in children (triple-blind RCT): the only drug that significantly reduced pain during the anaesthetic injection, and it beat both paracetamol and placebo for post-extraction pain (the first 1–2 hours showed no difference because the local anaesthetic was still working).\n- Closing the PDA in preterm infants: as effective as paracetamol and indomethacin (high-quality evidence); only in the under-1,000 g subgroup did one study favour ibuprofen.\n- Versus other drugs: diclofenac may be slightly more effective but not decisively, and its safety is much worse (a 'double-edged sword'); aspirin for menstrual pain is barely better than placebo — so ibuprofen is the best-balanced option.\n- Combined with paracetamol: relieves pain better than either drug alone without a significant rise in side effects, and cuts opioid use by about 33–46%.\n\nNote: the efficacy evidence is strong — a network meta-analysis of 35 RCTs, a meta-analysis of 20 RCTs, and a review of 41 RCTs; the key papers declare no conflicts of interest. Synthesised from 14 papers (2002–2026)."
+    },
+    "safety": {
+      "score": 3,
+      "th": "เมื่อใช้ตามขนาด ไอบูโพรเฟนเป็นยากลุ่ม NSAID ที่ปลอดภัยต่อกระเพาะที่สุดในบรรดายาที่ไม่เลือกออกฤทธิ์ และเมื่อได้รับเกินขนาดก็อันตรายน้อยกว่าพาราเซตามอลและแอสไพรินมาก จุดที่ต้องระวังที่สุดคือการใช้ในเด็กที่ขาดน้ำ (เสี่ยงไตวาย) ผู้สูงอายุที่เสี่ยงเลือดออกในทางเดินอาหาร และผู้ที่กินแอสไพรินป้องกันหัวใจ\n\n- ทางเดินอาหาร: จากการทบทวนแบบ meta-analysis ไอบูโพรเฟนเสี่ยงเลือดออกในทางเดินอาหารต่ำที่สุดในกลุ่ม NSAID ที่ไม่เลือกออกฤทธิ์ (ราว 2 เท่าของยาหลอก) แต่ยังมีความเสี่ยง — เทียบสเปกตรัม: celecoxib ~1.2 < ไอบูโพรเฟน ~2.3 < diclofenac ~3.4 < naproxen ~4.3 < ketorolac ~20 เท่า เลือดออกเกิดได้แม้ใช้สั้น ๆ (เฉลี่ย 4 วัน) จึงไม่ควรกินตอนท้องว่าง และผู้เสี่ยงสูงควรได้ยาปกป้องกระเพาะ\n- ไต: ในคนปกติกระทบไตน้อยมาก (การศึกษาในเด็กกว่า 83,000 คนไม่พบไตวาย) แต่ในภาวะขาดน้ำ (ท้องเสีย อาเจียน) โดยเฉพาะเด็กอายุต่ำกว่า 6 เดือน เพิ่มความเสี่ยงไตวายเฉียบพลันชัดเจน (ราว 2.5 เท่า) และอาจลุกลามเป็นโรคไตเรื้อรัง 'ภาวะขาดน้ำ' คือตัวกระตุ้นหลัก\n- หัวใจและความดัน: ทำให้ความดันโลหิตสูงขึ้น (ตัวบนเฉลี่ย +9 มม.ปรอท) และลดฤทธิ์ยาลดความดัน การใช้ขนาดสูง (ตั้งแต่ 1,800 มก./วันขึ้นไป) ต่อเนื่องสัมพันธ์กับโรคหลอดเลือดหัวใจรุนแรงเพิ่ม 27% ส่วนการใช้ขนาดซื้อเองระยะสั้นความเสี่ยงต่ำมาก\n- ทางเดินหายใจและภูมิแพ้: ความเสี่ยงกระตุ้นหอบหืดต่ำกว่าที่เชื่อกัน (2 RCT พบหลอดลมตีบเพียงราว 2%) ใช้ในเด็กหอบที่มีไข้ได้ ยกเว้นผู้ที่แพ้ NSAID ชัดเจนหรือหอบรุนแรงที่คุมไม่ได้\n- การติดเชื้อ: ยังไม่มีข้อสรุปว่าไอบูโพรเฟนทำให้อีสุกอีใสหรือการติดเชื้อรุนแรงขึ้นจริงหรือไม่ (อาจเป็นเพราะเด็กป่วยหนักได้ยาลดไข้มากกว่า) แต่แนวทางส่วนใหญ่แนะนำเลี่ยงในอีสุกอีใสไว้ก่อน และไม่พบสัญญาณของกลุ่มอาการ Reye\n- การได้รับเกินขนาดและตับ: ในผู้ใหญ่เป็นอันตรายถึงชีวิตเพียงราว 1.6% (พาราเซตามอล ~5.6%, แอสไพริน ~5.9%) พิษต่อตับพบน้อยมาก แต่เด็กที่ได้รับเกิน 400 มก./กก. เสี่ยงชัก หยุดหายใจ และไต/ตับทำงานผิดปกติ\n- ควรเลี่ยงหรือระวังสูงสุด: เด็กขาดน้ำ, ทารกและเด็กเล็กต่ำกว่า 6 เดือน, ผู้กินแอสไพรินป้องกันหัวใจ, ผู้ป่วยความดันที่ใช้ ACEi/beta-blocker/ยาขับปัสสาวะ, ผู้เสี่ยงเลือดออกในทางเดินอาหารสูง, ระหว่างรักษาโรคคาวาซากิ, ตั้งครรภ์ไตรมาสสุดท้าย, ภาวะเลือดออกผิดปกติและช่วงผ่าตัด\n- ความเสี่ยงที่ป้องกันได้จริงที่สุดคือความผิดพลาดในการให้ยา (ขนาดหรือความถี่ผิด หรือสับสนหน่วย มก. กับ มล.) ไม่ใช่ตัวยาเอง ผลข้างเคียงส่วนใหญ่ในเด็กเป็นชนิดเล็กน้อยและเกิดจากการให้ยาผิด\n\nหมายเหตุ: มิตินี้มีข้อมูลมากที่สุด และมีการทบทวนแบบ meta-analysis ที่ปลอดผลประโยชน์ทับซ้อนเป็นแกน (Tawfik 2026) แต่ตัวเลขความเสี่ยงส่วนใหญ่มาจากการศึกษาเชิงสังเกตในผู้ใหญ่และผู้สูงอายุ ข้อมูลในเด็กยังจำกัด และเอกสาร 2 ฉบับได้ทุนจากผู้ผลิตยาคู่แข่ง (Advil กับ Tylenol) โดยต่างสรุปเข้าข้างผู้ให้ทุนของตน สังเคราะห์จาก 23 เปเปอร์ (ค.ศ. 1998–2026)",
+      "en": "At recommended doses, ibuprofen is the gentlest NSAID on the stomach among the non-selective ones, and in overdose it is far less dangerous than paracetamol or aspirin. The main concerns are use in dehydrated children (kidney-failure risk), older adults at risk of gastrointestinal bleeding, and people taking aspirin for heart protection.\n\n- Gastrointestinal: meta-analysis puts ibuprofen at the lowest GI-bleeding risk among non-selective NSAIDs (about twice placebo) — but the risk is still real. Spectrum: celecoxib ~1.2 < ibuprofen ~2.3 < diclofenac ~3.4 < naproxen ~4.3 < ketorolac ~20 times. Bleeding can occur even with short use (average 4 days), so it should not be taken on an empty stomach and high-risk users should get stomach protection.\n- Kidneys: very little effect in healthy people (a study of over 83,000 children found no kidney failure), but in dehydration (diarrhoea, vomiting) — especially in infants under 6 months — it clearly raises the risk of acute kidney injury (about 2.5 times) and can progress to chronic kidney disease. Dehydration is the main trigger.\n- Heart and blood pressure: raises blood pressure (systolic by about +9 mmHg on average) and weakens blood-pressure medicines. Prolonged high doses (1,800 mg/day or more) are linked to 27% more serious coronary heart disease; short-term over-the-counter use carries very low risk.\n- Airways and allergy: the asthma-trigger risk is lower than commonly believed (two RCTs found bronchospasm in only about 2%). It can be used in asthmatic children with fever, except in clear NSAID allergy or severe uncontrolled asthma.\n- Infection: it is still unsettled whether ibuprofen actually worsens chickenpox or severe infection (sicker children get more fever medicine), but most guidelines advise avoiding it in chickenpox as a precaution. No signal of Reye's syndrome has been found.\n- Overdose and liver: in adults, overdose is life-threatening in only about 1.6% (paracetamol ~5.6%, aspirin ~5.9%). Liver toxicity is very rare, but children who take over 400 mg/kg risk seizures, apnoea, and kidney/liver dysfunction.\n- Avoid or use greatest caution: dehydrated children, infants and young children under 6 months, people taking aspirin for heart protection, hypertensive patients on ACEi/beta-blocker/diuretic, people at high GI-bleeding risk, during Kawasaki disease treatment, the last trimester of pregnancy, bleeding disorders and the surgical period.\n- The most preventable risk is a dosing error (wrong dose or frequency, or confusing mg with ml), not the drug itself. Most side effects in children are mild and caused by incorrect dosing.\n\nNote: this is the most data-rich topic, anchored by a conflict-of-interest-free meta-analysis (Tawfik 2026), but most risk figures come from observational studies in adults and older people; data in children is still limited. Two documents were funded by competing manufacturers (Advil vs Tylenol) and each concluded in favour of its sponsor. Synthesised from 23 papers (1998–2026)."
+    },
+    "interactions": {
+      "th": "แอสไพริน (ลดฤทธิ์ป้องกันหัวใจ), วาร์ฟาริน (เพิ่มเลือดออก), ลิเธียม (เพิ่มระดับลิเธียม), ยาลดความดันกลุ่ม ACEi/ARB (ลดฤทธิ์ลดความดัน)",
+      "en": "Aspirin (reduces cardioprotection), Warfarin (increased bleeding), Lithium (increased levels), ACEi/ARBs (reduced BP control)",
+      "list": [
+        {
+          "with": {
+            "th": "แอสไพรินขนาดต่ำ (ป้องกันหัวใจ)",
+            "en": "Low-dose aspirin (heart protection)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ไอบูโพรเฟนไปบดบังฤทธิ์ป้องกันหัวใจของแอสไพริน และผลขึ้นกับลำดับการกิน ถ้าต้องใช้ทั้งคู่ ให้กินแอสไพรินชนิดออกฤทธิ์ทันทีก่อนไอบูโพรเฟนอย่างน้อย 30 นาที–2 ชั่วโมง หรือเลี่ยงไปใช้ยาแก้ปวดตัวอื่น (พาราเซตามอล ไดโคลฟีแนค เซเลค็อกซิบ ไม่บดบัง)",
+            "en": "Ibuprofen blunts aspirin's heart-protecting effect, and the result depends on the order you take them. If you need both, take immediate-release aspirin 30 minutes to 2 hours before ibuprofen, or switch to another painkiller (paracetamol, diclofenac and celecoxib do not blunt it)."
+          },
+          "evidence": {
+            "th": "พิสูจน์ด้วย RCT + คำเตือน FDA",
+            "en": "Proven by RCT + FDA warning"
+          },
+          "detail": {
+            "th": "การทดลอง Catella-Lawson แสดงว่าถ้ากินไอบูโพรเฟนก่อน จะบดบังการยับยั้งเกล็ดเลือดของแอสไพรินอย่างถาวร FDA ออกคำเตือนเรื่องนี้ตั้งแต่กันยายน 2006 ส่วนผลลัพธ์ระยะยาว (หัวใจวาย/เสียชีวิต) ยังขัดแย้งกัน บาง cohort พบความเสี่ยงเพิ่ม (อัตราส่วนอันตราย ~1.9) บางแหล่งไม่พบ และการใช้ไอบูโพรเฟนตั้งแต่ 1,800 มก./วันขึ้นไปสัมพันธ์กับโรคหลอดเลือดหัวใจรุนแรงเพิ่ม ~27%",
+            "en": "The Catella-Lawson trial showed that taking ibuprofen first permanently blocks aspirin's platelet inhibition. The FDA issued a warning on this in September 2006. Long-term outcomes (heart attack/death) remain conflicting — some cohorts show higher risk (hazard ratio ~1.9), others show none — and ibuprofen at 1,800 mg/day or more is linked to about 27% more serious coronary heart disease."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดความดันโลหิต (ACEi, beta-blocker, ยาขับปัสสาวะ, ARB)",
+            "en": "Blood-pressure drugs (ACEi, beta-blocker, diuretics, ARB)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ไอบูโพรเฟนทำให้ความดันโลหิตสูงขึ้น (เฉลี่ยความดันตัวบนราว +9 มม.ปรอท) และลดประสิทธิภาพยาลดความดันตามลำดับ ACEi > beta-blocker > ยาขับปัสสาวะ > ARB ส่วนยากลุ่มแคลเซียมแชนแนลบล็อกเกอร์ชนิด dihydropyridine (เช่น แอมโลดิพีน) แทบไม่ถูกกระทบ",
+            "en": "Ibuprofen raises blood pressure (systolic by roughly +9 mmHg on average) and weakens blood-pressure medicines in the order ACEi > beta-blocker > diuretic > ARB. Dihydropyridine calcium-channel blockers (such as amlodipine) are barely affected."
+          },
+          "evidence": {
+            "th": "การทบทวนอย่างเป็นระบบ",
+            "en": "Systematic review"
+          },
+          "detail": {
+            "th": "การทบทวนอย่างเป็นระบบพบว่าราว 76% ของคู่ปฏิกิริยา NSAID กับยาลดความดันจัดเป็นความเสี่ยงสูง กลไกเป็นแบบ pharmacodynamic (แข่งกันที่ prostaglandin) ผู้สูงอายุที่ไตเสื่อมและใช้ ACEi ร่วมด้วยเสี่ยงต่อโพแทสเซียมในเลือดสูง ไตเสื่อมลง และภาวะบวมน้ำ (angioedema)",
+            "en": "A systematic review found about 76% of NSAID–antihypertensive pairs are high-risk. The mechanism is pharmacodynamic (competition at prostaglandin). Older adults with reduced kidney function who also take an ACEi are at risk of high blood potassium, worsening kidney function, and angioedema."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดความดัน 'สามตัวพร้อมกัน' (ยาขับปัสสาวะ + ACEi หรือ ARB)",
+            "en": "Triple blood-pressure therapy (diuretic + ACEi or ARB)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "การใช้ไอบูโพรเฟนร่วมกับยาลดความดันสามตัวพร้อมกันเพิ่มความเสี่ยงไตวายเฉียบพลันราว 30% ความเสี่ยงเกิดจากการรวมกันของทั้งสาม ไม่ใช่จากยาตัวใดตัวเดียว จึงควรเลี่ยง NSAID ในผู้ที่ใช้สูตรนี้",
+            "en": "Taking ibuprofen alongside three blood-pressure drugs at once raises the risk of acute kidney injury by about 30%. The risk comes from the combination, not any single drug — so NSAIDs should be avoided in people on this regimen."
+          }
+        },
+        {
+          "with": {
+            "th": "วาร์ฟาริน (ยาต้านการแข็งตัวของเลือด)",
+            "en": "Warfarin (blood thinner)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มความเสี่ยงเลือดออกในทางเดินอาหาร และรบกวนการทำงานของวาร์ฟาริน (ยับยั้งเอนไซม์ CYP2C9) ข้อควรรู้: การเปลี่ยนไปใช้พาราเซตามอลแทนก็ไม่ได้ปลอดภัยกว่าเสมอไป เพราะพาราเซตามอลก็เพิ่มค่า INR ได้แม้ใช้ระยะสั้น",
+            "en": "Raises the risk of gastrointestinal bleeding and interferes with warfarin (it inhibits the CYP2C9 enzyme). Note: switching to paracetamol is not always safer — paracetamol can also raise the INR, even with short-term use."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาต้านซึมเศร้ากลุ่ม SSRI",
+            "en": "SSRI antidepressants"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันเพิ่มความเสี่ยงเลือดออกแบบ 'ทวีคูณ' ไม่ใช่แค่บวกกัน (เสี่ยงราว 15 เท่าเมื่อใช้ร่วม) และยิ่งสูงขึ้นอีกมากถ้ามีแอสไพรินร่วมด้วย",
+            "en": "Using them together multiplies the bleeding risk rather than just adding to it (about 15 times higher when combined), and it rises much further if aspirin is also involved."
+          },
+          "evidence": {
+            "th": "การศึกษาเชิงสังเกต",
+            "en": "Observational studies"
+          }
+        },
+        {
+          "with": {
+            "th": "แอลกอฮอล์",
+            "en": "Alcohol"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ผู้ที่ดื่มสุราสม่ำเสมอ การใช้ไอบูโพรเฟนร่วมด้วยเพิ่มความเสี่ยงเลือดออกในทางเดินอาหารราว 2.7 เท่า",
+            "en": "In people who drink regularly, taking ibuprofen as well raises the risk of gastrointestinal bleeding by about 2.7 times."
+          }
+        },
+        {
+          "with": {
+            "th": "ลิเธียม และเมโทเทร็กเซตขนาดสูง",
+            "en": "Lithium and high-dose methotrexate"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ไอบูโพรเฟนทำให้ระดับลิเธียมและเมโทเทร็กเซตในเลือดสูงขึ้นจนอาจเป็นพิษ ควรปรึกษาแพทย์ก่อนใช้ร่วมกัน",
+            "en": "Ibuprofen raises blood levels of lithium and methotrexate toward toxic ranges. Check with a doctor before combining."
+          }
+        },
+        {
+          "with": {
+            "th": "พาราเซตามอล",
+            "en": "Paracetamol"
+          },
+          "level": "good",
+          "plain": {
+            "th": "ใช้ร่วมกันได้ และแก้ปวดได้ดีกว่าการใช้อย่างใดอย่างหนึ่งเพียงตัวเดียว (เป็นการเสริมแบบบวกกัน) โดยไม่เพิ่มผลข้างเคียงอย่างมีนัยสำคัญ แต่ไม่ควรกินสลับเวลากันไปมาเพราะสับสนง่าย",
+            "en": "They can be used together and relieve pain better than either alone (an additive effect) without a significant rise in side effects. Avoid alternating them on a schedule, as it causes confusion."
+          },
+          "evidence": {
+            "th": "การทบทวน RCT",
+            "en": "RCT reviews"
+          }
+        }
+      ],
+      "note": {
+        "th": "แหล่งข้อมูลหลักด้านปฏิกิริยา 3 ฉบับ — ฉบับที่ไม่มีผลประโยชน์ทับซ้อนคือการทบทวนอย่างเป็นระบบของ Villa และคณะ (2014) ส่วนอีก 2 ฉบับมีความเชื่อมโยงกับบริษัทยา ผลลัพธ์ทางคลินิกระยะยาวของคู่ ไอบูโพรเฟน + แอสไพริน ยังไม่มีข้อสรุปที่ชัดเจน",
+        "en": "Three main interaction sources — the conflict-of-interest-free one is the systematic review by Villa et al. (2014); the other two have ties to pharmaceutical companies. The long-term clinical outcome of the ibuprofen + aspirin combination remains unsettled."
+      }
+    },
+    "price": {
+      "range": {
+        "th": "2–5 บาท/เม็ด",
+        "en": "0.06–0.15 USD/tab"
+      },
+      "level": 2
+    },
+    "summary": {
+      "th": "ยากลุ่ม NSAID ที่แก้ปวด ลดไข้ และลดการอักเสบ ออกฤทธิ์เร็ว ควรกินพร้อมอาหาร ระวังในคนเป็นโรคกระเพาะ โรคไต หรือโรคหัวใจ",
+      "en": "An NSAID that relieves pain, lowers fever, and reduces inflammation. It works quickly and should be taken with food. Use caution if you have stomach, kidney, or heart disease."
+    },
+    "references": [
+      {
+        "cite": "Katsaras DN, et al. Comparative safety and efficacy of paracetamol versus NSAIDs in neonates with patent ductus arteriosus: a systematic review and meta-analysis of RCTs. Br J Clin Pharmacol. 2022;88(7):3078–3100.",
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.15291"
+      },
+      {
+        "cite": "Milani GP, et al. Efficacy and safety of paracetamol and NSAIDs for fever and pain management in children with chronic diseases: a narrative review. Children. 2026;13:71.",
+        "url": "https://www.mdpi.com/2227-9067/13/1/71"
+      },
+      {
+        "cite": "Hyllested M, et al. Comparative effect of paracetamol, NSAIDs or their combination in postoperative pain management: a qualitative review. Br J Anaesth. 2002;88(2):199–214.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11878654/"
+      },
+      {
+        "cite": "Mallet C, Desmeules J, Pegahi R, Eschalier A. An updated review on the metabolite (AM404)-mediated central mechanism of action of paracetamol. J Pain Res. 2023;16:1081–1094.",
+        "url": "https://www.dovepress.com/an-updated-review-on-the-metabolite-am404-mediated-central-mechanism-o-peer-reviewed-fulltext-article-JPR"
+      },
+      {
+        "cite": "Sharma CV, Mehta V. Paracetamol: mechanisms and updates. BJA Education. 2014;14(4):153–158.",
+        "url": "https://www.bjaed.org/article/S1743-1816(17)30088-4/fulltext"
+      },
+      {
+        "cite": "Ayoub SS. Paracetamol (acetaminophen): the old drug with new mechanisms of action. Temperature. 2021;8(4):351–371.",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/23328940.2021.1886392"
+      },
+      {
+        "cite": "Raslan N, Zouzou T. Comparison of preemptive ibuprofen, acetaminophen, and placebo administration in reducing post-operative pain in primary molar extraction: a triple-blind randomized controlled trial. Clin Exp Dent Res. 2021;7(6):1045–1052.",
+        "url": "https://doaj.org/article/6e115a46db17452ea3b36a1326bec14c"
+      },
+      {
+        "cite": "Nie W, et al. Comparative efficacy and safety of over-the-counter analgesics for primary dysmenorrhea: a network meta-analysis. Medicine (Baltimore). 2020;99(19):e19881.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32384431/"
+      },
+      {
+        "cite": "Villa J, Cano A, Franco D, et al. Clinical relevance of drug interactions between NSAIDs and antihypertensives. Aten Primaria. 2014;46(9):464–474.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24667116/"
+      },
+      {
+        "cite": "Moore N, Pollack C, Butkerait P. Adverse drug reactions and drug–drug interactions with over-the-counter NSAIDs. Ther Clin Risk Manag. 2015;11:1061–1075.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4508078/"
+      },
+      {
+        "cite": "Mackenzie IS, Coughtrie MWH, MacDonald TM, Wei L. Antiplatelet drug interactions. J Intern Med. 2010;268(6):516–529.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21073556/"
+      },
+      {
+        "cite": "Bushra R, Aslam N. An overview of clinical pharmacology of ibuprofen. Oman Med J. 2010;25(3):155–161.",
+        "url": "http://www.omjournal.org/PDF/OMJ-D-09-00160.pdf"
+      },
+      {
+        "cite": "Millecam J, et al. Developmental pharmacokinetics and safety of ibuprofen and its enantiomers in the conventional pig as a potential pediatric animal model. Front Pharmacol. 2019;10:505.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6521589/"
+      },
+      {
+        "cite": "de Martino M, Chiarugi A, Boner A, Montini G, de' Angelis GL. Working towards an appropriate use of ibuprofen in children: an evidence-based appraisal. Drugs. 2017;77(12):1295–1311.",
+        "url": "https://d-nb.info/1140960733/34"
+      },
+      {
+        "cite": "McCullough HN. Acetaminophen and ibuprofen in the management of fever and mild to moderate pain in children. Paediatr Child Health. 1998;3(4):246–250.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2851344/"
+      },
+      {
+        "cite": "Vassallo F, Martinelli M, Varcamonti L, Buono P. Adverse reactions to acetaminophen and ibuprofen in pediatric patients. Ital J Pediatr. 2025;51:295.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12570521/"
+      },
+      {
+        "cite": "Tawfik AG, et al. Comparative risk of gastrointestinal bleeding with individual NSAIDs: a systematic review and meta-analysis. Clin Pharmacol Ther. 2026;119(1):46–62.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40915652/"
+      }
+    ],
+    "properties": {
+      "th": "ไอบูโพรเฟนเป็นยากลุ่ม NSAID ที่ยับยั้งเอนไซม์ COX ทั้งชนิด 1 และ 2 ที่บริเวณบาดเจ็บหรืออักเสบโดยตรง จึงลดทั้งปวด ไข้ และการอักเสบ ต่างจากพาราเซตามอลที่ออกฤทธิ์ที่สมองและไม่ลดการอักเสบ กลไกของไอบูโพรเฟนเป็นที่เข้าใจชัดเจนกว่าพาราเซตามอลมาก\n\n- กลไก: ยับยั้ง COX แบบ 'ผันกลับได้' (ต่างจากแอสไพรินที่ยับยั้งถาวร) เอนไซม์จึงฟื้นตัวเต็มที่เมื่อยาหมดฤทธิ์ ซึ่งเป็นเหตุผลที่ผลข้างเคียงน้อยกว่า แต่ก็เป็นสาเหตุที่ไปบดบังฤทธิ์ของแอสไพรินได้ อาจมีกลไกเสริมผ่านระบบเอนโดแคนนาบินอยด์\n- ฤทธิ์ต้านการอักเสบ: ชัดเจน (ต่างจากพาราเซตามอลที่แทบไม่มี) จึงเป็นตัวเลือกแรกสำหรับปวดที่มีการอักเสบ ความแรงราว 2,400 มก./วัน เทียบเท่าแอสไพริน 4 กรัม\n- ระงับปวดและลดไข้: แก้ปวดเทียบเท่าหรือดีกว่าพาราเซตามอลเล็กน้อย (บางการศึกษาเทียบเท่ามอร์ฟีนในปวดกระดูกหักโดยผลข้างเคียงน้อยกว่า) ส่วนการลดไข้ หลักฐานว่าดีกว่าพาราเซตามอลยังไม่หนักแน่น แนวทางส่วนใหญ่จึงแนะนำพาราเซตามอลเป็นตัวเลือกแรกสำหรับไข้ในเด็ก\n- การดูดซึมและการกระจายตัว: ระดับยาสูงสุดในเลือดที่ 1–2 ชั่วโมง ครึ่งชีวิตสั้นราว 1–2 ชั่วโมง (จึงต้องกินทุก 4–8 ชั่วโมง) จับกับโปรตีนในเลือดสูงมาก (~99% จึงแย่งจับ albumin กับ bilirubin ได้) เผาผลาญผ่านเอนไซม์ CYP2C9/2C8 ขับทางปัสสาวะกว่า 90% อาหารไม่กระทบการดูดซึม และไม่สะสมเมื่อใช้ซ้ำ\n- โครงสร้างกระจกเงา: ไอบูโพรเฟนมี 2 รูป รูป S(+) เป็นตัวที่ออกฤทธิ์หลัก ร่างกายเปลี่ยนรูป R ไปเป็น S ได้ (การเปลี่ยนนี้สูงสุดในทารกแรกเกิดและลดลงตามอายุ)\n- ขนาดยา: เด็ก (ลดไข้) 5–10 มก./กก. ทุก 6 ชั่วโมง; เด็ก (แก้ปวด) 10 มก./กก. ทุก 8 ชั่วโมง โดยรวมไม่เกินราว 30–40 มก./กก./วัน แล้วแต่ข้อบ่งใช้; ผู้ใหญ่ซื้อเอง 200–400 มก. ทุก 4–6 ชั่วโมง (ไม่เกิน 1,200 มก./วัน); อนุมัติใช้ในเด็กอายุตั้งแต่ 3 เดือนขึ้นไป การได้รับเกิน 400 มก./กก. ในเด็กทำให้ชัก หยุดหายใจ และไต/ตับทำงานผิดปกติ\n- ไต: ในภาวะปกติกระทบไตน้อย แต่ในภาวะขาดน้ำ (ท้องเสีย อาเจียน) โดยเฉพาะเด็กเล็ก เพิ่มความเสี่ยงไตวายเฉียบพลันชัดเจน — 'ภาวะขาดน้ำ' คือตัวกระตุ้นหลัก\n\nหมายเหตุ: มิตินี้ปลอดจากผลประโยชน์ทับซ้อนมากที่สุด แต่ยังไม่มีการศึกษาเภสัชจลนศาสตร์ต้นฉบับในคน ค่าตัวเลขมาจากบทปริทัศน์ที่อ้างตำรา ข้อมูลปฐมภูมิเดียวเป็นการทดลองในหมู สังเคราะห์จาก 20 เปเปอร์ (ค.ศ. 2002–2026)",
+      "en": "Ibuprofen is an NSAID that blocks both COX-1 and COX-2 enzymes directly at the site of injury or inflammation, so it reduces pain, fever, and inflammation — unlike paracetamol, which acts in the brain and does not reduce inflammation. Ibuprofen's mechanism is far better understood than paracetamol's.\n\n- Mechanism: it blocks COX 'reversibly' (unlike aspirin, which blocks it permanently), so the enzyme fully recovers once the drug wears off — this is why side effects are lower, but it is also why ibuprofen can blunt aspirin's effect. There may be an added mechanism via the endocannabinoid system.\n- Anti-inflammatory action: clear (unlike paracetamol, which has almost none), making it a first choice for pain with inflammation. Roughly 2,400 mg/day is as strong as 4 g of aspirin.\n- Pain and fever relief: relieves pain as well as, or slightly better than, paracetamol (in some studies matching morphine for fracture pain with fewer side effects). For fever, the evidence that it beats paracetamol is weak, so most guidelines put paracetamol first for fever in children.\n- Absorption and distribution: blood levels peak at 1–2 hours; the half-life is short at about 1–2 hours (so it must be taken every 4–8 hours). It binds blood protein very heavily (~99%, so it competes with bilirubin for albumin), is metabolised by the CYP2C9/2C8 enzymes, and is over 90% excreted in urine. Food does not affect absorption, and it does not accumulate with repeated doses.\n- Mirror-image forms: ibuprofen has two forms; the S(+) form does most of the work. The body can convert the R form into S (this conversion is highest in newborns and decreases with age).\n- Dosing: children (fever) 5–10 mg/kg every 6 hours; children (pain) 10 mg/kg every 8 hours, keeping the total under roughly 30–40 mg/kg/day depending on the indication; adults over the counter 200–400 mg every 4–6 hours (max 1,200 mg/day); approved for children aged 3 months and older. In children, over 400 mg/kg causes seizures, apnoea, and kidney/liver dysfunction.\n- Kidneys: little effect normally, but in dehydration (diarrhoea, vomiting) — especially in young children — it clearly raises the risk of acute kidney injury; dehydration is the main trigger.\n\nNote: this is the most conflict-of-interest-free topic, but there is no original human pharmacokinetic study — the numbers come from reviews citing textbooks, and the only primary data is a study in pigs. Synthesised from 20 papers (2002–2026)."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยับยั้งเอนไซม์ COX-1/COX-2 ที่บริเวณบาดเจ็บหรืออักเสบโดยตรง ลดปวด ไข้ และการอักเสบ กลไกชัดเจน รูป S(+) เป็นตัวออกฤทธิ์หลัก",
+          "en": "Blocks the COX-1/COX-2 enzymes directly at the site of injury; reduces pain, fever and inflammation. Mechanism is clear; the S(+) form does most of the work."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "NSAID ที่สมดุลที่สุด เด่นในปวดที่มีการอักเสบ (ปวดประจำเดือน ถอนฟัน) และเทียบเท่าพาราเซตามอลในการลดไข้และปวดทั่วไป",
+          "en": "The best-balanced NSAID. Strong for inflammatory pain (menstrual cramps, dental) and equal to paracetamol for fever and general pain."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยต่อกระเพาะที่สุดในกลุ่ม NSAID ที่ไม่เลือกออกฤทธิ์ และเกินขนาดอันตรายน้อยกว่าพาราเซตามอลมาก เสี่ยงไตในเด็กที่ขาดน้ำ",
+          "en": "Gentlest on the stomach among non-selective NSAIDs, and far less dangerous than paracetamol in overdose. Kidney risk rises in dehydrated children."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ปฏิกิริยาส่วนใหญ่แบบ pharmacodynamic: บดบังฤทธิ์แอสไพรินป้องกันหัวใจ, ลดฤทธิ์ยาลดความดัน, เพิ่มเลือดออกเมื่อใช้ร่วม SSRI / วาร์ฟาริน / แอลกอฮอล์",
+          "en": "Mostly pharmacodynamic interactions: blunts aspirin's heart protection, weakens blood-pressure drugs, and increases bleeding with SSRIs, warfarin or alcohol."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เหมาะกับปวดที่มีการอักเสบ เลี่ยงในเด็กขาดน้ำ ผู้กินแอสไพรินป้องกันหัวใจ และผู้ป่วยความดัน / โรคไต / เสี่ยงเลือดออกในทางเดินอาหาร",
+          "en": "Best for inflammatory pain. Avoid in dehydrated children, people on aspirin for heart protection, and those with hypertension, kidney disease or high GI-bleeding risk."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mefenamic-acid",
+    "name": {
+      "th": "กรดเมเฟนามิก",
+      "en": "Mefenamic Acid"
+    },
+    "category": "nsaids",
+    "photo": "images/093bdb0d6a97da026e.jpg",
+    "structure": "images/89c5f1a28dc5f91e59.png",
+    "indications": {
+      "th": "บรรเทาอาการปวดเล็กน้อยถึงปานกลาง โดยเฉพาะปวดประจำเดือน ปวดฟัน ปวดศีรษะ",
+      "en": "Relieves mild to moderate pain, especially menstrual cramps, toothache, and headache."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: 500 มก. ครั้งแรก ตามด้วย 250 มก. ทุก 6 ชั่วโมง ไม่ควรใช้เกิน 7 วัน",
+      "en": "Adults: 500 mg initially, then 250 mg every 6 hours. Should not be used for more than 7 days."
+    },
+    "sideEffects": {
+      "th": "ปวดท้อง คลื่นไส้ ท้องเสีย ผื่น อาจทำให้เกิดแผลในกระเพาะได้",
+      "en": "Stomach pain, nausea, diarrhea, rash. May cause stomach ulcers."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่แพ้ NSAIDs ผู้ป่วยแผลในกระเพาะ โรคลำไส้อักเสบ ควรรับประทานหลังอาหาร",
+      "en": "Contraindicated in NSAID allergy, peptic ulcer, and inflammatory bowel disease. Take after meals."
+    },
+    "efficacy": {
+      "score": 3,
+      "th": "กรดเมเฟนามิกลดปวดประจำเดือนได้จริงเมื่อเทียบกับก่อนใช้ยา และในการเทียบตัวต่อตัวเท่าที่มี ก็ 'เสมอ' กับยาอื่น ไม่มีการศึกษาใดที่มันชนะ ทั้งนี้ฐานหลักฐานของยานี้แคบกว่ายาตัวอื่นในเว็บนี้มาก (มาจากงานวิจัยเพียง 3 ฉบับ และไม่มีฉบับใดเทียบกับยาหลอก)\n\n- ปวดประจำเดือนปฐมภูมิ: งานวิจัยแบบสุ่มปิดสองทาง (n=337) พบว่าขนาด 1,500 มก./วัน (500 มก. วันละ 3 ครั้ง) ลดปวดได้อย่างมีนัยสำคัญ ผู้ประเมินให้ผล 'ดี/พอใจ' 86% และ 'ไม่ต่างจากเมล็อกซิแคม 7.5 และ 15 มก.' — ข้อสรุปนี้น่าเชื่อถือเป็นพิเศษเพราะผลออกมาเสมอทั้งที่ทุนวิจัยมาจากผู้ผลิตเมล็อกซิแคม\n- เทียบกับไดโคลฟีแนค: งานวิจัยแบบสุ่ม (เปิดฉลาก) พบว่าลดปวดได้พอ ๆ กัน (p=0.064 ไม่ต่างกันทางสถิติ)\n- ภาวะเลือดออกมากร่วมกับปวดประจำเดือน (จากเลือดออกผิดปกติของมดลูก): งานวิจัยเดียวกันชี้ว่าไดโคลฟีแนคคุมปริมาณเลือดได้ดีกว่ากรดเมเฟนามิก แต่หลักฐานนี้อ่อน (เปิดฉลาก ผู้ป่วยออกจากการศึกษ 19% และข้อมูลเกือบทั้งหมดใช้วิธีแทนค่าย้อนหลัง)\n- ความสะดวก: ต้องกินวันละ 3 ครั้ง ซึ่งสะดวกน้อยกว่ายาที่กินวันละ 1–2 ครั้ง\n- ข้อจำกัดสำคัญ: ยานี้ไม่อยู่ในงานวิเคราะห์เครือข่ายของยาแก้ปวดประจำเดือน (35 งานวิจัย) และไม่อยู่ในงานวิเคราะห์ความเสี่ยงเลือดออกทางเดินอาหารของ NSAID 9 ตัว จึงไม่ทราบว่ามันอยู่อันดับใดเทียบกับไอบูโพรเฟน นาพรอกเซน หรือไดโคลฟีแนค\n- นอกบริบทนรีเวช: ไม่มีข้อมูลในชุดงานวิจัยนี้เลย ทั้งปวดหลังผ่าตัด ปวดฟัน ลดไข้ หรือในเด็ก\n\nหมายเหตุ: สังเคราะห์จาก 26 เปเปอร์ แต่มีเพียง 3 ฉบับ (ปี 2004–2019) ที่มีข้อมูลกรดเมเฟนามิกโดยตรง และไม่มีฉบับใดมีกลุ่มยาหลอก — จึงยังไม่มีหลักฐานในชุดนี้ที่พิสูจน์ว่ากรดเมเฟนามิกเหนือกว่ายาหลอก งานวิจัยหลัก (n=337) ได้ทุนจากผู้ผลิตยาคู่แข่ง",
+      "en": "Mefenamic acid genuinely reduces menstrual pain compared with no treatment, and in the few head-to-head trials available it ties with other drugs — no study shows it winning. Its evidence base is much narrower than the other drugs on this site (only 3 studies, none with a placebo group).\n\n- Primary menstrual pain: a double-blind randomised trial (n=337) found 1,500 mg/day (500 mg three times daily) significantly reduced pain, with an 86% 'good/satisfactory' rating and 'no difference from meloxicam 7.5 and 15 mg' — a finding that carries extra weight because it came out even though the trial was funded by the maker of meloxicam.\n- Versus diclofenac: an open-label randomised study found similar pain relief (p=0.064, not statistically different).\n- Heavy bleeding with menstrual pain (from dysfunctional uterine bleeding): the same study suggested diclofenac controlled blood loss better than mefenamic acid, but this evidence is weak (open-label, 19% dropout, and almost all data carried forward from earlier visits).\n- Convenience: it must be taken three times a day, less convenient than once- or twice-daily alternatives.\n- Key limitation: it was not included in the network meta-analysis of menstrual-pain drugs (35 trials) or in the meta-analysis of GI-bleeding risk across 9 NSAIDs, so its ranking against ibuprofen, naproxen or diclofenac is unknown.\n- Outside gynaecology: no data at all in this evidence set — nothing on post-surgical pain, dental pain, fever, or use in children.\n\nNote: synthesised from 26 papers, but only 3 (2004–2019) contain direct data on mefenamic acid, and none had a placebo arm — so nothing in this set proves mefenamic acid is better than placebo. The main trial (n=337) was funded by a competitor's manufacturer."
+    },
+    "safety": {
+      "score": 2,
+      "th": "ระคายกระเพาะค่อนข้างมาก ท้องเสียพบบ่อย จำกัดใช้ไม่เกิน 7 วัน เสี่ยงไตและเลือด",
+      "en": "Notable GI irritation. Diarrhea common. Limited to 7 days. Risks to kidneys and blood."
+    },
+    "interactions": {
+      "th": "วาร์ฟารินและยาต้านเกล็ดเลือด/SSRI (เพิ่มเลือดออก), ลิเธียม (เพิ่มระดับ ~15%), เมโทเทร็กเซต (เพิ่มพิษ), ยาลดความดัน ACEi/ARB/เบต้าบล็อกเกอร์และยาขับปัสสาวะ (ลดฤทธิ์ + กระทบไต), ดิจอกซิน, ไซโคลสปอริน, NSAID ตัวอื่น, ยาลดกรดที่มีแมกนีเซียม",
+      "en": "Warfarin and antiplatelet/SSRI drugs (more bleeding), lithium (levels up ~15%), methotrexate (more toxicity), ACEi/ARB/beta-blocker blood-pressure drugs and diuretics (reduced effect + kidney impact), digoxin, cyclosporine, other NSAIDs, and magnesium-containing antacids.",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (ยาต้านการแข็งตัวของเลือด)",
+            "en": "Warfarin (blood thinner)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "กินยานี้ขนาดสูงติดต่อกันหลายวันอาจทำให้เลือดออกง่ายขึ้น กินเป็นครั้งคราวตามขนาดปกติมักไม่เป็นไร ถ้าต้องกินประจำควรแจ้งแพทย์เพื่อติดตามค่าการแข็งตัวของเลือด (INR)",
+            "en": "Taking high doses for several days in a row can make bleeding more likely. Occasional normal-dose use is usually fine; if you need it regularly, tell your doctor so your clotting level (INR) can be monitored."
+          }
+        },
+        {
+          "with": {
+            "th": "แอสไพริน · ยาต้านเกล็ดเลือด · ยาต้านซึมเศร้ากลุ่ม SSRI/SNRI",
+            "en": "Aspirin · antiplatelet drugs · SSRI/SNRI antidepressants"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันเพิ่มโอกาสเลือดออก โดยเฉพาะในทางเดินอาหาร การใช้ร่วมกับแอสไพรินไม่ได้ช่วยให้หายปวดมากขึ้นแต่เพิ่มการระคายกระเพาะ และไม่ควรใช้แทนแอสไพรินขนาดต่ำที่กินป้องกันโรคหัวใจ",
+            "en": "Combining these raises the chance of bleeding, especially in the gut. Adding aspirin does not improve pain relief but does add stomach irritation, and this drug is not a substitute for the low-dose aspirin taken to protect the heart."
+          }
+        },
+        {
+          "with": {
+            "th": "ลิเธียม",
+            "en": "Lithium"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับลิเธียมในเลือดสูงขึ้น (เฉลี่ยราว 15%) จนอาจเป็นพิษ ควรปรึกษาแพทย์ก่อนใช้ร่วมกัน",
+            "en": "Raises blood lithium (by about 15% on average), which can reach toxic levels. Check with your doctor before combining."
+          }
+        },
+        {
+          "with": {
+            "th": "เมโทเทร็กเซต",
+            "en": "Methotrexate"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มระดับและความเป็นพิษของเมโทเทร็กเซต (กดไขกระดูก ไตเสื่อม) ไม่ควรใช้ร่วมกันโดยไม่ปรึกษาแพทย์",
+            "en": "Raises methotrexate levels and toxicity (bone-marrow suppression, kidney impairment). Do not combine without medical advice."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดความดันกลุ่ม ACEi / ARB / เบต้าบล็อกเกอร์ และยาขับปัสสาวะ",
+            "en": "Blood-pressure drugs (ACEi / ARB / beta-blockers) and diuretics"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลดประสิทธิภาพของยาลดความดัน และถ้าใช้ร่วมกันนาน โดยเฉพาะ 3 อย่างพร้อมกัน (ยาลดความดัน + ยาขับปัสสาวะ + ยานี้) อาจกระทบการทำงานของไต โดยเฉพาะในผู้สูงอายุหรือผู้ที่ขาดน้ำ",
+            "en": "Reduces how well blood-pressure medicine works. Long-term combined use — especially all three together (blood-pressure drug + diuretic + this drug) — can affect kidney function, particularly in older adults or when dehydrated."
+          }
+        },
+        {
+          "with": {
+            "th": "ดิจอกซิน (ยาโรคหัวใจ)",
+            "en": "Digoxin (heart medicine)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "อาจทำให้ระดับดิจอกซินในเลือดสูงขึ้น ควรให้แพทย์ติดตามระดับยา",
+            "en": "Can raise blood digoxin levels; your doctor should monitor the level."
+          }
+        },
+        {
+          "with": {
+            "th": "ไซโคลสปอริน",
+            "en": "Cyclosporine"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มความเสี่ยงต่อไต ควรใช้ภายใต้การดูแลของแพทย์และติดตามการทำงานของไต",
+            "en": "Increases the risk to the kidneys; use only under medical supervision with kidney-function monitoring."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาแก้ปวดกลุ่ม NSAID ตัวอื่น (เช่น ไอบูโพรเฟน ไดโคลฟีแนค)",
+            "en": "Other NSAID painkillers (e.g. ibuprofen, diclofenac)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันไม่ได้ช่วยให้หายปวดมากขึ้น แต่เพิ่มการระคายและแผลในกระเพาะ ควรเลือกใช้ตัวใดตัวหนึ่ง",
+            "en": "Taking them together does not improve pain relief but adds stomach irritation and ulcer risk. Use only one at a time."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดกรดที่มีแมกนีเซียมไฮดรอกไซด์",
+            "en": "Antacids containing magnesium hydroxide"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มการดูดซึมยานี้ให้สูงขึ้นมาก จึงไม่แนะนำให้กินพร้อมกัน",
+            "en": "Substantially increases how much of this drug is absorbed, so taking them at the same time is not recommended."
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลปฏิกิริยาระหว่างยาของกรดเมเฟนามิกในชุดหลักฐานนี้มาจากเอกสารกำกับยาเป็นหลัก (ไม่มีตัวเลขความเสี่ยงเฉพาะของยานี้) ทิศทางสอดคล้องกับ NSAID กลุ่มอื่น แต่ยังไม่ทราบว่าเสี่ยงมากหรือน้อยกว่าไอบูโพรเฟนหรือยาตัวอื่นเพียงใด สังเคราะห์จาก 4 เปเปอร์",
+        "en": "The interaction data for mefenamic acid here comes mainly from the drug's package insert (no drug-specific risk figures). The direction matches other NSAIDs, but whether its risk is higher or lower than ibuprofen or other drugs is unknown. Synthesised from 4 papers."
+      }
+    },
+    "price": {
+      "range": {
+        "th": "1–4 บาท/เม็ด",
+        "en": "0.03–0.12 USD/tab"
+      },
+      "level": 1
+    },
+    "summary": {
+      "th": "ยากลุ่ม NSAID ที่นิยมใช้กับอาการปวดประจำเดือนและปวดฟัน ควรกินหลังอาหาร และไม่ควรใช้ติดต่อกันเกิน 7 วัน",
+      "en": "An NSAID commonly used for menstrual cramps and dental pain. Take it after food and avoid using it for more than 7 days in a row."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยากลุ่ม NSAID ยับยั้ง COX ที่ส่วนปลาย ลดปวดและการอักเสบ",
+          "en": "An NSAID that blocks peripheral COX to reduce pain and inflammation."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ลดปวดประจำเดือนได้จริง และเทียบเท่าเมล็อกซิแคมและไดโคลฟีแนค แต่ไม่มีการศึกษาใดที่ชนะยาอื่น ฐานหลักฐานแคบ (3 งานวิจัย ไม่มีกลุ่มยาหลอก)",
+          "en": "Genuinely reduces menstrual pain and matches meloxicam and diclofenac, but no study shows it beating another drug; narrow evidence base (3 studies, no placebo group)."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ระคายกระเพาะเหมือน NSAID อื่น ไม่ควรใช้ติดต่อกันเกิน 7 วัน ห้ามใช้ในผู้ที่แพ้ NSAID หรือมีแผลในกระเพาะ",
+          "en": "Stomach irritation like other NSAIDs; not for use beyond 7 days in a row. Contraindicated in NSAID allergy or peptic ulcer."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "เพิ่มเลือดออกกับวาร์ฟาริน/ยาต้านเกล็ดเลือด/SSRI, เพิ่มระดับลิเธียมและดิจอกซิน, เพิ่มพิษเมโทเทร็กเซต, ลดฤทธิ์ยาลดความดันและกระทบไต, เลี่ยงใช้ร่วม NSAID ตัวอื่นและยาลดกรดที่มีแมกนีเซียม",
+          "en": "More bleeding with warfarin/antiplatelet/SSRI drugs; raises lithium and digoxin levels; increases methotrexate toxicity; blunts blood-pressure drugs and affects kidneys; avoid combining with other NSAIDs and magnesium antacids."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ใช้ระยะสั้นสำหรับปวดประจำเดือนและปวดฟัน กินหลังอาหาร เลี่ยงในโรคกระเพาะ โรคลำไส้อักเสบ และโรคไต",
+          "en": "Short-term use for menstrual and dental pain, taken after food. Avoid with stomach, inflammatory bowel or kidney disease."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "De Mello NR, Baracat EC, Tomaz G, et al. Double-blind study to evaluate efficacy and safety of meloxicam 7.5 mg and 15 mg versus mefenamic acid 1500 mg in the treatment of primary dysmenorrhea. Acta Obstet Gynecol Scand. 2004;83(7):667–673.",
+        "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/j.0001-6349.2004.00433.x"
+      },
+      {
+        "cite": "Kumar S, Tekur U, Singh B, Kumar D. Mefenamic acid and diclofenac in the treatment of menorrhagia and dysmenorrhea in dysfunctional uterine bleeding: a randomized comparative study. Int J Basic Clin Pharmacol. 2018;7(10):1905–1911.",
+        "url": "https://www.ijbcp.com/index.php/ijbcp/article/view/2805"
+      },
+      {
+        "cite": "Gomathy N, Dhanasekar KR, Trayambak D, Amirtha R. Supportive therapy for dysmenorrhea: time to look beyond mefenamic acid in primary care. J Family Med Prim Care. 2019;8(11):3487–3491.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6881953/"
+      },
+      {
+        "cite": "Daniels MJD, Rivers-Auty J, Schilling T, et al. Fenamate NSAIDs inhibit the NLRP3 inflammasome and protect against Alzheimer's disease in rodent models. Nat Commun. 2016;7:12504.",
+        "url": "https://www.nature.com/articles/ncomms12504"
+      },
+      {
+        "cite": "Khansari PS, Halliwell RF. Mechanisms underlying neuroprotection by the NSAID mefenamic acid in an experimental model of stroke. Front Neurosci. 2019;13:64.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6374636/"
+      },
+      {
+        "cite": "Salmanzadeh H, Halliwell RF. Antiseizure properties of fenamate NSAIDs determined in mature human stem-cell derived neuroglial circuits. Front Pharmacol. 2024;15:1385523.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11141243/"
+      },
+      {
+        "cite": "Liang T, Zhang Y, Wu S, Chen Q, Wang L. The role of NLRP3 inflammasome in Alzheimer's disease and potential therapeutic targets. Front Pharmacol. 2022;13:845185.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8889079/"
+      },
+      {
+        "cite": "Mefenamic acid (Ponstel) prescribing information. U.S. Food and Drug Administration; 2024.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/015034s046lbl.pdf"
+      },
+      {
+        "cite": "Mefenamic acid — professional drug information monograph. Drugs.com.",
+        "url": "https://www.drugs.com/pro/mefenamic-acid.html"
+      },
+      {
+        "cite": "Mefenamic acid (oral) — drug monograph. MedCentral.",
+        "url": "https://www.medcentral.com/drugs/monograph/11586-381028/mefenamic-acid-oral"
+      },
+      {
+        "cite": "Wang M, Zeraatkar D, Obeda M, et al. Drug–drug interactions with warfarin: a systematic review and meta-analysis. Br J Clin Pharmacol. 2021;87(11):4051–4100.",
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.14833"
+      },
+      {
+        "cite": "Villa J, Cano A, Franco D, et al. Clinical relevance of drug interactions between nonsteroidal anti-inflammatory drugs and antihypertensives. Aten Primaria. 2014;46(9):464–474.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24667116/"
+      },
+      {
+        "cite": "Moore N, Pollack C, Butkerait P. Adverse drug reactions and drug–drug interactions with over-the-counter NSAIDs. Ther Clin Risk Manag. 2015;11:1061–1075.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4508078/"
+      }
+    ]
+  },
+  {
+    "id": "diclofenac",
+    "name": {
+      "th": "ไดโคลฟีแนค",
+      "en": "Diclofenac"
+    },
+    "category": "nsaids",
+    "photo": "images/a88279e19a8f1f662a.jpg",
+    "structure": "images/0fd0c3bbed5fbf4b72.png",
+    "indications": {
+      "th": "ลดอาการปวดและอักเสบ เช่น ข้ออักเสบ ปวดหลัง ปวดข้อเข่า เก๊าท์",
+      "en": "Reduces pain and inflammation such as arthritis, back pain, knee pain, and gout."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: 25–50 มก. วันละ 2–3 ครั้ง ไม่เกิน 150 มก. ต่อวัน",
+      "en": "Adults: 25–50 mg 2–3 times daily, not exceeding 150 mg per day."
+    },
+    "sideEffects": {
+      "th": "ปวดท้อง คลื่นไส้ ท้องเสีย ปวดศีรษะ เวียนศีรษะ เสี่ยงต่อระบบหัวใจและหลอดเลือด",
+      "en": "Stomach pain, nausea, diarrhea, headache, dizziness. Increased cardiovascular risk."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่แพ้ NSAIDs ผู้ป่วยโรคหัวใจ โรคไต โรคตับรุนแรง ระวังในผู้สูงอายุ",
+      "en": "Contraindicated in NSAID allergy, heart disease, kidney disease, or severe liver disease. Use with caution in the elderly."
+    },
+    "efficacy": {
+      "score": 5,
+      "th": "ไดโคลฟีแนคเป็นยาแก้ปวดข้ออักเสบที่ได้ผลชัดเจน หลักฐานที่หนักแน่นที่สุดอยู่ในโรคข้อเข่าเสื่อม ทั้งชนิดกินและชนิดทา/แปะที่ผิว โดยชนิดทาให้ผลลดปวดใกล้เคียงชนิดกินแต่ผลข้างเคียงต่อร่างกายโดยรวมน้อยกว่า\n\n- ชนิดกิน (ข้อเข่าเสื่อม): จากการวิเคราะห์เครือข่ายของ NSAID ชนิดกิน 16 ตัว ไดโคลฟีแนคลดปวดได้อย่างมีนัยสำคัญเทียบยาหลอก (ไม่ใช่อันดับ 1 — อีทอริค็อกซิบและนาพรอกเซนนำในบางด้าน) แต่ 'ลดข้อฝืดได้ดีที่สุด' ในกลุ่มที่ศึกษา\n- ชนิดทาที่ผิว (เจล/สารละลาย/แผ่นแปะ): หลักฐานจากหลาย meta-analysis ที่เป็นอิสระต่อกันตรงกันว่าเหนือกว่ายาหลอกอย่างมีนัยสำคัญทั้งด้านปวด การใช้งานข้อ และข้อฝืด\n- เปรียบเทียบระหว่างรูปแบบทา: แผ่นแปะลดปวดเด่นสุดในระยะสั้น (ไม่เกิน 2 สัปดาห์) แต่ยังไม่มีข้อมูลระยะยาว; สารละลายให้ผลสม่ำเสมอที่สุดในระยะกลาง-ยาวและมีหลักฐานตรงที่หนักแน่นที่สุด; เจลได้ผลดีเช่นกันแต่ความสอดคล้องของข้อมูลต่ำกว่าในบางช่วง\n- ทา เทียบกับ กิน: งานวิจัยเทียบตัวต่อตัวหลายชิ้นชี้ว่าชนิดทาให้ผลลดปวด 'เทียบเท่า' ชนิดกินในข้อเข่า/ข้อมือเสื่อม — แต่หลักฐานนี้มาจากการอ้างอิงงานวิจัยชุดเดิมซ้ำ ไม่ใช่สองแหล่งอิสระ และเปเปอร์ที่สนับสนุนชนิดทามากที่สุดเขียนโดยพนักงานบริษัทผู้ผลิต (มีผลประโยชน์ทับซ้อนสูง)\n- ขอบเขตของหลักฐาน: เกือบทั้งหมดเป็นโรคข้อเข่า/ข้อมือเสื่อมเท่านั้น ไม่มีข้อมูลชนิดทาในข้อสะโพกหรือกระดูกสันหลัง และไม่มีการเทียบชนิดกินกับชนิดทาโดยตรงในภาวะปวดเฉียบพลัน ปวดหลัง หรือปวดหลังผ่าตัด\n\nหมายเหตุ: สังเคราะห์จาก 4 เปเปอร์ (ปี 2020–2025) — เป็นการวิเคราะห์เครือข่าย/meta-analysis ของ RCT 3 ฉบับ และ narrative review 1 ฉบับที่มีผลประโยชน์ทับซ้อนสูง ทุกฉบับจำกัดอยู่ที่โรคข้อเสื่อม",
+      "en": "Diclofenac is a clearly effective drug for inflammatory joint pain. Its strongest evidence is in knee osteoarthritis, for both the oral form and the skin (gel/solution/patch) form — the topical form gives pain relief close to the oral one but with less impact on the body as a whole.\n\n- Oral form (knee osteoarthritis): in a network meta-analysis of 16 oral NSAIDs, diclofenac significantly reduced pain versus placebo (not ranked first — etoricoxib and naproxen led on some measures) but was 'the best at reducing joint stiffness' among the drugs studied.\n- Skin form (gel/solution/patch): several independent meta-analyses agree it is significantly better than placebo for pain, joint function, and stiffness.\n- Comparing the skin forms: the patch relieves pain best in the short term (up to 2 weeks) but has no long-term data; the solution is the most consistent over the medium-to-long term and has the strongest direct evidence; the gel also works well but its data is less consistent at some time points.\n- Topical versus oral: several head-to-head trials suggest the skin form gives 'equivalent' pain relief to the oral form in knee/hand osteoarthritis — but this rests on repeated citation of the same trial set, not two independent sources, and the paper most supportive of the topical form was written by employees of a manufacturer (high conflict of interest).\n- Scope of the evidence: almost all of it is knee/hand osteoarthritis only. There is no topical data for hip or spine, and no direct oral-versus-topical comparison in acute pain, back pain, or post-surgical pain.\n\nNote: synthesised from 4 papers (2020–2025) — network/meta-analyses of RCTs (3) plus one narrative review with a high conflict of interest. All are limited to osteoarthritis."
+    },
+    "safety": {
+      "score": 2,
+      "th": "ไดโคลฟีแนคชนิดกินมีความเสี่ยงมากกว่ายาแก้ปวดกลุ่ม NSAID ตัวอื่นในหลายด้าน ทั้งต่อหัวใจ ทางเดินอาหาร และตับ จึงควรใช้ขนาดต่ำสุดที่ได้ผลและสั้นที่สุด ส่วนชนิดทาที่ผิวมีความเสี่ยงต่อร่างกายโดยรวมต่ำกว่ามาก แลกกับการระคายผิวบริเวณที่ทา\n\n- หัวใจและหลอดเลือด (ชนิดกิน): การศึกษาประชากรขนาดใหญ่ (ผู้ใช้ยากว่า 1.8 ล้านคน) พบว่าเพิ่มความเสี่ยงหัวใจวาย/หลอดเลือดสมองราว 50% เทียบกับผู้ไม่ใช้ยา — สูงกว่านาพรอกเซนราว 30% และสูงกว่าไอบูโพรเฟนกับพาราเซตามอลราว 20%\n- 'ขนาดต่ำไม่ได้ปลอดภัยกว่า': ขนาดต่ำกับขนาดสูงมีความเสี่ยงหัวใจใกล้เคียงกันมาก และคนที่สุขภาพดีไม่มีโรคประจำตัวกลับเป็นกลุ่มที่ความเสี่ยงเชิงเปรียบเทียบสูงที่สุด จึงไม่ควรประมาท\n- ทางเดินอาหาร (ชนิดกิน): จากการวิเคราะห์เครือข่าย NSAID ชนิดกิน 16 ตัว ไดโคลฟีแนคระคายทางเดินอาหารแย่ที่สุด เสี่ยงแผลและเลือดออก ควรกินหลังอาหารและพิจารณายาปกป้องกระเพาะในผู้ที่เสี่ยง\n- ตับ (ชนิดกิน): ค่าเอนไซม์ตับขึ้นเล็กน้อยพบได้ถึง 15% ของผู้ใช้ต่อเนื่อง (มักหายเอง) ส่วนตับอักเสบรุนแรงพบได้ยาก (ราว 1–5 ต่อ 100,000 ใบสั่งยา) แต่รุนแรงถึงตับวายได้ มักเกิดใน 2–6 เดือนแรก ผู้หญิงเสี่ยงกว่าผู้ชาย และห้ามกลับมาใช้ซ้ำหากเคยเกิดพิษต่อตับ มีพันธุกรรมบางแบบ (UGT2B7, ABCC2) ที่เพิ่มความเสี่ยงนี้ แต่ยังไม่มีการตรวจคัดกรองในทางปฏิบัติ\n- ชนิดทาที่ผิว: ดูดซึมเข้าสู่ร่างกายเพียงราว 6–7% ความเสี่ยงต่อทางเดินอาหารไม่ต่างจากยาหลอกอย่างมีนัยสำคัญ และพิษต่อตับพบยากยิ่งกว่าชนิดกิน แต่ทำให้ผิวบริเวณที่ทาแห้ง/ระคายได้บ่อยกว่า (มักไม่รุนแรงและหายเอง) — ยังไม่มีข้อมูลความเสี่ยงหัวใจของชนิดทาโดยตรง จึงไม่ควรเหมาว่าปลอดภัยด้านหัวใจ\n- เปลี่ยนยาหลังแพ้/พิษต่อตับ: กลุ่มไอบูโพรเฟน/นาพรอกเซน/คีโตโพรเฟน มีโอกาสแพ้ข้ามต่ำกว่า ควรเลี่ยงกลุ่มเดียวกัน (อินโดเมทาซิน ซูลินแดค อะเซโคลฟีแนค)\n\nหมายเหตุ: สังเคราะห์จาก 8 เปเปอร์ (ปี 2007–2025) — การวิเคราะห์เครือข่าย/meta-analysis, การศึกษา cohort ระดับชาติขนาดล้านคน, เอกสารอ้างอิงพิษต่อตับของ NIH และการศึกษาพันธุกรรม ข้อมูลหัวใจทั้งหมดเป็นของชนิดกิน และการศึกษา cohort หลักมาจากทะเบียนสุขภาพเดนมาร์กชุดเดียวกัน",
+      "en": "Oral diclofenac carries more risk than other NSAID painkillers across several fronts — the heart, the gut, and the liver — so it should be used at the lowest effective dose for the shortest time. The skin (topical) form has much lower whole-body risk, traded for irritation where it is applied.\n\n- Heart and blood vessels (oral): a very large population study (over 1.8 million users) found it raises the risk of heart attack/stroke by about 50% versus non-users — roughly 30% more than naproxen and about 20% more than both ibuprofen and paracetamol.\n- 'A low dose is not safer': low and high doses carry very similar heart risk, and otherwise-healthy people with no chronic illness actually show the highest relative risk — so it should not be taken lightly.\n- Gut (oral): in a network meta-analysis of 16 oral NSAIDs, diclofenac had the worst gastrointestinal irritation, with ulcer and bleeding risk. Take it after food and consider a stomach-protecting drug if you are at risk.\n- Liver (oral): mildly raised liver enzymes occur in up to 15% of continuous users (usually settling on their own); serious hepatitis is rare (about 1–5 per 100,000 prescriptions) but can progress to liver failure, usually in the first 2–6 months, with women at higher risk. Do not restart it if it has ever caused liver injury. Certain genes (UGT2B7, ABCC2) raise this risk, but there is no screening test in practice.\n- Skin form: only about 6–7% is absorbed into the body; gut risk is not significantly different from placebo and liver injury is even rarer than with the oral form, but it more often dries or irritates the skin where applied (usually mild and self-resolving). There is no direct heart-risk data for the topical form, so do not assume it is heart-safe.\n- Switching after allergy/liver injury: the ibuprofen/naproxen/ketoprofen family has a lower chance of cross-reaction; avoid the same chemical family (indomethacin, sulindac, aceclofenac).\n\nNote: synthesised from 8 papers (2007–2025) — network/meta-analyses, nationwide cohort studies of millions of people, the NIH liver-injury reference, and a genetic study. All heart data is for the oral form, and the main cohort studies come from the same Danish health registry.",
+      "source": "https://www.ncbi.nlm.nih.gov/books/NBK547953/"
+    },
+    "interactions": {
+      "th": "ยาลดความดันกลุ่ม ACEi (ไลซิโนพริล — คู่ที่ต้องระวังสุด, ลดฤทธิ์ + กระทบไต), วาร์ฟาริน (เพิ่มเลือดออก — ระดับกลุ่ม NSAID), ลิเธียมและไดจ็อกซิน (เพิ่มระดับ), ยาขับปัสสาวะ; รายงานผู้ป่วยรายเดียว: โคไตรม็อกซาโซล, สแตติน",
+      "en": "ACEi blood-pressure drugs (lisinopril — the interaction to watch most, reduced effect + kidney impact), warfarin (more bleeding — NSAID-class level), lithium and digoxin (raised levels), diuretics; single case reports: co-trimoxazole, statins.",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (ยาต้านการแข็งตัวของเลือด)",
+            "en": "Warfarin (blood thinner)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "กินยานี้ขนาดสูงติดต่อกันหลายวันอาจทำให้เลือดออกง่ายขึ้น กินเป็นครั้งคราวตามขนาดปกติมักไม่เป็นไร ถ้าต้องกินประจำควรแจ้งแพทย์เพื่อติดตามค่าการแข็งตัวของเลือด (INR)",
+            "en": "Taking high doses for several days in a row can make bleeding more likely. Occasional normal-dose use is usually fine; if you need it regularly, tell your doctor so your clotting level (INR) can be monitored."
+          }
+        },
+        {
+          "with": {
+            "th": "ลิเธียม",
+            "en": "Lithium"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับลิเธียมในเลือดสูงขึ้นจนอาจเป็นพิษ ควรปรึกษาแพทย์ก่อนใช้ร่วมกัน",
+            "en": "Can raise blood lithium to toxic levels. Check with your doctor before combining."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดความดันกลุ่ม ACEi / ARB (เช่น ไลซิโนพริล)",
+            "en": "Blood-pressure drugs (ACEi / ARB, e.g. lisinopril)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "หลักฐานที่เจาะจงไดโคลฟีแนคชี้ว่าลดประสิทธิภาพของยากลุ่มนี้ (โดยเฉพาะไลซิโนพริล) และลดการทำงานของไต ถือเป็นคู่ยาที่ต้องระวังมากที่สุดของไดโคลฟีแนค โดยเฉพาะในผู้สูงอายุหรือผู้ที่ขาดน้ำ",
+            "en": "Evidence specific to diclofenac shows it reduces how well these drugs work (lisinopril in particular) and lowers kidney function — this is diclofenac's most notable interaction, especially in older adults or when dehydrated."
+          }
+        },
+        {
+          "with": {
+            "th": "ไดจ็อกซิน",
+            "en": "Digoxin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับไดจ็อกซินในเลือดสูงขึ้น ควรติดตามอาการและระดับยา",
+            "en": "Raises blood digoxin levels; symptoms and drug levels should be monitored."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาขับปัสสาวะ",
+            "en": "Diuretics"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลดฤทธิ์ขับปัสสาวะและลดความดัน และเพิ่มภาระต่อไตเมื่อใช้ร่วมกันนาน",
+            "en": "Reduces the diuretic and blood-pressure effect and adds kidney strain with long-term combined use."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาปฏิชีวนะโคไตรม็อกซาโซล (แบคทริม / เซปทริน)",
+            "en": "Co-trimoxazole antibiotic (Bactrim / Septrin)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "มีรายงานผู้ป่วยรายหนึ่งที่ใช้ร่วมกับไดโคลฟีแนคแล้วเกิดพิษต่อไต เชื่อว่ายาปฏิชีวนะนี้ยับยั้งเอนไซม์ที่กำจัดไดโคลฟีแนค ทำให้ยาคั่งมากขึ้น หลักฐานยังเป็นเพียงผู้ป่วยรายเดียว แต่ควรระวังในผู้ที่ไตไม่ดีอยู่แล้ว",
+            "en": "A single patient report describes kidney toxicity when this antibiotic was combined with diclofenac — the antibiotic is thought to block the enzyme that clears diclofenac, letting it build up. The evidence is one case only, but caution is warranted if kidney function is already reduced."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดไขมันกลุ่มสแตติน (อะทอร์วาสแตติน ซิมวาสแตติน)",
+            "en": "Statin cholesterol drugs (atorvastatin, simvastatin)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "มีรายงานผู้ป่วยหญิงรายหนึ่งที่มีพันธุกรรมผิดปกติหลายตำแหน่ง ใช้ไดโคลฟีแนคร่วมกับสแตตินแล้วเกิดพิษต่อกล้ามเนื้อ ตับ และไตพร้อมกัน เป็นเพียงสมมติฐานจากผู้ป่วยรายเดียว ไม่ใช่ความเสี่ยงที่พิสูจน์แล้วสำหรับคนทั่วไป",
+            "en": "One report describes a woman with several rare genetic variants who developed muscle, liver, and kidney toxicity while taking diclofenac with statins. This is a hypothesis from a single case, not a proven risk for the general population."
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลปฏิกิริยาระหว่างยาที่เจาะจงไดโคลฟีแนคโดยตรงมีจำกัด — ที่ชัดเจนคือกับยาลดความดันกลุ่ม ACEi (ไลซิโนพริล) ส่วนความเสี่ยงกับวาร์ฟาริน ยาขับปัสสาวะ และเบต้าบล็อกเกอร์ ส่วนใหญ่อนุมานจากภาพรวมของยากลุ่ม NSAID ไม่ใช่ตัวเลขเฉพาะของไดโคลฟีแนค สังเคราะห์จาก 4 เปเปอร์",
+        "en": "Interaction data specific to diclofenac itself is limited — the clearest is with ACEi blood-pressure drugs (lisinopril). The risk with warfarin, diuretics and beta-blockers is mostly inferred from NSAIDs as a class, not from diclofenac-specific figures. Synthesised from 4 papers."
+      }
+    },
+    "price": {
+      "range": {
+        "th": "3–10 บาท/เม็ด",
+        "en": "0.09–0.30 USD/tab"
+      },
+      "level": 3
+    },
+    "summary": {
+      "th": "ยากลุ่ม NSAID ฤทธิ์แรง เหมาะกับข้ออักเสบรุนแรงและเก๊าท์ เพราะฤทธิ์แรงจึงเสี่ยงต่อหัวใจและกระเพาะมากกว่าตัวอื่น ควรใช้ขนาดต่ำสุดที่ได้ผลและระยะสั้นที่สุด",
+      "en": "A potent NSAID suited to severe joint inflammation and gout. Because it is strong, it carries a higher heart and stomach risk than other NSAIDs — use the lowest effective dose for the shortest time."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยากลุ่ม NSAID ที่ยับยั้ง COX ที่บริเวณอักเสบ ออกฤทธิ์กับ COX-2 มากกว่า COX-1 ราว 4 เท่า — ระคายกระเพาะน้อยกว่า NSAID เน้น COX-1 แต่เสี่ยงหัวใจมากกว่า มีกลไกเสริมนอกเหนือ COX",
+          "en": "An NSAID that blocks COX at inflamed tissue, acting on COX-2 about 4x more than COX-1 — less stomach irritation than COX-1-heavy NSAIDs but more heart risk; it also has beyond-COX mechanisms."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ลดปวดข้ออักเสบได้ชัดเจน หลักฐานหนักแน่นในข้อเข่าเสื่อม เด่นเรื่องลดข้อฝืด ชนิดทาที่ผิวให้ผลใกล้เคียงชนิดกินโดยผลต่อร่างกายโดยรวมน้อยกว่า",
+          "en": "Clearly reduces inflammatory joint pain, with solid evidence in knee osteoarthritis and a particular edge on stiffness; the skin form works about as well as the oral one with less whole-body impact."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "เสี่ยงกว่า NSAID อื่นทั้งด้านหัวใจ (เพิ่ม ~50% ขนาดต่ำก็ไม่ปลอดภัยกว่า) ทางเดินอาหาร (แย่ที่สุดใน 16 ตัว) และตับ; ชนิดทาที่ผิวเสี่ยงเชิงระบบต่ำกว่ามากแต่ระคายผิว",
+          "en": "Riskier than other NSAIDs for the heart (about +50%, and a low dose is no safer), the gut (worst of 16 drugs), and the liver; the skin form has much lower whole-body risk but irritates the skin."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "คู่ที่ต้องระวังสุดคือยาลดความดันกลุ่ม ACEi (ไลซิโนพริล — ลดฤทธิ์และกระทบไต); เพิ่มเลือดออกกับวาร์ฟาริน, เพิ่มระดับลิเธียม/ไดจ็อกซิน, ลดฤทธิ์ยาขับปัสสาวะ; ✅ ไม่บดบังฤทธิ์แอสไพริน",
+          "en": "The interaction to watch most is with ACEi blood-pressure drugs (lisinopril — reduced effect and kidney impact); more bleeding with warfarin, raised lithium/digoxin levels, blunted diuretics. Note: it does not blunt aspirin's effect."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "สำหรับปวดข้ออักเสบรุนแรงเมื่อยอมรับความเสี่ยงได้ เลี่ยงในผู้ป่วยโรคหัวใจ โรคไต โรคตับรุนแรง และผู้สูงอายุ",
+          "en": "For severe inflammatory joint pain when the risk is acceptable. Avoid in heart, kidney or severe liver disease and in older adults."
+        }
+      }
+    ],
+    "properties": {
+      "th": "ไดโคลฟีแนคเป็นยากลุ่ม NSAID ที่ยับยั้งเอนไซม์ COX ที่บริเวณอักเสบ ลดทั้งปวด ไข้ และการอักเสบ จุดเด่นของมันคือออกฤทธิ์กับ COX-2 มากกว่า COX-1 ราว 4 เท่า (ใกล้เคียงยากลุ่ม coxib) ซึ่งเป็นทั้งข้อดีและข้อเสียในกลไกเดียวกัน — ช่วยให้ระคายกระเพาะน้อยกว่า NSAID ที่เน้น COX-1 แต่ก็เพิ่มความเสี่ยงต่อหัวใจ\n\n- ความจำเพาะต่อ COX: แหล่งอ้างอิงคุณภาพสูง 2 แหล่งตรงกันว่าเอนไปทาง COX-2 (สัดส่วน IC50 ราว 29 ใกล้เคียงเซเลค็อกซิบ) มีเปเปอร์คุณภาพต่ำหนึ่งฉบับที่เขียนขัดแย้งในตัวเองว่าเป็นแบบ 'ไม่จำเพาะ' ซึ่งไม่ควรใช้อ้างอิงประเด็นนี้\n- ความแรง: เป็นหนึ่งในตัวยับยั้งการสร้างสารก่อการอักเสบ (PGE2) ที่มีประสิทธิภาพสูงสุดในกลุ่ม NSAID\n- กลไกเสริมนอกเหนือ COX: กดตัวรับความปวดที่ส่วนปลายผ่านวิถี L-arginine–NO–cGMP และลดสาร substance P ในน้ำไขข้อ รวมถึงมีผลผ่านวิถี NF-κB — เชื่อว่ามีฤทธิ์ 'นอกเหนือ COX' จริง แต่รายละเอียดยังต้องศึกษาต่อ\n- รูปแบบยา: หลากหลายที่สุดในกลุ่ม NSAID — ชนิดกิน (เกลือโซเดียม 25–150 มก./เม็ด, เกลือโพแทสเซียม), เจลทา 1–2% (ใช้ได้สูงสุด 16 กรัม/วันต่อข้อ, 32 กรัม/วันหลายข้อ), เจล 3% (สำหรับผื่นแดดเรื้อรัง), ยาฉีดเข้าเส้น/กล้าม, ยาเหน็บ และยาหยอดตา\n- หลักการใช้: ใช้ขนาดต่ำสุดที่ได้ผลในระยะเวลาสั้นที่สุด เพื่อลดความเสี่ยงต่อร่างกายโดยรวม — เป็นหลักที่ยึดถือได้ไม่ว่าจะมีข้อถกเถียงเรื่องกลไก COX หรือไม่\n- พิษวิทยา: ความเป็นพิษสัมพันธ์กับพันธุกรรมของเอนไซม์ในกลุ่ม cytochrome P450 และไม่มียาแก้พิษจำเพาะ\n- ข้อมูลวิจัยเบื้องต้น (ยังไม่ใช้ในคน): ในหลอดทดลองและหนู ไดโคลฟีแนคลดโปรตีน MYC และรบกวนการใช้น้ำตาลของเซลล์มะเร็ง เป็นคุณสมบัติที่น่าสนใจเชิงวิจัยแต่ยังห่างจากการใช้รักษาจริง\n\nหมายเหตุ: สังเคราะห์จาก 4 เปเปอร์ (ปี 2013–2023) — บทปริทัศน์ 2 ฉบับ (ฉบับหนึ่งมีผลประโยชน์ทับซ้อนกับผู้ผลิตเซเลค็อกซิบ), เอกสารอ้างอิงยา 1 ฉบับ และงานวิจัยพรีคลินิกในเซลล์มะเร็ง 1 ฉบับ ไม่มีข้อมูลเภสัชจลนศาสตร์เชิงตัวเลข (ชีวปริมาณออกฤทธิ์ ครึ่งชีวิต การจับโปรตีน) ในชุดนี้",
+      "en": "Diclofenac is an NSAID that blocks the COX enzymes at sites of inflammation, reducing pain, fever, and inflammation. Its defining feature is that it acts on COX-2 about 4 times more than COX-1 (close to the coxib class) — which is both an advantage and a drawback in one mechanism: less stomach irritation than COX-1-heavy NSAIDs, but a higher risk to the heart.\n\n- COX selectivity: two higher-quality sources agree it leans toward COX-2 (IC50 ratio around 29, close to celecoxib). One low-quality paper contradicts itself by calling it 'non-selective' and should not be used as a reference on this point.\n- Potency: it is one of the most effective NSAIDs at shutting down production of the inflammatory messenger PGE2.\n- Mechanisms beyond COX: it dampens peripheral pain receptors via the L-arginine–NO–cGMP pathway and lowers substance P in joint fluid, and also acts through the NF-κB pathway — it is believed to have genuine 'beyond-COX' activity, though the details need more study.\n- Formulations: the widest range in the NSAID class — oral (sodium salt 25–150 mg/tablet, potassium salt), topical gel 1–2% (up to 16 g/day per joint, 32 g/day over several joints), gel 3% (for chronic sun-damage skin lesions), IV/IM injection, suppository, and eye drops.\n- Dosing principle: use the lowest effective dose for the shortest time to limit whole-body risk — a rule that holds regardless of the debate over COX mechanism.\n- Toxicology: toxicity is linked to the genetics of the cytochrome P450 enzyme family, and there is no specific antidote.\n- Early research (not used in humans): in test tubes and mice, diclofenac lowers the MYC protein and disrupts how cancer cells use sugar — an interesting research property, but far from real treatment use.\n\nNote: synthesised from 4 papers (2013–2023) — two reviews (one with a conflict of interest tied to the maker of celecoxib), one drug monograph, and one preclinical cancer-cell study. This set contains no numeric pharmacokinetics (bioavailability, half-life, protein binding)."
+    },
+    "references": [
+      {
+        "cite": "Pan JY, Sun YQ, Guo KC, et al. Assessing the efficacy and safety of different nonsteroidal anti-inflammatory drugs in the treatment of osteoarthritis: a systematic review and network meta-analysis based on RCT trials. PLoS One. 2025;20(5):e0320379.",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0320379"
+      },
+      {
+        "cite": "Chen ZR, Chen BK, Li P, Feng K. Efficacy and safety of different topical diclofenac formulations for the treatment of knee osteoarthritis: a meta-analysis of short-term and long-term treatment comparisons. BMC Musculoskelet Disord. 2025;26:230.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40065343/"
+      },
+      {
+        "cite": "Ling T, Li JJ, Xu RJ, Wang B, Ge WH. Topical diclofenac solution for osteoarthritis of the knee: an updated meta-analysis of randomized controlled trials. Biomed Res Int. 2020;2020:1758071.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707945/"
+      },
+      {
+        "cite": "Bariguian Revel F, Fayet M, Hagen M. Topical diclofenac, an efficacious treatment for osteoarthritis: a narrative review. Rheumatol Ther. 2020;7(2):217–236.",
+        "url": "https://link.springer.com/article/10.1007/s40744-020-00196-6"
+      },
+      {
+        "cite": "Schmidt M, Arendt-Nielsen L, Hauge EM, Sørensen HT, Pedersen L. High- versus low-dose diclofenac and cardiovascular risks: a target trial emulation. Eur Heart J Cardiovasc Pharmacother. 2023;9(5):453–461.",
+        "url": "https://academic.oup.com/ehjcvp/article/9/5/453/7078560"
+      },
+      {
+        "cite": "Schmidt M, Sørensen HT, Pedersen L. Diclofenac use and cardiovascular risks: series of nationwide cohort studies. BMJ. 2018;362:k3426.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30181258/"
+      },
+      {
+        "cite": "Daly AK, Aithal GP, Leathart JBS, et al. Genetic susceptibility to diclofenac-induced hepatotoxicity: contribution of UGT2B7, CYP2C8, and ABCC2 genotypes. Gastroenterology. 2007;132(1):272–281.",
+        "url": "https://www.gastrojournal.org/article/S0016-5085(06)02478-4/fulltext"
+      },
+      {
+        "cite": "LiverTox: clinical and research information on drug-induced liver injury — diclofenac. Bethesda (MD): National Institute of Diabetes and Digestive and Kidney Diseases; updated 2025.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK547953/"
+      },
+      {
+        "cite": "Alfaro RA, Davis DD. Diclofenac. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2023.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557879/"
+      },
+      {
+        "cite": "Walker C. Are all oral COX-2 selective inhibitors the same? A consideration of celecoxib, etoricoxib, and diclofenac. Int J Rheumatol. 2018;2018:1302835.",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2018/1302835"
+      },
+      {
+        "cite": "Al-Otaibi MMD, et al. Diclofenac: an update on its mechanism of action and safety profile. J Popul Ther Clin Pharmacol. 2023;30(2):830–833.",
+        "url": "https://www.jptcp.com/index.php/jptcp/article/download/4862/4716/11852"
+      },
+      {
+        "cite": "Gottfried E, Lang SA, Renner K, et al. New aspects of an old drug — diclofenac targets MYC and glucose metabolism in tumor cells. PLoS One. 2013;8(7):e66987.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3706586/"
+      },
+      {
+        "cite": "Diclofenac — overview. ScienceDirect Topics (Neuroscience).",
+        "url": "https://www.sciencedirect.com/topics/neuroscience/diclofenac"
+      },
+      {
+        "cite": "Wang M, Zeraatkar D, Obeda M, et al. Drug–drug interactions with warfarin: a systematic review and meta-analysis. Br J Clin Pharmacol. 2021;87(11):4051–4100.",
+        "url": "https://bpspubs.onlinelibrary.wiley.com/doi/10.1111/bcp.14833"
+      },
+      {
+        "cite": "Villa J, Cano A, Franco D, et al. Clinical relevance of drug interactions between nonsteroidal anti-inflammatory drugs and antihypertensives. Aten Primaria. 2014;46(9):464–474.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24667116/"
+      },
+      {
+        "cite": "Boehringer Ingelheim Pharma. Clinical study protocol — relative bioavailability of diclofenac in a topical gel combination (diclofenac 2% + capsaicin 0.075%) versus diclofenac mono gel 2% versus Voltarol 12h Emulgel. Study 229554 (NCT03074162); 2017.",
+        "url": "https://cdn.clinicaltrials.gov/large-docs/62/NCT03074162/Prot_000.pdf"
+      },
+      {
+        "cite": "Božina N, Ganoci L, Simičević L, et al. Drug-drug-gene interactions as mediators of adverse drug reactions to diclofenac and statins: a case report and literature review. Arh Hig Rada Toksikol. 2021;72(2):114–128."
+      }
+    ]
+  },
+  {
+    "id": "celecoxib",
+    "name": {
+      "th": "เซเลค็อกซิบ",
+      "en": "Celecoxib"
+    },
+    "category": "nsaids",
+    "photo": "images/99eaeca7d78291c8a6.jpg",
+    "structure": "images/28cebc70e65108d8f3.png",
+    "indications": {
+      "th": "บรรเทาอาการปวดและอักเสบจากข้อเสื่อม ข้ออักเสบรูมาตอยด์ ปวดเฉียบพลัน",
+      "en": "Relieves pain and inflammation from osteoarthritis, rheumatoid arthritis, and acute pain."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: 100–200 มก. วันละ 1–2 ครั้ง ไม่เกิน 400 มก. ต่อวัน",
+      "en": "Adults: 100–200 mg once or twice daily, not exceeding 400 mg per day."
+    },
+    "sideEffects": {
+      "th": "ปวดท้อง ท้องอืด ท้องเสีย เวียนศีรษะ บวม อาจเพิ่มความเสี่ยงโรคหัวใจและหลอดเลือด",
+      "en": "Stomach pain, bloating, diarrhea, dizziness, edema. May increase cardiovascular risk."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่แพ้ซัลโฟนาไมด์ หรือแพ้ NSAIDs ระวังในผู้ป่วยโรคหัวใจ โรคไต ผู้สูงอายุ",
+      "en": "Contraindicated in sulfonamide or NSAID allergy. Use with caution in heart disease, kidney disease, and the elderly."
+    },
+    "efficacy": {
+      "score": 4,
+      "th": "ต้านอักเสบดี (COX-2 selective) ออกฤทธิ์นานเหมาะใช้ประจำ ลดปวดข้ออักเสบได้ดี",
+      "en": "Good anti-inflammatory (COX-2 selective). Long-acting, suitable for chronic use. Effective for arthritis."
+    },
+    "safety": {
+      "score": 3,
+      "th": "ระคายกระเพาะน้อยกว่า NSAIDs ทั่วไป แต่เพิ่มความเสี่ยงหัวใจและหลอดเลือด ห้ามในแพ้ซัลฟา",
+      "en": "Less GI irritation than traditional NSAIDs. Increased cardiovascular risk. Contraindicated in sulfa allergy."
+    },
+    "interactions": {
+      "th": "วาร์ฟาริน (เพิ่มเลือดออก), ฟลูโคนาโซล (เพิ่มระดับเซเลค็อกซิบ), ลิเธียม (เพิ่มระดับ), ยาลดความดัน ACEi/ARB (ลดฤทธิ์)",
+      "en": "Warfarin (increased bleeding), Fluconazole (increased celecoxib levels), Lithium (increased levels), ACEi/ARBs (reduced effect)",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (ยาต้านการแข็งตัวของเลือด)",
+            "en": "Warfarin (blood thinner)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "กินยานี้ขนาดสูงติดต่อกันหลายวันอาจทำให้เลือดออกง่ายขึ้น กินเป็นครั้งคราวตามขนาดปกติมักไม่เป็นไร ถ้าต้องกินประจำควรแจ้งแพทย์เพื่อติดตามค่าการแข็งตัวของเลือด (INR)",
+            "en": "Taking high doses for several days in a row can make bleeding more likely. Occasional normal-dose use is usually fine; if you need it regularly, tell your doctor so your clotting level (INR) can be monitored."
+          }
+        },
+        {
+          "with": {
+            "th": "ลิเธียม",
+            "en": "Lithium"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับลิเธียมในเลือดสูงขึ้นจนอาจเป็นพิษ ควรปรึกษาแพทย์ก่อนใช้ร่วมกัน",
+            "en": "Can raise blood lithium to toxic levels. Check with your doctor before combining."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดความดันกลุ่ม ACEi / ARB",
+            "en": "Blood-pressure drugs (ACEi / ARB)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลดประสิทธิภาพของยาลดความดัน และถ้าใช้ร่วมกันนานอาจกระทบการทำงานของไต โดยเฉพาะในผู้สูงอายุ",
+            "en": "Reduces how well blood-pressure medicine works, and long-term combined use can affect kidney function, especially in older adults."
+          }
+        },
+        {
+          "with": {
+            "th": "ฟลูโคนาโซล",
+            "en": "Fluconazole"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มระดับเซเลค็อกซิบในเลือด อาจต้องลดขนาดยาลงครึ่งหนึ่ง",
+            "en": "Raises blood celecoxib levels; the dose may need to be halved."
+          }
+        }
+      ]
+    },
+    "price": {
+      "range": {
+        "th": "15–40 บาท/เม็ด",
+        "en": "0.45–1.20 USD/tab"
+      },
+      "level": 5
+    },
+    "summary": {
+      "th": "ยากลุ่ม NSAID ชนิด COX-2 ที่ระคายกระเพาะน้อยกว่า เหมาะกับข้อเสื่อมหรือรูมาตอยด์ที่ต้องกินยาประจำ ห้ามใช้ถ้าแพ้ยากลุ่มซัลฟา และระวังในผู้ป่วยโรคหัวใจ",
+      "en": "A COX-2 type NSAID that is gentler on the stomach, suited to osteoarthritis or rheumatoid arthritis needing regular treatment. Do not use it if you are allergic to sulfa drugs, and use caution with heart disease."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยากลุ่ม NSAID ชนิด COX-2 selective ยับยั้งเฉพาะ COX-2 ที่เกี่ยวกับการอักเสบ จึงระคายกระเพาะน้อยกว่า",
+          "en": "A COX-2 selective NSAID that blocks mainly the inflammation-related COX-2, so it is gentler on the stomach."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ต้านอักเสบดี ออกฤทธิ์นานเหมาะใช้ประจำ เหมาะกับข้อเสื่อมและรูมาตอยด์",
+          "en": "Good anti-inflammatory effect with a long duration, suited to regular use for osteoarthritis and rheumatoid arthritis."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ระคายกระเพาะน้อยที่สุดในกลุ่ม NSAID แต่เพิ่มความเสี่ยงหัวใจและหลอดเลือด ห้ามใช้ถ้าแพ้ยาซัลฟา",
+          "en": "The lowest stomach-irritation risk among NSAIDs, but it raises cardiovascular risk. Do not use if allergic to sulfa drugs."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "วาร์ฟาริน, ฟลูโคนาโซล (เพิ่มระดับเซเลค็อกซิบ), ลิเธียม, ยาลดความดัน ACEi/ARB; ✅ ไม่บดบังฤทธิ์แอสไพริน",
+          "en": "Warfarin, fluconazole (raises celecoxib levels), lithium, ACEi/ARB blood-pressure drugs. Note: it does not blunt aspirin's effect."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เหมาะกับข้อเสื่อม/รูมาตอยด์ที่ต้องกินยาประจำและเสี่ยงโรคกระเพาะ เลี่ยงในผู้ป่วยโรคหัวใจ โรคไต และผู้สูงอายุ",
+          "en": "For osteoarthritis/rheumatoid arthritis needing regular treatment in people at stomach risk. Avoid in heart or kidney disease and in older adults."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Celecoxib (Celebrex) prescribing information. U.S. Food and Drug Administration; 2018.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/020998s050lbl.pdf"
+      },
+      {
+        "cite": "Gunter BR, Butler KA, Wallace RL, Smith SM, Harirforoosh S. Celecoxib. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535359/"
+      },
+      {
+        "cite": "Celecoxib therapy and CYP2C9 genotype. In: Medical Genetics Summaries [Internet]. Bethesda (MD): National Center for Biotechnology Information.",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK379478/"
+      },
+      {
+        "cite": "Walker C. Are all oral COX-2 selective inhibitors the same? A consideration of celecoxib, etoricoxib, and diclofenac. Int J Rheumatol. 2018;2018:1302835.",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/2018/1302835"
+      },
+      {
+        "cite": "Derry S, Moore RA. Single dose oral celecoxib for acute postoperative pain in adults. Cochrane Database Syst Rev. 2013;(10):CD004233.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6463992/pdf/CD004233.pdf"
+      },
+      {
+        "cite": "Moore RA, Makinson GT, Li C. Patient-level pooled analysis of adjudicated gastrointestinal outcomes in celecoxib clinical trials: meta-analysis of 51,000 patients enrolled in 52 randomized trials. Arthritis Res Ther. 2013;15(1):R6.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3672676/"
+      },
+      {
+        "cite": "Tawfik AG, Gomez-Lumbreras A, Del Fiol G, et al. Nonsteroidal anti-inflammatory drugs and risk of gastrointestinal bleeding: a systematic review and meta-analysis. Clin Pharmacol Ther. 2026;119(1):46–62.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40915652/"
+      },
+      {
+        "cite": "Solomon SD, McMurray JJV, Pfeffer MA, et al. Cardiovascular risk associated with celecoxib in a clinical trial for colorectal adenoma prevention. N Engl J Med. 2005;352(11):1071–1080.",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa050405"
+      },
+      {
+        "cite": "Nissen SE, Yeomans ND, Solomon DH, et al. Cardiovascular safety of celecoxib, naproxen, or ibuprofen for arthritis (PRECISION trial). N Engl J Med. 2016;375(26):2519–2529.",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1611593"
+      },
+      {
+        "cite": "Howes LG. Selective COX-2 inhibitors, NSAIDs and cardiovascular events — is celecoxib the safest choice? Ther Clin Risk Manag. 2007;3(5):831–845.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2376081/"
+      },
+      {
+        "cite": "Schelleman H, Bilker WB, Brensinger CM, Han X, Kimmel SE, Hennessy S. Warfarin — fluoroquinolones, sulfonamides, or azole antifungals interactions and the risk of hospitalization for gastrointestinal bleeding. Clin Pharmacol Ther. 2008;84(5):581–588.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2574587/"
+      },
+      {
+        "cite": "Cerda IH, Jung H, Guerrero MC, et al. Trends in celecoxib prescribing: a single institution 16-month review. J Clin Med. 2025;14(8):2823.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028116/pdf/jcm-14-02823.pdf"
+      }
+    ]
+  }
+]

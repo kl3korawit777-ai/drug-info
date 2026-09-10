@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ฐานข้อมูลยาเพื่อการศึกษา สองภาษา (ไทย/อังกฤษ) — สรรพคุณ ขนาดยา ผลข้างเคียง ปฏิกิริยาระหว่างยา และหลักฐานด้านประสิทธิภาพ" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ข้อมูลยา / Drug Information" />
+  <meta property="og:description" content="ฐานข้อมูลยาเพื่อการศึกษา สองภาษา — สรรพคุณ ขนาดยา ข้อควรระวัง และหลักฐานด้านประสิทธิภาพ" />
+  <title data-i18n="siteTitle">ข้อมูลยา</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="welcome-body">
+  <canvas id="welcome-bg" aria-hidden="true"></canvas>
+
+  <div class="welcome-topbar">
+    <img src="logo/pharrex-icon.png" alt="" class="welcome-mark" width="512" height="494" />
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="th">TH</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main class="welcome">
+    <div class="welcome-copy">
+      <p class="welcome-kicker" data-i18n="wKicker">ฐานข้อมูลยาเพื่อการศึกษา</p>
+      <h1 class="welcome-title" data-i18n="wHeading">รู้จักยา ก่อนใช้ยา</h1>
+      <p class="welcome-lead" data-i18n="wLead">
+        แหล่งอ้างอิงสรรพคุณ ขนาดยา ผลข้างเคียง ปฏิกิริยาระหว่างยา และหลักฐานด้านประสิทธิภาพ — เรียบเรียงสองภาษา ไทย/อังกฤษ
+      </p>
+
+      <div class="welcome-actions">
+        <a class="welcome-cta" href="home.html">
+          <span data-i18n="wEnter">เข้าสู่ฐานข้อมูล</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="welcome-cta welcome-cta-ghost" href="login.html" data-i18n="authTitle">เข้าสู่ระบบ</a>
+      </div>
+
+      <dl class="welcome-stats">
+        <div><dt id="stat-drugs">–</dt><dd data-i18n="wDrugs">รายการยา</dd></div>
+        <div><dt id="stat-cats">–</dt><dd data-i18n="wCats">หมวดหมู่</dd></div>
+        <div><dt>TH · EN</dt><dd data-i18n="wBil">สองภาษา</dd></div>
+      </dl>
+    </div>
+
+    <div class="welcome-figure">
+      <img src="logo/pharrex-icon.png" alt="Pharrex" class="welcome-logo" width="512" height="494" />
+      <img src="logo/pharrex-wordmark.png" alt="" class="welcome-figure-name" width="600" height="115" />
+    </div>
+  </main>
+
+
+  <script src="js/csrf.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/welcome-bg.js"></script>
+  <script src="js/welcome.js"></script>
+</body>
+</html>

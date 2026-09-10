@@ -1,0 +1,29 @@
+{
+  "name": "drug-info",
+  "version": "1.0.0",
+  "private": true,
+  "description": "เว็บไซต์ข้อมูลยา 2 ภาษา — frontend static + backend Express/SQLite (CMS + บัญชีผู้ใช้)",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js",
+    "seed": "node --env-file-if-exists=.env server/seed.js",
+    "export": "node --env-file-if-exists=.env server/export.js",
+    "seed:admin": "node --env-file-if-exists=.env server/seed-admin.js",
+    "backup": "node --env-file-if-exists=.env server/backup.js",
+    "static": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.0",
+    "helmet": "^8.3.0",
+    "multer": "^2.3.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.4"
+  }
+}

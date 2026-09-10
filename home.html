@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ค้นหาข้อมูลยา 2 ภาษา (ไทย/อังกฤษ) — สรรพคุณ ขนาดยา ผลข้างเคียง และข้อควรระวัง เพื่อการศึกษา" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pharrex — ข้อมูลยา" />
+  <meta property="og:description" content="ค้นหาชื่อยา ดูสรรพคุณ ขนาดยา และข้อควรระวัง (เพื่อการศึกษาเท่านั้น)" />
+  <title data-i18n="siteTitle">ข้อมูลยา</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="catalog-body">
+  <canvas id="welcome-bg" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Pharrex — กลับหน้าแรก">
+        <img src="logo/pharrex-wordmark.png" alt="Pharrex" class="brand-logo" width="600" height="115" />
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="th">TH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="catalog">
+    <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="catalog-nav">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span data-i18n="wCats">หมวดหมู่</span>
+    </button>
+
+    <aside id="catalog-nav" class="catalog-nav" aria-label="หมวดหมู่ยา"></aside>
+
+    <div class="catalog-main">
+      <section class="catalog-hero">
+        <p class="welcome-kicker" data-i18n="wKicker">ฐานข้อมูลยาเพื่อการศึกษา</p>
+        <h1 class="catalog-title" data-i18n="heroTitle">ค้นหาข้อมูลยา</h1>
+        <p class="catalog-sub" data-i18n="heroSub">ค้นหาชื่อยา ดูสรรพคุณ ขนาดยา และข้อควรระวัง</p>
+      </section>
+
+      <section id="drug-grid" class="drug-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden data-i18n="noResults">ไม่พบยาที่ค้นหา</p>
+    </div>
+  </main>
+
+
+  <script src="js/csrf.js"></script>
+  <script src="js/welcome-bg.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
