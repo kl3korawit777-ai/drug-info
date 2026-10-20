@@ -4,3 +4,5 @@ data/app.db
 data/app.db-*
 backups/
 *.log
+
+.hub.env
