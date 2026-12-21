@@ -11,10 +11,13 @@
     "start": "node --env-file-if-exists=.env server/index.js",
     "dev": "node --env-file-if-exists=.env --watch server/index.js",
     "seed": "node --env-file-if-exists=.env server/seed.js",
-    "export": "node --env-file-if-exists=.env server/export.js",
+    "export": "node --env-file-if-exists=.env server/export.js && node scripts/build-search-index.js",
     "seed:admin": "node --env-file-if-exists=.env server/seed-admin.js",
     "backup": "node --env-file-if-exists=.env server/backup.js",
-    "static": "node server.js"
+    "static": "node server.js",
+    "validate": "node scripts/validate.js",
+    "build:schema": "node scripts/build-schema.js",
+    "build:index": "node scripts/build-search-index.js"
   },
   "dependencies": {
     "express": "^4.21.2",

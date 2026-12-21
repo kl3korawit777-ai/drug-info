@@ -42,6 +42,11 @@
         <p class="welcome-kicker" data-i18n="wKicker">ฐานข้อมูลยาเพื่อการศึกษา</p>
         <h1 class="catalog-title" data-i18n="heroTitle">ค้นหาข้อมูลยา</h1>
         <p class="catalog-sub" data-i18n="heroSub">ค้นหาชื่อยา ดูสรรพคุณ ขนาดยา และข้อควรระวัง</p>
+        <div class="search-wrap" role="search">
+          <input id="search-input" class="search-input" type="search" autocomplete="off"
+                 aria-label="ค้นหายา" placeholder="พิมพ์ชื่อยา..."
+                 data-i18n-attr="placeholder:searchPlaceholder,aria-label:searchPlaceholder" />
+        </div>
       </section>
 
       <section id="drug-grid" class="drug-grid" aria-live="polite"></section>

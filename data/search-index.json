@@ -1,0 +1,78 @@
+[
+  {
+    "id": "paracetamol",
+    "th": "พาราเซตามอล",
+    "en": "Paracetamol",
+    "brands": [
+      "Sara",
+      "Tylenol",
+      "Tempra",
+      "Panadol",
+      "Calpol"
+    ],
+    "synonyms": [
+      "Acetaminophen",
+      "APAP",
+      "พารา",
+      "ซาร่า",
+      "ไทลินอล",
+      "เทมปร้า",
+      "พานาดอล"
+    ]
+  },
+  {
+    "id": "ibuprofen",
+    "th": "ไอบูโพรเฟน",
+    "en": "Ibuprofen",
+    "brands": [
+      "Brufen",
+      "Nurofen",
+      "Advil"
+    ],
+    "synonyms": [
+      "ไอบู",
+      "บรูเฟน",
+      "นูโรเฟน"
+    ]
+  },
+  {
+    "id": "mefenamic-acid",
+    "th": "กรดเมเฟนามิก",
+    "en": "Mefenamic Acid",
+    "brands": [
+      "Ponstan",
+      "Ponstel"
+    ],
+    "synonyms": [
+      "Mefenamic",
+      "เมเฟนามิก",
+      "พอนสแตน"
+    ]
+  },
+  {
+    "id": "diclofenac",
+    "th": "ไดโคลฟีแนค",
+    "en": "Diclofenac",
+    "brands": [
+      "Voltaren",
+      "Cataflam"
+    ],
+    "synonyms": [
+      "ไดโคลฟีแนค",
+      "โวลทาเรน",
+      "คาทาฟแลม"
+    ]
+  },
+  {
+    "id": "celecoxib",
+    "th": "เซเลค็อกซิบ",
+    "en": "Celecoxib",
+    "brands": [
+      "Celebrex"
+    ],
+    "synonyms": [
+      "เซเลค็อกซิบ",
+      "เซเลเบร็กซ์"
+    ]
+  }
+]

@@ -1,59 +1,10 @@
-// Converts between the API drug/category shape (same as data/*.json entries,
-// plus `published`) and SQLite columns. Also holds the zod schemas.
+// Converts between the drug JSON shape (same as data/drugs.json entries) and
+// SQLite columns. Everything without a column of its own lives in
+// content_json, so no field is lost on seed, admin save, or export.
+// Schemas live in ./schema.js.
 "use strict";
 
-const { z } = require("zod");
-
-const slug = z.string().regex(/^[a-z0-9][a-z0-9-]*$/, "ใช้ได้เฉพาะ a-z, 0-9 และ -").max(60);
-const bi = z
-  .object({ th: z.string().max(4000).optional(), en: z.string().max(4000).optional() })
-  .optional()
-  .nullable();
-const urlOrEmpty = z.union([z.string().url().max(500), z.literal("")]).optional().nullable();
-
-const drugSchema = z.object({
-  id: slug,
-  category: z.string().max(60).nullable().optional(),
-  name: z.object({ th: z.string().trim().min(1).max(200), en: z.string().trim().min(1).max(200) }),
-  photo: z.string().max(300).nullable().optional(),
-  structure: z.string().max(300).nullable().optional(),
-  indications: bi,
-  dosage: bi,
-  sideEffects: bi,
-  warnings: bi,
-  efficacy: z
-    .object({
-      score: z.number().min(0).max(5).optional(),
-      th: z.string().max(9000).optional(),
-      en: z.string().max(9000).optional(),
-      source: urlOrEmpty
-    })
-    .nullable()
-    .optional(),
-  safety: z
-    .object({
-      score: z.number().min(0).max(5).optional(),
-      th: z.string().max(9000).optional(),
-      en: z.string().max(9000).optional(),
-      source: urlOrEmpty
-    })
-    .nullable()
-    .optional(),
-  interactions: bi,
-  price: z
-    .object({ range: bi, level: z.number().min(0).max(5).optional() })
-    .nullable()
-    .optional(),
-  published: z.boolean().optional()
-});
-
-const categorySchema = z.object({
-  id: slug,
-  name: z.object({ th: z.string().trim().min(1).max(200), en: z.string().trim().min(1).max(200) }),
-  color: z.string().max(20).nullable().optional(),
-  desc: bi,
-  sort: z.number().int().optional()
-});
+const { drugSchema, vaccineSchema, categorySchema } = require("./schema");
 
 function parse(json, fallback) {
   if (json == null) return fallback;
@@ -64,31 +15,83 @@ function parse(json, fallback) {
   }
 }
 
-function drugRowToApi(r) {
+// Drop "", null, undefined, {} and [] recursively so stored JSON stays tidy.
+function prune(v) {
+  if (Array.isArray(v)) {
+    const out = v.map(prune).filter((x) => x !== undefined);
+    return out.length ? out : undefined;
+  }
+  if (v && typeof v === "object") {
+    const out = {};
+    for (const [k, val] of Object.entries(v)) {
+      const p = prune(val);
+      if (p !== undefined) out[k] = p;
+    }
+    return Object.keys(out).length ? out : undefined;
+  }
+  if (v === "" || v == null) return undefined;
+  return v;
+}
+
+const COLUMN_KEYS = new Set([
+  "id", "name", "category", "photo", "structure",
+  "efficacy", "safety", "price", "interactions",
+  "published", "sort", "updated_at"
+]);
+
+// Row → the public JSON shape (what data/drugs.json holds).
+function rowToDrugJSON(r) {
   const content = parse(r.content_json, {});
+  const { interactionList, interactionNote, interactionSource, ...rest } = content;
+
+  const out = { id: r.id, name: { th: r.name_th, en: r.name_en }, category: r.category_id };
+  if (r.photo) out.photo = r.photo;
+  if (r.structure) out.structure = r.structure;
+  Object.assign(out, rest);
+
+  const efficacy = parse(r.efficacy_json, null);
+  if (efficacy) out.efficacy = efficacy;
+  const safety = parse(r.safety_json, null);
+  if (safety) out.safety = safety;
+
+  if (r.interactions_th || r.interactions_en || interactionList) {
+    out.interactions = { th: r.interactions_th || "", en: r.interactions_en || "" };
+    if (interactionList) out.interactions.list = interactionList;
+    if (interactionNote) out.interactions.note = interactionNote;
+    if (interactionSource) out.interactions.source = interactionSource;
+  }
+
+  const price = parse(r.price_json, null);
+  if (price) out.price = price;
+  return out;
+}
+
+// Row → admin API shape: public shape plus bookkeeping fields.
+function drugRowToApi(r) {
   return {
-    id: r.id,
-    category: r.category_id,
-    name: { th: r.name_th, en: r.name_en },
-    photo: r.photo || "",
-    structure: r.structure || "",
-    indications: content.indications || { th: "", en: "" },
-    dosage: content.dosage || { th: "", en: "" },
-    sideEffects: content.sideEffects || { th: "", en: "" },
-    warnings: content.warnings || { th: "", en: "" },
-    efficacy: parse(r.efficacy_json, null),
-    safety: parse(r.safety_json, null),
-    interactions: { th: r.interactions_th || "", en: r.interactions_en || "" },
-    price: parse(r.price_json, null),
+    ...rowToDrugJSON(r),
     published: !!r.published,
     sort: r.sort,
     updated_at: r.updated_at
   };
 }
 
-// Returns named params for the drugs INSERT/UPDATE statements.
+// Drug JSON → named params for the drugs INSERT/UPDATE statements.
 function drugApiToColumns(d, userId) {
-  const clean = (b) => (b && (b.th || b.en) ? { th: b.th || "", en: b.en || "" } : null);
+  const content = {};
+  for (const [k, v] of Object.entries(d)) {
+    if (!COLUMN_KEYS.has(k)) content[k] = v;
+  }
+  const inter = d.interactions || {};
+  content.interactionList = inter.list;
+  content.interactionNote = inter.note;
+  content.interactionSource = inter.source;
+
+  const json = (v) => {
+    const p = prune(v);
+    return p === undefined ? null : JSON.stringify(p);
+  };
+
   return {
     id: d.id,
     category_id: d.category || null,
@@ -96,35 +99,15 @@ function drugApiToColumns(d, userId) {
     name_en: d.name.en,
     photo: d.photo || null,
     structure: d.structure || null,
-    content_json: JSON.stringify({
-      indications: clean(d.indications),
-      dosage: clean(d.dosage),
-      sideEffects: clean(d.sideEffects),
-      warnings: clean(d.warnings)
-    }),
-    efficacy_json: d.efficacy && (d.efficacy.th || d.efficacy.en || d.efficacy.score != null)
-      ? JSON.stringify(pruneEmpty(d.efficacy))
-      : null,
-    safety_json: d.safety && (d.safety.th || d.safety.en || d.safety.score != null)
-      ? JSON.stringify(pruneEmpty(d.safety))
-      : null,
-    price_json: d.price && (d.price.level != null || (d.price.range && (d.price.range.th || d.price.range.en)))
-      ? JSON.stringify(pruneEmpty({ range: clean(d.price.range), level: d.price.level }))
-      : null,
-    interactions_th: d.interactions?.th || null,
-    interactions_en: d.interactions?.en || null,
+    content_json: JSON.stringify(prune(content) || {}),
+    efficacy_json: json(d.efficacy),
+    safety_json: json(d.safety),
+    price_json: json(d.price),
+    interactions_th: inter.th || null,
+    interactions_en: inter.en || null,
     published: d.published === false ? 0 : 1,
     updated_by: userId || null
   };
-}
-
-function pruneEmpty(obj) {
-  const out = {};
-  for (const [k, v] of Object.entries(obj)) {
-    if (v === "" || v == null) continue;
-    out[k] = v;
-  }
-  return out;
 }
 
 function categoryRowToApi(r) {
@@ -135,7 +118,10 @@ function categoryRowToApi(r) {
 
 module.exports = {
   drugSchema,
+  vaccineSchema,
   categorySchema,
+  prune,
+  rowToDrugJSON,
   drugRowToApi,
   drugApiToColumns,
   categoryRowToApi

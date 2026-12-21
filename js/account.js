@@ -23,29 +23,69 @@
     return (window.I18N ? I18N.getLang() : document.documentElement.lang) === "en";
   }
 
+  // null until the first /api/auth/me call settles. On GitHub Pages there is
+  // no server: the request 404s (or fails), so account features stay hidden.
+  var apiAvailable = null;
+
   function me() {
     if (!mePromise) {
       mePromise = fetch("/api/auth/me")
-        .then(function (r) { return r.ok ? r.json().then(function (d) { return d.user; }) : null; })
-        .catch(function () { return null; });
+        .then(function (r) {
+          // 401 = server is up but nobody is signed in.
+          apiAvailable = r.ok || r.status === 401;
+          return r.ok ? r.json().then(function (d) { return d.user; }) : null;
+        })
+        .catch(function () { apiAvailable = false; return null; });
     }
     return mePromise;
   }
 
+  // ─── Favorites: always kept in localStorage, synced to the server
+  // when signed in on a local install. ────────────────────────────
+  var FAV_KEY = "pharrex:favorites";
+
+  function readLocalFavs() {
+    try {
+      var arr = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch (e) {
+      return new Set();
+    }
+  }
+
+  function writeLocalFavs(set) {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(set))); } catch (e) {}
+  }
+
   function favorites() {
     if (favCache) return Promise.resolve(favCache);
-    return jsonFetch("/api/account/favorites")
-      .then(function (d) { favCache = new Set(d.favorites || []); return favCache; })
-      .catch(function () { favCache = new Set(); return favCache; });
+    var local = readLocalFavs();
+    return me().then(function (user) {
+      if (!user) return local;
+      return jsonFetch("/api/account/favorites")
+        .then(function (d) {
+          (d.favorites || []).forEach(function (id) { local.add(id); });
+          return local;
+        })
+        .catch(function () { return local; });
+    }).then(function (set) {
+      favCache = set;
+      writeLocalFavs(set);
+      return set;
+    });
   }
 
   function toggleFavorite(id) {
     return favorites().then(function (set) {
       var had = set.has(id);
-      return jsonFetch("/api/account/favorites/" + encodeURIComponent(id), {
-        method: had ? "DELETE" : "PUT"
-      }).then(function () {
-        if (had) set.delete(id); else set.add(id);
+      if (had) set.delete(id); else set.add(id);
+      writeLocalFavs(set);
+      return me().then(function (user) {
+        if (user) {
+          jsonFetch("/api/account/favorites/" + encodeURIComponent(id), {
+            method: had ? "DELETE" : "PUT"
+          }).catch(function () {});
+        }
         return !had;
       });
     });
@@ -83,6 +123,7 @@
 
     function paint(u) {
       nav.innerHTML = "";
+      if (!apiAvailable) return; // static hosting: no sign-in to offer
       if (!u) {
         var a = document.createElement("a");
         a.className = "account-link";

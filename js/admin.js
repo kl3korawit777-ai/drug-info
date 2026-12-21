@@ -321,6 +321,27 @@
     pubFs.appendChild(el("label", null, "เผยแพร่ (แสดงบนเว็บสาธารณะ)"));
     form.appendChild(pubFs);
 
+    var brandsInput = textField(form, "ชื่อการค้า", (drug.brandNames || []).join(", "), {
+      placeholder: "Sara, Tylenol",
+      hint: "คั่นด้วยจุลภาค ใช้ในช่องค้นหา"
+    });
+
+    var statusFs = el("div", "admin-field");
+    statusFs.appendChild(el("label", null, "สถานะข้อมูล"));
+    var statusSel = el("select", "admin-input");
+    [["draft", "draft — ยังไม่ตรวจทาน"], ["reviewed", "reviewed — ตรวจทานแล้ว"]].forEach(function (o) {
+      var opt = el("option", null, o[1]);
+      opt.value = o[0];
+      if ((drug.status || "draft") === o[0]) opt.selected = true;
+      statusSel.appendChild(opt);
+    });
+    statusFs.appendChild(statusSel);
+    form.appendChild(statusFs);
+    var reviewedInput = textField(form, "วันที่ตรวจทาน", drug.reviewedAt, {
+      type: "date",
+      hint: "ต้องใส่เมื่อสถานะเป็น reviewed"
+    });
+
     form.appendChild(el("hr", "admin-hr"));
 
     var readInd = bipair(form, "สรรพคุณ / ข้อบ่งใช้", drug.indications, true);
@@ -367,7 +388,9 @@
       e.preventDefault();
       errBox.hidden = true;
 
-      var payload = {
+      // Start from the stored drug so fields without a form control
+      // (summary, references, interaction cards, ...) are kept.
+      var payload = Object.assign({}, drug, {
         id: (isNew ? idInput.value.trim() : drug.id),
         name: readName(),
         category: sel.value || null,
@@ -378,11 +401,16 @@
         dosage: readDos(),
         sideEffects: readSide(),
         warnings: readWarn(),
-        interactions: readInter(),
-        efficacy: Object.assign({ score: num(effScore.value), source: effSource.value.trim() }, readEff()),
-        safety: Object.assign({ score: num(safScore.value) }, readSaf()),
-        price: { range: readPrice(), level: num(priceLevel.value) }
-      };
+        interactions: Object.assign({}, drug.interactions, readInter()),
+        efficacy: Object.assign({}, drug.efficacy, { score: num(effScore.value), source: effSource.value.trim() }, readEff()),
+        safety: Object.assign({}, drug.safety, { score: num(safScore.value) }, readSaf()),
+        price: { range: readPrice(), level: num(priceLevel.value) },
+        brandNames: brandsInput.value.split(",").map(function (s) { return s.trim(); }).filter(Boolean),
+        status: statusSel.value,
+        reviewedAt: reviewedInput.value || undefined
+      });
+      delete payload.sort;
+      delete payload.updated_at;
 
       save.disabled = true;
       save.textContent = "กำลังบันทึก…";

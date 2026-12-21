@@ -5,14 +5,15 @@
   var drugs = [];
   var categories = [];
   var activeCategory = "";
+  var query = "";
   var favOnly = false;
-  var me = null;
   var favs = new Set();
 
   var gridEl = document.getElementById("drug-grid");
   var emptyEl = document.getElementById("empty-state");
   var navEl = document.getElementById("catalog-nav");
   var navToggle = document.getElementById("nav-toggle");
+  var searchEl = document.getElementById("search-input");
 
   if (navToggle && navEl) {
     navToggle.addEventListener("click", function () {
@@ -37,11 +38,37 @@
   function readStateFromURL() {
     var p = new URLSearchParams(window.location.search);
     activeCategory = p.get("cat") || "";
+    query = p.get("q") || "";
+    if (searchEl) searchEl.value = query;
+  }
+
+  // Lowercase and drop spaces, dots and dashes so "ibu", "Mefenamic-acid"
+  // and "ponstan 500" all match.
+  function norm(s) {
+    return String(s || "").toLowerCase().replace(/[\s.\-_/()]+/g, "");
+  }
+
+  function searchTerms(d) {
+    if (!d._terms) {
+      d._terms = [d.id, d.name.th, d.name.en]
+        .concat(d.brandNames || [], d.synonyms || [])
+        .concat((d.products || []).map(function (x) { return x.brand; }))
+        .map(norm)
+        .filter(Boolean);
+    }
+    return d._terms;
+  }
+
+  function matchesQuery(d) {
+    var q = norm(query);
+    if (!q) return true;
+    return searchTerms(d).some(function (t) { return t.indexOf(q) !== -1; });
   }
 
   function syncURL() {
     var p = new URLSearchParams();
     if (activeCategory) p.set("cat", activeCategory);
+    if (query.trim()) p.set("q", query.trim());
     var qs = p.toString();
     history.replaceState(null, "", qs ? "?" + qs : window.location.pathname);
   }
@@ -50,7 +77,7 @@
     return drugs.filter(function (d) {
       if (favOnly && !favs.has(d.id)) return false;
       if (activeCategory && d.category !== activeCategory) return false;
-      return true;
+      return matchesQuery(d);
     });
   }
 
@@ -113,7 +140,7 @@
       })
     );
 
-    if (me) {
+    if (window.Account) {
       navEl.appendChild(
         navItem(
           lang === "en" ? "★ Saved" : "★ ที่บันทึกไว้",
@@ -233,7 +260,14 @@
     }
     card.appendChild(h3);
 
-    if (me) card.appendChild(favButton(d.id));
+    if (d.brandNames && d.brandNames.length) {
+      var brands = document.createElement("p");
+      brands.className = "card-brands";
+      brands.textContent = d.brandNames.slice(0, 3).join(" · ");
+      card.appendChild(brands);
+    }
+
+    if (window.Account) card.appendChild(favButton(d.id));
 
     return card;
   }
@@ -263,6 +297,13 @@
     return btn;
   }
 
+  if (searchEl) {
+    searchEl.addEventListener("input", function () {
+      query = searchEl.value;
+      render();
+    });
+  }
+
   I18N.onChange(function () {
     renderSidebar();
     render();
@@ -273,11 +314,7 @@
       drugs = results[0];
       categories = results[1];
       readStateFromURL();
-      return (window.Account ? window.Account.me() : Promise.resolve(null));
-    })
-    .then(function (user) {
-      me = user;
-      return me && window.Account ? window.Account.favorites() : null;
+      return window.Account ? window.Account.favorites() : null;
     })
     .then(function (set) {
       if (set) favs = set;

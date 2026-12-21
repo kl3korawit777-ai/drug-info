@@ -5,6 +5,11 @@
 - ข้อมูลเนื้อหายาทุกอย่างต้องเขียนลง **ทั้ง** `data/drugs.json` และ `data/app.db` (`content_json` / `efficacy_json` / `safety_json` / `interactions_*`) และ `server/serialize.js` ต้อง emit ฟิลด์นั้นด้วย ไม่งั้น Export จะเขียนทับ
 - `node:sqlite` ไม่มี `db.transaction()` ใช้ `BEGIN` / `COMMIT` / `ROLLBACK`
 - `data/app.db` และ `.env` ไม่อยู่ใน git
+- กติกาข้อมูลอยู่ที่ `server/schema.js` (zod) ที่เดียว ทั้งหน้า Admin และ `npm run validate` ใช้ชุดเดียวกัน แก้ schema แล้วรัน `npm run build:schema` เพื่ออัปเดต `schema/*.schema.json`
+- ฟิลด์ที่ไม่มีคอลัมน์ของตัวเองเก็บใน `content_json` ทั้งก้อน (ผ่าน `drugApiToColumns` / `rowToDrugJSON` ใน `server/drug-model.js`) ไม่ต้องแก้ serialize.js ทีละฟิลด์อีก
+- ยาทุกตัวต้องมี `status` (`draft`/`reviewed`) ถ้า `reviewed` ต้องมี `reviewedAt` และ `source` ห้ามเป็น Google Docs
+- หลังแก้ข้อมูลยา: `npm run export` (เขียน drugs.json + search-index.json) แล้ว `npm run validate`
+- GitHub Actions (`.github/workflows/pages.yml`) รัน validate ก่อน deploy ถ้าไม่ผ่านจะไม่ deploy
 
 ## Project Hub
 

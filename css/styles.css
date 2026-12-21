@@ -308,6 +308,13 @@ main { flex: 1; }
   box-shadow: 0 0 0 3px var(--primary-soft);
 }
 
+.catalog-hero .search-wrap { margin: 18px 0 0; }
+.card-brands {
+  margin: 4px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* ─── Category Chips ─── */
 .category-bar {
   display: flex;
@@ -1606,4 +1613,22 @@ textarea.admin-input { min-height: 60px; resize: vertical; }
   .hero h1 { font-size: 1.5rem; }
   .hero { padding: 28px 0 4px; }
   .detail-card { padding: 20px; }
+}
+
+/* ─── Review status + brand names (drug page) ─── */
+.review-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+.review-draft { background: #fff4e0; color: #8a5300; }
+.review-ok { background: #e3f5ec; color: #1d6b47; }
+.detail-brands {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
 }

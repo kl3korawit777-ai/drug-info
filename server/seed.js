@@ -5,6 +5,7 @@
 const path = require("node:path");
 const fs = require("node:fs");
 const { db, DB_PATH } = require("./db");
+const { drugApiToColumns } = require("./drug-model");
 
 const DATA_DIR = path.join(__dirname, "..", "data");
 
@@ -68,27 +69,9 @@ function seed() {
   });
 
   drugs.forEach((d, i) => {
-    upsertDrug.run({
-      id: d.id,
-      category_id: d.category ?? null,
-      name_th: d.name?.th ?? d.id,
-      name_en: d.name?.en ?? d.id,
-      photo: d.photo ?? null,
-      structure: d.structure ?? null,
-      content_json: JSON.stringify({
-        indications: d.indications ?? null,
-        dosage: d.dosage ?? null,
-        sideEffects: d.sideEffects ?? null,
-        warnings: d.warnings ?? null
-      }),
-      efficacy_json: d.efficacy ? JSON.stringify(d.efficacy) : null,
-      safety_json: d.safety ? JSON.stringify(d.safety) : null,
-      price_json: d.price ? JSON.stringify(d.price) : null,
-      interactions_th: d.interactions?.th ?? null,
-      interactions_en: d.interactions?.en ?? null,
-      published: 1,
-      sort: i
-    });
+    // Same mapping as the admin API, so every field survives a re-seed.
+    const { updated_by, ...col } = drugApiToColumns(d, null);
+    upsertDrug.run({ ...col, published: 1, sort: i });
   });
 }
 

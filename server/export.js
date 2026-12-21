@@ -15,13 +15,23 @@ function writeJSON(name, value) {
   return { file: name, bytes: Buffer.byteLength(body) };
 }
 
+// Keep in step with scripts/build-search-index.js.
+function buildSearchIndex(drugs) {
+  return drugs.map((d) => {
+    const brands = new Set(d.brandNames || []);
+    (d.products || []).forEach((p) => p.brand && brands.add(p.brand));
+    return { id: d.id, th: d.name.th, en: d.name.en, brands: [...brands], synonyms: d.synonyms || [] };
+  });
+}
+
 function exportToFiles() {
   const categories = categoriesToJSON();
   const drugs = drugsToJSON();
   return {
     at: new Date().toISOString(),
     categories: { count: categories.length, ...writeJSON("categories.json", categories) },
-    drugs: { count: drugs.length, ...writeJSON("drugs.json", drugs) }
+    drugs: { count: drugs.length, ...writeJSON("drugs.json", drugs) },
+    searchIndex: writeJSON("search-index.json", buildSearchIndex(drugs))
   };
 }
 

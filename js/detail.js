@@ -627,7 +627,7 @@
 
     var h1 = document.createElement("h1");
     h1.textContent = primary;
-    if (me) h1.appendChild(favButton());
+    if (window.Account && drug) h1.appendChild(favButton());
     head.appendChild(h1);
 
     if (secondary) {
@@ -647,6 +647,25 @@
       cat.style.color = catInfo.color;
     }
     head.appendChild(cat);
+
+    // Review status: drafts are shown with a visible note until a pharmacist
+    // or teacher has checked them (board step 12).
+    var badge = document.createElement("span");
+    if (drug.status === "reviewed" && drug.reviewedAt) {
+      badge.className = "review-badge review-ok";
+      badge.textContent = (lang === "en" ? "Reviewed " : "ตรวจทานล่าสุด ") + drug.reviewedAt;
+    } else {
+      badge.className = "review-badge review-draft";
+      badge.textContent = lang === "en" ? "Draft: not yet reviewed" : "ร่าง: ยังไม่ได้ตรวจทาน";
+    }
+    head.appendChild(badge);
+
+    if (drug.brandNames && drug.brandNames.length) {
+      var brands = document.createElement("p");
+      brands.className = "detail-brands";
+      brands.textContent = (lang === "en" ? "Brand names: " : "ชื่อการค้า: ") + drug.brandNames.join(", ");
+      head.appendChild(brands);
+    }
 
     if (drug.summary && drug.summary[lang]) {
       var lead = document.createElement("p");
@@ -733,7 +752,7 @@
     })
     .then(function (user) {
       me = user;
-      return me && drug && window.Account ? window.Account.favorites() : null;
+      return drug && window.Account ? window.Account.favorites() : null;
     })
     .then(function (set) {
       if (set) isFav = set.has(drug.id);
