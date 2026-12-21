@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="เปรียบเทียบยาแบบเคียงกัน: ประสิทธิภาพ ความปลอดภัย ราคา และเหมาะกับใคร" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pharrex — ข้อมูลยา" />
+  <meta property="og:description" content="ค้นหาชื่อยา ดูสรรพคุณ ขนาดยา และข้อควรระวัง (เพื่อการศึกษาเท่านั้น)" />
+  <title data-i18n="siteTitle">ข้อมูลยา</title>
+  <link rel="icon" type="image/png" href="logo/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="catalog-body">
+  <canvas id="welcome-bg" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Pharrex — กลับหน้าแรก">
+        <img src="logo/pharrex-wordmark.png" alt="Pharrex" class="brand-logo" width="600" height="115" />
+      </a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="home.html" class="main-nav-link" data-i18n="navSearch">ค้นหายา</a>
+        <a href="compare.html" class="main-nav-link" aria-current="page" data-i18n="navCompare">เปรียบเทียบยา</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="th">TH</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="compare-page">
+    <div class="compare-inner">
+      <h1 class="catalog-title" data-i18n="cmpTitle">เปรียบเทียบยา</h1>
+      <p class="catalog-sub" data-i18n="cmpSub">เลือกยาที่อยากเทียบ ได้สูงสุด 3 ตัว</p>
+      <div id="compare-picker" class="compare-picker" role="group" aria-label="เลือกยา"></div>
+      <p id="compare-hint" class="compare-hint" aria-live="polite"></p>
+      <div id="compare-table" class="compare-table-wrap"></div>
+      <div class="compare-notes">
+        <div class="compare-note"><p class="compare-note-title" data-i18n="cmpScoreTitle">คะแนนมาจากไหน</p><p data-i18n="cmpScoreBody"></p></div>
+        <div class="compare-note"><p class="compare-note-title" data-i18n="cmpPriceTitle">ราคา</p><p data-i18n="cmpPriceBody"></p></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/csrf.js"></script>
+  <script src="js/welcome-bg.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/compare-store.js"></script>
+  <script src="js/compare.js"></script>
+</body>
+</html>

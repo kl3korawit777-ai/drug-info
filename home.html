@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="logo/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body class="catalog-body">
@@ -22,6 +22,10 @@
       <a href="index.html" class="brand" aria-label="Pharrex — กลับหน้าแรก">
         <img src="logo/pharrex-wordmark.png" alt="Pharrex" class="brand-logo" width="600" height="115" />
       </a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="home.html" class="main-nav-link" aria-current="page" data-i18n="navSearch">ค้นหายา</a>
+        <a href="compare.html" class="main-nav-link" data-i18n="navCompare">เปรียบเทียบยา</a>
+      </nav>
       <div class="lang-switch" role="group" aria-label="Language">
         <button type="button" class="lang-btn" data-lang="th">TH</button>
         <button type="button" class="lang-btn" data-lang="en">EN</button>
@@ -47,10 +51,16 @@
                  aria-label="ค้นหายา" placeholder="พิมพ์ชื่อยา..."
                  data-i18n-attr="placeholder:searchPlaceholder,aria-label:searchPlaceholder" />
         </div>
+        <div id="search-suggest" class="search-suggest"></div>
       </section>
 
       <section id="drug-grid" class="drug-grid" aria-live="polite"></section>
       <p id="empty-state" class="empty-state" hidden data-i18n="noResults">ไม่พบยาที่ค้นหา</p>
+      <div id="compare-tray" class="compare-tray" hidden>
+        <span class="compare-tray-text"><span data-i18n="trayText">เลือกไว้เทียบ</span> <b id="compare-tray-names"></b></span>
+        <button type="button" id="compare-tray-clear" class="compare-tray-clear" data-i18n="trayClear">ล้าง</button>
+        <a href="compare.html" class="compare-tray-go" data-i18n="trayGo">เปรียบเทียบเลย →</a>
+      </div>
     </div>
   </main>
 
@@ -59,6 +69,7 @@
   <script src="js/welcome-bg.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/account.js"></script>
+  <script src="js/compare-store.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

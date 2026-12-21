@@ -1632,3 +1632,197 @@ textarea.admin-input { min-height: 60px; resize: vertical; }
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+/* ═══ 2026-12 redesign: calmer type, richer cards, compare ═══ */
+body,
+.catalog-body,
+.catalog-title,
+.detail-card h1,
+.detail-card h2 {
+  font-family: "IBM Plex Sans Thai", "Noto Sans Thai", "Segoe UI", system-ui, sans-serif;
+}
+.catalog-title { font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; }
+.catalog-body::before { background: rgba(244, 247, 251, 0.93); }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Header menu */
+.main-nav { display: flex; gap: 4px; flex: 1 1 auto; margin: 0 20px; }
+.main-nav-link {
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #3d4b63;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.15s, color 0.15s;
+}
+.main-nav-link:hover { background: var(--primary-soft); color: var(--primary); }
+.main-nav-link[aria-current="page"] { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+@media (max-width: 560px) {
+  .main-nav { order: 3; flex-basis: 100%; margin: 0; }
+}
+
+/* Search */
+.catalog-hero .search-input { border-radius: 16px; padding: 16px 20px; font-size: 1.05rem; }
+.search-suggest { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.search-suggest-label { font-size: 0.9rem; color: var(--muted); }
+.search-chip {
+  min-height: 38px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: #3d4b63;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.search-chip:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Drug cards */
+.drug-grid-inner,
+.drug-grid:not(:has(.category-section)) {
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+.drug-card {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding: 18px;
+  min-height: 0;
+  border-radius: 18px;
+  border-color: #e3e8f0;
+  box-shadow: none;
+}
+.drug-card:hover { border-color: #c9d4e6; box-shadow: 0 10px 30px rgba(20, 40, 80, 0.1); }
+.card-top { display: flex; align-items: flex-start; gap: 10px; }
+.card-titles { flex: 1; min-width: 0; }
+.card-cat {
+  display: inline-block;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+}
+.drug-card .card-name { margin: 8px 0 0; font-size: 1.2rem; font-weight: 700; line-height: 1.3; }
+.card-link { color: var(--text); text-decoration: none; }
+.card-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card-link:hover { color: var(--primary); }
+.drug-card .card-en { margin: 2px 0 0; font-size: 0.88rem; color: var(--muted); }
+.drug-card .card-brands { margin: 0; font-size: 0.88rem; color: #3d4b63; }
+.drug-card .fav-btn,
+.card-compare { position: relative; z-index: 1; }
+.drug-card .fav-btn {
+  top: auto; right: auto; transform: none;
+  width: 44px; height: 44px; flex: none;
+  border: 1px solid #e3e8f0; border-radius: 12px; background: var(--surface);
+}
+.drug-card .fav-btn:hover { transform: none; border-color: #f2b705; }
+.card-scores { display: flex; flex-direction: column; gap: 8px; }
+.card-score { display: flex; align-items: center; gap: 10px; font-size: 0.82rem; }
+.card-score-label { width: 86px; color: var(--muted); }
+.card-score-track { flex: 1; height: 8px; border-radius: 99px; background: #e8eef6; overflow: hidden; min-width: 60px; }
+.card-score-fill { display: block; height: 100%; border-radius: 99px; background: var(--primary); }
+.card-score-saf .card-score-fill { background: var(--accent); }
+.card-score-num { width: 30px; text-align: right; }
+.card-foot { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 2px; }
+.card-status { margin-right: auto; padding: 3px 10px; font-size: 0.75rem; font-weight: 600; border-radius: 999px; }
+.card-status.is-draft { background: #fff3dc; color: #7a4b00; }
+.card-status.is-reviewed { background: #e3f3ee; color: #17694f; }
+.card-compare {
+  min-height: 40px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #3d4b63;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+}
+.card-compare:hover { border-color: var(--accent); }
+.card-compare.on { color: #0f6a84; background: #e2f4fa; border-color: var(--accent); }
+.card-compare.shake { animation: shake 0.35s; }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+/* Floating compare tray */
+.compare-tray {
+  position: sticky;
+  bottom: 16px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 12px 14px 12px 20px;
+  color: #fff;
+  background: #14213d;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(20, 33, 61, 0.25);
+  animation: fadeUp 0.25s ease-out both;
+}
+.compare-tray[hidden] { display: none; }
+.compare-tray-text { flex: 1 1 220px; }
+.compare-tray-clear {
+  min-height: 44px; padding: 8px 14px; font: inherit; color: #fff;
+  background: transparent; border: 1px solid #3d4b63; border-radius: 10px; cursor: pointer;
+}
+.compare-tray-go {
+  padding: 10px 18px; font-weight: 700; color: #fff; text-decoration: none;
+  background: var(--accent); border-radius: 10px;
+}
+.compare-tray-go:hover { background: #128aa9; }
+
+/* Compare page */
+.compare-page { flex: 1; }
+.compare-inner { max-width: 1180px; margin: 0 auto; padding: 36px clamp(20px, 5vw, 48px) 64px; display: flex; flex-direction: column; gap: 18px; }
+.compare-inner .catalog-sub { margin-top: -10px; }
+.compare-picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.compare-chip {
+  min-height: 44px; padding: 8px 16px; font: inherit; font-weight: 600; color: #3d4b63;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 999px; cursor: pointer;
+}
+.compare-chip.on { color: #fff; background: var(--primary); border-color: var(--primary); }
+.compare-hint { margin: -6px 0 0; min-height: 1.4em; font-size: 0.9rem; color: #8a5300; }
+.compare-table-wrap { overflow-x: auto; }
+.compare-table {
+  width: 100%; min-width: 820px;
+  border-collapse: separate; border-spacing: 0; overflow: clip;
+  background: var(--surface); border: 1px solid #e3e8f0; border-radius: 16px;
+}
+.compare-table th, .compare-table td {
+  padding: 16px; text-align: left; vertical-align: top;
+  border-bottom: 1px solid #e3e8f0; font-size: 0.95rem; line-height: 1.6;
+}
+.compare-table thead th { background: #f4f7fb; font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+.compare-table tbody tr:last-child th, .compare-table tbody tr:last-child td { border-bottom: 0; }
+.compare-name { display: block; font-size: 1.08rem; font-weight: 700; color: var(--text); text-decoration: none; }
+.compare-name:hover { color: var(--primary); }
+.compare-brands { display: block; font-size: 0.82rem; font-weight: 400; color: var(--muted); }
+.compare-table .card-score-track { max-width: 90px; }
+.compare-best {
+  display: inline-block; margin-top: 6px; padding: 2px 8px;
+  font-size: 0.75rem; font-weight: 700; color: #17694f; background: #e3f3ee; border-radius: 999px;
+}
+.compare-fit { color: #3d4b63; }
+.compare-empty { padding: 40px 16px; text-align: center; color: var(--muted); background: var(--surface); border: 1px dashed var(--border); border-radius: 16px; }
+.compare-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.compare-note { padding: 18px; background: var(--surface); border: 1px solid #e3e8f0; border-radius: 16px; }
+.compare-note p { margin: 0; font-size: 0.95rem; line-height: 1.6; color: #3d4b63; }
+.compare-note .compare-note-title { margin-bottom: 6px; font-size: 0.82rem; font-weight: 700; color: #0f6a84; }
+
+/* Interaction filter chips */
+button.ix-chip { font: inherit; font-size: 0.85rem; cursor: pointer; min-height: 36px; }
+button.ix-chip.ix-all { color: #3d4b63; background: var(--surface); border-color: var(--border); }
+button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
+.ix-card[hidden] { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .compare-tray, .card-compare.shake { animation: none; }
+}
+.category-section .card-cat { display: none; }
+.category-section .drug-card .card-name { margin-top: 0; }

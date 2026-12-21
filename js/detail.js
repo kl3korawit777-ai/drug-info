@@ -259,23 +259,45 @@
     if (!list.length) return easySection(id, labelKey, data[lang]);
 
     return section(id, labelKey, function (wrap) {
-      // legend
+      // legend doubles as a filter: tap a level to show only those cards
       var legend = document.createElement("div");
       legend.className = "ix-legend";
-      ["good", "ok", "warn"].forEach(function (lv) {
-        if (!list.some(function (x) { return x.level === lv; })) return;
-        var chip = document.createElement("span");
-        chip.className = "ix-chip ix-" + lv;
-        chip.appendChild(ixIcon(lv));
-        chip.appendChild(document.createTextNode(I18N.t(IX_LABEL[lv])));
-        legend.appendChild(chip);
+      legend.setAttribute("role", "group");
+      var levels = ["good", "ok", "warn"].filter(function (lv) {
+        return list.some(function (x) { return (x.level || "warn") === lv; });
       });
+      var chips = [];
+      function applyFilter(level) {
+        chips.forEach(function (c) {
+          var on = c.getAttribute("data-level") === level;
+          c.classList.toggle("active", on);
+          c.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        wrap.querySelectorAll(".ix-card").forEach(function (card) {
+          card.hidden = level !== "all" && card.getAttribute("data-level") !== level;
+        });
+      }
+      function chipFor(level, label) {
+        var chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "ix-chip ix-" + level;
+        chip.setAttribute("data-level", level);
+        if (level !== "all") chip.appendChild(ixIcon(level));
+        chip.appendChild(document.createTextNode(label));
+        chip.addEventListener("click", function () { applyFilter(level); });
+        chips.push(chip);
+        legend.appendChild(chip);
+      }
+      if (levels.length > 1) chipFor("all", I18N.t("ixAll"));
+      levels.forEach(function (lv) { chipFor(lv, I18N.t(IX_LABEL[lv])); });
       wrap.appendChild(legend);
+      if (levels.length > 1) setTimeout(function () { applyFilter("all"); }, 0);
 
       list.forEach(function (item) {
         var lv = item.level || "warn";
         var card = document.createElement("article");
         card.className = "ix-card ix-" + lv;
+        card.setAttribute("data-level", lv);
 
         var head = document.createElement("div");
         head.className = "ix-head";

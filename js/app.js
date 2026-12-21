@@ -233,43 +233,138 @@
     }
 
     emptyEl.hidden = list.length !== 0;
+    renderTray();
     syncURL();
   }
 
-  function createCard(d, lang) {
-    var card = document.createElement("a");
-    card.className = "drug-card";
-    card.href = "drug.html?id=" + encodeURIComponent(d.id);
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
 
+  function scoreBar(label, score, kind) {
+    var row = el("div", "card-score card-score-" + kind);
+    row.appendChild(el("span", "card-score-label", label));
+    var track = el("span", "card-score-track");
+    var fill = el("span", "card-score-fill");
+    var s = Math.max(0, Math.min(5, Math.round(score)));
+    fill.style.width = s * 20 + "%";
+    track.appendChild(fill);
+    row.appendChild(track);
+    row.appendChild(el("b", "card-score-num", s + "/5"));
+    return row;
+  }
+
+  function createCard(d, lang) {
+    var card = el("article", "drug-card");
     var catColor = getCategoryColor(d.category);
 
-    // Left accent bar keyed to the category colour
-    var stripe = document.createElement("span");
-    stripe.className = "card-stripe";
-    stripe.style.background = catColor;
-    card.appendChild(stripe);
+    var top = el("div", "card-top");
+    var titles = el("div", "card-titles");
+    var chip = el("span", "card-cat", getCategoryName(d.category));
+    chip.style.color = catColor;
+    chip.style.background = catColor + "1a";
+    titles.appendChild(chip);
 
-    var h3 = document.createElement("h3");
-    var primary = d.name[lang] || d.name.th || d.name.en;
-    h3.textContent = primary;
-    if (lang === "th" && d.name.en && d.name.en !== primary) {
-      var en = document.createElement("span");
-      en.className = "card-en";
-      en.textContent = " (" + d.name.en + ")";
-      h3.appendChild(en);
-    }
-    card.appendChild(h3);
+    var h3 = el("h3", "card-name");
+    var link = el("a", "card-link", d.name[lang] || d.name.th || d.name.en);
+    link.href = "drug.html?id=" + encodeURIComponent(d.id);
+    h3.appendChild(link);
+    titles.appendChild(h3);
+    var other = lang === "th" ? d.name.en : d.name.th;
+    if (other) titles.appendChild(el("p", "card-en", other));
+    top.appendChild(titles);
+    if (window.Account) top.appendChild(favButton(d.id));
+    card.appendChild(top);
 
     if (d.brandNames && d.brandNames.length) {
-      var brands = document.createElement("p");
-      brands.className = "card-brands";
-      brands.textContent = d.brandNames.slice(0, 3).join(" · ");
-      card.appendChild(brands);
+      card.appendChild(el("p", "card-brands", d.brandNames.slice(0, 3).join(" · ")));
     }
 
-    if (window.Account) card.appendChild(favButton(d.id));
+    var eff = d.efficacy && typeof d.efficacy.score === "number" ? d.efficacy.score : null;
+    var saf = d.safety && typeof d.safety.score === "number" ? d.safety.score : null;
+    if (eff !== null || saf !== null) {
+      var scores = el("div", "card-scores");
+      if (eff !== null) scores.appendChild(scoreBar(I18N.t("scoreEff"), eff, "eff"));
+      if (saf !== null) scores.appendChild(scoreBar(I18N.t("scoreSafe"), saf, "saf"));
+      card.appendChild(scores);
+    }
+
+    var foot = el("div", "card-foot");
+    var reviewed = d.status === "reviewed";
+    foot.appendChild(el("span", "card-status " + (reviewed ? "is-reviewed" : "is-draft"),
+      I18N.t(reviewed ? "statusReviewed" : "statusDraft")));
+    foot.appendChild(compareButton(d.id));
+    card.appendChild(foot);
 
     return card;
+  }
+
+  function compareButton(id) {
+    var on = window.CompareStore.has(id);
+    var btn = el("button", "card-compare" + (on ? " on" : ""), I18N.t(on ? "inCompare" : "addCompare"));
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.addEventListener("click", function () {
+      if (!window.CompareStore.toggle(id)) {
+        btn.classList.add("shake");
+        setTimeout(function () { btn.classList.remove("shake"); }, 400);
+        btn.title = I18N.t("cmpMax");
+        return;
+      }
+      var now = window.CompareStore.has(id);
+      btn.classList.toggle("on", now);
+      btn.textContent = I18N.t(now ? "inCompare" : "addCompare");
+      btn.setAttribute("aria-pressed", now ? "true" : "false");
+      renderTray();
+    });
+    return btn;
+  }
+
+  var trayEl = document.getElementById("compare-tray");
+  var trayNames = document.getElementById("compare-tray-names");
+  var trayClear = document.getElementById("compare-tray-clear");
+
+  function renderTray() {
+    if (!trayEl) return;
+    var lang = I18N.getLang();
+    var ids = window.CompareStore.get();
+    var names = ids.map(function (id) {
+      var d = drugs.find(function (x) { return x.id === id; });
+      return d ? d.name[lang] || d.name.th : null;
+    }).filter(Boolean);
+    trayEl.hidden = names.length === 0;
+    trayNames.textContent = names.join(", ");
+  }
+
+  if (trayClear) {
+    trayClear.addEventListener("click", function () {
+      window.CompareStore.clear();
+      render();
+    });
+  }
+
+  // A few brand names people actually type, as one-tap examples.
+  function renderSuggest() {
+    var box = document.getElementById("search-suggest");
+    if (!box) return;
+    box.innerHTML = "";
+    box.appendChild(el("span", "search-suggest-label", I18N.t("tryLabel")));
+    ["Sara", "Ponstan", "Voltaren", "Celebrex"].forEach(function (word) {
+      var b = el("button", "search-chip", word);
+      b.type = "button";
+      b.addEventListener("click", function () {
+        query = word;
+        searchEl.value = word;
+        activeCategory = "";
+        favOnly = false;
+        renderSidebar();
+        render();
+      });
+      box.appendChild(b);
+    });
   }
 
   function favButton(id) {
@@ -305,6 +400,7 @@
   }
 
   I18N.onChange(function () {
+    renderSuggest();
     renderSidebar();
     render();
   });
@@ -318,6 +414,7 @@
     })
     .then(function (set) {
       if (set) favs = set;
+      renderSuggest();
       renderSidebar();
       render();
     })
