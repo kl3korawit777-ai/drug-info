@@ -74,5 +74,43 @@
       "เซเลค็อกซิบ",
       "เซเลเบร็กซ์"
     ]
+  },
+  {
+    "id": "amoxicillin",
+    "th": "อะม็อกซิซิลลิน",
+    "en": "Amoxicillin",
+    "brands": [
+      "Amoxil",
+      "Ibiamox",
+      "Moxilen",
+      "Sia-mox",
+      "Pondnarin"
+    ],
+    "synonyms": [
+      "อะม็อกซี่",
+      "อะมอกซิซิลลิน",
+      "ยาแก้อักเสบแคปซูลแดง-เหลือง",
+      "Amoxycillin",
+      "Amox"
+    ]
+  },
+  {
+    "id": "azithromycin",
+    "th": "อะซิโทรมัยซิน",
+    "en": "Azithromycin",
+    "brands": [
+      "Zithromax",
+      "Zithrex",
+      "Azomax",
+      "Binozyt",
+      "Zitrotek"
+    ],
+    "synonyms": [
+      "อะซิโธรมัยซิน",
+      "ยาปฏิชีวนะ 3 วัน",
+      "Azithromycin dihydrate",
+      "Zithro",
+      "AZM"
+    ]
   }
 ]

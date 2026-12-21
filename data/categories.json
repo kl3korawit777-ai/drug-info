@@ -14,5 +14,13 @@
       "en": "NSAIDs"
     },
     "color": "#e0713a"
+  },
+  {
+    "id": "antibiotics",
+    "name": {
+      "th": "ยาปฏิชีวนะ",
+      "en": "Antibiotics"
+    },
+    "color": "#2f6fb0"
   }
 ]

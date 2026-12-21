@@ -1339,5 +1339,545 @@
       },
       "level": 5
     }
+  },
+  {
+    "id": "amoxicillin",
+    "name": {
+      "th": "อะม็อกซิซิลลิน",
+      "en": "Amoxicillin"
+    },
+    "category": "antibiotics",
+    "brandNames": [
+      "Amoxil",
+      "Ibiamox",
+      "Moxilen",
+      "Sia-mox",
+      "Pondnarin"
+    ],
+    "synonyms": [
+      "อะม็อกซี่",
+      "อะมอกซิซิลลิน",
+      "ยาแก้อักเสบแคปซูลแดง-เหลือง",
+      "Amoxycillin",
+      "Amox"
+    ],
+    "status": "draft",
+    "indications": {
+      "th": "ยาปฏิชีวนะกลุ่มเพนิซิลลิน ใช้รักษาการติดเชื้อแบคทีเรีย เช่น ปอดอักเสบชุมชน คออักเสบจากเชื้อสเตรปโตคอคคัสกลุ่มเอ หูชั้นกลางอักเสบ ไซนัสอักเสบ และการติดเชื้อทางเดินปัสสาวะ ไม่มีผลกับไวรัส จึงไม่ช่วยหวัดหรือไข้หวัดใหญ่",
+      "en": "A penicillin-class antibiotic for bacterial infections — community-acquired pneumonia, group A streptococcal pharyngitis, middle-ear infection, sinusitis and urinary tract infection. It has no effect on viruses, so it does not help a cold or influenza."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 500 มก. ทุก 8 ชั่วโมง หรือ 875 มก. ทุก 12 ชั่วโมง ขึ้นกับชนิดและความรุนแรงของการติดเชื้อ ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ผู้ที่ไตเสื่อมรุนแรงต้องปรับขนาดยา ต้องกินให้ครบคอร์สแม้อาการดีขึ้นแล้ว",
+      "en": "Adults: typically 500 mg every 8 hours or 875 mg every 12 hours, depending on the infection and its severity. Paediatric doses are calculated by body weight — follow the product label or ask a pharmacist. The dose must be reduced in severe kidney impairment. Finish the full course even after symptoms improve."
+    },
+    "sideEffects": {
+      "th": "ที่พบบ่อยคือคลื่นไส้และท้องเสีย ในการทดลองเทียบยาหลอก อะม็อกซิซิลลินเดี่ยวไม่ได้เพิ่มอาการท้องเสียอย่างมีนัยสำคัญ (OR 1.14; 95% CI 0.98–1.33) แต่สูตรผสมกับ clavulanic acid เพิ่มชัดเจน (OR 3.30; 2.23–4.87) ผื่นแพ้พบได้ ส่วนการแพ้รุนแรงแบบ anaphylaxis พบน้อยแต่เป็นอันตรายถึงชีวิต",
+      "en": "Nausea and diarrhoea are the common ones. In placebo-controlled trials, amoxicillin alone did not significantly increase diarrhoea (OR 1.14; 95% CI 0.98–1.33), while the clavulanic-acid combination clearly did (OR 3.30; 2.23–4.87). Rash occurs; severe anaphylactic allergy is rare but life-threatening."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้ยากลุ่ม β-lactam อย่างรุนแรง ไม่ควรใช้ในผู้ป่วยโรคโมโนนิวคลีโอซิส เพราะเกิดผื่นได้บ่อย อาจทำให้ท้องเสียรุนแรงจากเชื้อ Clostridioides difficile ได้แม้หยุดยาไปแล้วกว่า 2 เดือน ผู้ที่เคยถูกบันทึกว่าแพ้เพนิซิลลินส่วนใหญ่ไม่ได้แพ้จริง แต่การทดสอบต้องทำโดยแพทย์เท่านั้น ห้ามลองเอง",
+      "en": "Do not use in anyone with a history of severe β-lactam allergy, and avoid it in infectious mononucleosis, where rash is common. It can cause severe Clostridioides difficile diarrhoea even more than two months after the last dose. Most people labelled penicillin-allergic are not truly allergic, but only a doctor may test this — never self-test."
+    },
+    "properties": {
+      "th": "อะม็อกซิซิลลินทำลายการสร้างผนังเซลล์ของแบคทีเรีย โดยจับกับเอนไซม์ penicillin-binding protein (PBP) ที่ทำหน้าที่เชื่อมสาย peptidoglycan เข้าด้วยกัน งานในเชื้อ Escherichia coli พบว่ายากลุ่ม β-lactam ไม่ได้แค่หยุดเอนไซม์ แต่ทำให้เซลล์สร้างผนังใหม่แล้วย่อยทิ้งวนไปเรื่อย ๆ จนวัตถุดิบหมดและเซลล์ตาย (งานนี้ทดลองกับ mecillinam, cephalexin และ cefsulodin ไม่ได้ทดลองกับอะม็อกซิซิลลินโดยตรง) เชื้อดื้อยาได้ด้วยเอนไซม์ β-lactamase ที่ตัดวงแหวน β-lactam จึงมีสูตรผสม clavulanic acid เพื่อยับยั้งเอนไซม์นั้น ค่าครึ่งชีวิตราว 1 ชั่วโมง จึงต้องกินวันละหลายครั้ง",
+      "en": "Amoxicillin wrecks bacterial cell-wall construction by binding penicillin-binding proteins (PBPs), the enzymes that cross-link peptidoglycan strands. Work in Escherichia coli showed β-lactams do more than stall the enzyme: the cell keeps building wall material and degrading it in a futile cycle until its precursors run out and it dies (that study used mecillinam, cephalexin and cefsulodin, not amoxicillin itself). Bacteria resist it with β-lactamase enzymes that cut the β-lactam ring, which is why clavulanic acid is added to some products. Its half-life is about one hour, so it has to be taken several times a day."
+    },
+    "summary": {
+      "th": "ยาปฏิชีวนะตัวแรกที่แพทย์มักเลือกสำหรับการติดเชื้อแบคทีเรียที่พบบ่อย ได้ผลดี ราคาถูก และปลอดภัยพอจะใช้ในเด็กและหญิงตั้งครรภ์ จุดที่ต้องระวังที่สุดคือการแพ้ยา ไม่ใช่พิษต่ออวัยวะ องค์การอนามัยโลกจัดอยู่กลุ่ม Access ซึ่งเป็นกลุ่มที่ควรใช้เป็นตัวแรก",
+      "en": "The antibiotic doctors usually reach for first in common bacterial infections — effective, cheap, and safe enough for children and pregnancy. The main thing to watch is allergy rather than organ toxicity. The WHO places it in the Access group, the group meant to be used first."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับกับ penicillin-binding protein ทำให้แบคทีเรียสร้างผนังเซลล์ไม่สำเร็จและตาย ฆ่าเฉพาะเชื้อที่กำลังแบ่งตัว",
+          "en": "Binds penicillin-binding proteins so bacteria fail to build their cell wall and die; it kills only bacteria that are dividing."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ดีกว่ายาหลอกชัดเจนในปอดอักเสบเด็ก และไม่ด้อยกว่ายาปฏิชีวนะอื่นในภาพรวม เป็นตัวเลือกแรกของ WHO",
+          "en": "Clearly better than placebo in childhood pneumonia and no worse than other antibiotics overall; a WHO first choice."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยสำหรับคนส่วนใหญ่รวมถึงเด็กและหญิงตั้งครรภ์ ความเสี่ยงหลักคือการแพ้ยา ไม่ใช่พิษต่ออวัยวะ",
+          "en": "Safe for most people, including children and pregnancy; the main risk is allergy, not organ toxicity."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "น้อย ที่ต้องระวัง: วาร์ฟาริน (ติดตาม INR), เมโทเทรกเซตขนาดสูง, อัลโลพูรินอล (ผื่นบ่อยขึ้น)",
+          "en": "Few. Watch: warfarin (monitor INR), high-dose methotrexate, allopurinol (more rash)."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ปอดอักเสบชุมชนไม่รุนแรงทั้งเด็กและผู้ใหญ่ คออักเสบจากสเตรปโตคอคคัส และหญิงตั้งครรภ์ที่จำเป็นต้องใช้ยาปฏิชีวนะ",
+          "en": "Non-severe community-acquired pneumonia in children and adults, strep throat, and pregnant women who need an antibiotic."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Cho H, et al. (2014). Beta-lactam antibiotics induce a lethal malfunctioning of the bacterial cell wall synthesis machinery. Cell.",
+        "url": "https://doi.org/10.1016/j.cell.2014.11.017"
+      },
+      {
+        "cite": "Nagai K, et al. (2002). Effects of amino acid alterations in penicillin-binding proteins on PBP affinities in 18 clinical isolates of pneumococci. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.46.5.1273-1280.2002"
+      },
+      {
+        "cite": "Gibson PS, et al. (2022). The acquisition of clinically relevant amoxicillin resistance in Streptococcus pneumoniae requires ordered horizontal gene transfer of four loci. PLoS Pathog.",
+        "url": "https://doi.org/10.1371/journal.ppat.1010727"
+      },
+      {
+        "cite": "Potter-Schwartz M, et al. (2026). Effectiveness of amoxicillin and amoxicillin-clavulanate for community-acquired pneumonia in adults and children: systematic review and meta-analysis. BMJ Open.",
+        "url": "https://doi.org/10.1136/bmjopen-2025-112219"
+      },
+      {
+        "cite": "Bielicki JA, et al. (2021). Effect of amoxicillin dose and treatment duration on the need for antibiotic re-treatment in children with community-acquired pneumonia: the CAP-IT randomized clinical trial. JAMA.",
+        "url": "https://doi.org/10.1001/jama.2021.17843"
+      },
+      {
+        "cite": "Hedin K, et al. (2023). Different antibiotic treatments for group A streptococcal pharyngitis. Cochrane Database Syst Rev.",
+        "url": "https://doi.org/10.1002/14651858.CD004406.pub6"
+      },
+      {
+        "cite": "Gillies M, et al. (2014). Common harms from amoxicillin: a systematic review and meta-analysis of randomized placebo-controlled trials for any indication. CMAJ.",
+        "url": "https://doi.org/10.1503/cmaj.140848"
+      },
+      {
+        "cite": "Shenoy ES, et al. (2019). Evaluation and management of penicillin allergy: a review. JAMA.",
+        "url": "https://doi.org/10.1001/jama.2018.19283"
+      },
+      {
+        "cite": "Muanda FT, et al. (2017). Use of antibiotics during pregnancy and risk of major congenital malformations. Br J Clin Pharmacol.",
+        "url": "https://doi.org/10.1111/bcp.13364"
+      },
+      {
+        "cite": "Ronchera CL, et al. (1993). Pharmacokinetic interaction between high-dose methotrexate and amoxycillin. Ther Drug Monit.",
+        "url": "https://doi.org/10.1097/00007691-199310000-00004"
+      },
+      {
+        "cite": "Simmons KB, et al. (2018). Drug interactions between non-rifamycin antibiotics and hormonal contraception: a systematic review. Am J Obstet Gynecol.",
+        "url": "https://doi.org/10.1016/j.ajog.2017.07.003"
+      },
+      {
+        "cite": "Amoxicillin — US prescribing information, DailyMed (updated June 2024).",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dba39df-5df8-31aa-e053-2a95a90adae1"
+      },
+      {
+        "cite": "UK Access, Watch, Reserve and other classification for antibiotics (UK AWaRe), 2025.",
+        "url": "https://www.gov.uk/government/publications/uk-aware-antibiotic-classification/uk-access-watch-reserve-and-other-classification-for-antibiotics-uk-aware-antibiotic-classification"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ได้ผลดีกว่ายาหลอกในเด็กที่เป็นปอดอักเสบไม่รุนแรง (OR ของการรักษาล้มเหลว 0.73; 95% CI 0.62–0.86; 4 การทดลอง) และไม่พบความต่างชัดเจนเมื่อเทียบกับยาปฏิชีวนะตัวอื่น (OR ของการหาย 0.88; 0.56–1.38; 15 การทดลอง) แต่ในกลุ่มที่มีผลเพาะเชื้อ กำจัดเชื้อได้น้อยกว่ายาเปรียบเทียบ (OR 0.53; 0.32–0.87) เรื่องระยะเวลา ในเด็กปอดอักเสบ 824 คน การกิน 3 วันไม่ด้อยกว่า 7 วัน (ต้องให้ยาซ้ำ 12.5% เท่ากัน) แต่ไอนานกว่าเล็กน้อย 12 เทียบกับ 10 วัน",
+      "en": "It beats placebo in children with non-severe pneumonia (OR for treatment failure 0.73; 95% CI 0.62–0.86; 4 trials) and shows no clear difference against other antibiotics (OR for cure 0.88; 0.56–1.38; 15 trials) — though among culture-positive patients it cleared the organism less often than comparators (OR 0.53; 0.32–0.87). On duration, in 824 children with pneumonia a 3-day course was non-inferior to 7 days (12.5% needed re-treatment in both arms), with slightly longer cough: 12 days versus 10.",
+      "source": "https://doi.org/10.1136/bmjopen-2025-112219"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ความเสี่ยงหลักคือการแพ้ยา ไม่ใช่พิษสะสมต่ออวัยวะ ตัวยาเดี่ยวไม่เพิ่มท้องเสียอย่างมีนัยสำคัญ แต่สูตรผสม clavulanic acid เพิ่มราว 3 เท่า ในสหรัฐฯ มีคนรายงานว่าแพ้เพนิซิลลินราว 10% แต่แพ้จริงอย่างมีนัยสำคัญไม่ถึง 5% และราว 80% ของผู้ที่แพ้แบบ IgE จะทนยาได้หลังผ่านไปสิบปี ด้านการตั้งครรภ์ ไม่พบความสัมพันธ์กับความพิการแต่กำเนิดในทารก 139,938 คนที่แคนาดา ข้อควรระวังคือการทดลองหลายชิ้นรายงานผลข้างเคียงไม่ครบ ตัวเลขจริงจึงอาจสูงกว่าที่รายงาน",
+      "en": "The main risk is allergy, not cumulative organ toxicity. The drug alone does not significantly raise diarrhoea, but the clavulanic-acid combination roughly triples it. About 10% of people in the US report a penicillin allergy, yet fewer than 5% are truly allergic, and around 80% of those with IgE-mediated allergy tolerate the drug a decade later. In pregnancy, no link with birth defects was found across 139,938 Canadian infants. One caveat: many trials reported adverse events incompletely, so the true rates may be higher than published.",
+      "source": "https://doi.org/10.1503/cmaj.140848"
+    },
+    "interactions": {
+      "th": "อะม็อกซิซิลลินมีปฏิกิริยากับยาอื่นไม่มาก ส่วนใหญ่เป็นเรื่องระดับยาในเลือดเปลี่ยนไปหรือผื่นเกิดง่ายขึ้น ไม่ใช่การทำให้ยาเสียฤทธิ์",
+      "en": "Amoxicillin has relatively few interactions, and most of them shift blood levels or make rash more likely rather than cancelling a drug's effect.",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "มีรายงานว่าค่า INR สูงขึ้น ทำให้เลือดออกง่ายกว่าปกติ ฉลากยาแนะนำให้ติดตามค่า INR ระหว่างใช้ยาปฏิชีวนะ",
+            "en": "INR rises have been reported, making bleeding more likely. The label advises monitoring INR while on the antibiotic."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ (รายงานหลังออกสู่ตลาด)",
+            "en": "US label (post-marketing reports)"
+          }
+        },
+        {
+          "with": {
+            "th": "เมโทเทรกเซต (Methotrexate)",
+            "en": "Methotrexate"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "อะม็อกซิซิลลินลดการขับเมโทเทรกเซตออกทางไต ทำให้ยาค้างในร่างกายนานขึ้น มีรายงานพิษรุนแรง 1 รายในผู้ที่ใช้เมโทเทรกเซตขนาดสูง",
+            "en": "Amoxicillin slows the kidneys' clearance of methotrexate, so it stays in the body longer. One case of severe toxicity was reported with high-dose methotrexate."
+          },
+          "evidence": {
+            "th": "รายงานผู้ป่วยรายเดียว (อ่านเฉพาะบทคัดย่อ)",
+            "en": "Single case report (abstract only)"
+          }
+        },
+        {
+          "with": {
+            "th": "อัลโลพูรินอล (Allopurinol)",
+            "en": "Allopurinol"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันแล้วเกิดผื่นบ่อยขึ้นกว่าใช้ยาตัวใดตัวหนึ่งเดี่ยว ๆ ไม่ใช่การแพ้ยารุนแรงเสมอไป แต่ควรแจ้งแพทย์เมื่อมีผื่น",
+            "en": "Rash is more common when the two are taken together than with either alone. It is not always a serious allergy, but tell a doctor if a rash appears."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        },
+        {
+          "with": {
+            "th": "โพรเบเนซิด (Probenecid)",
+            "en": "Probenecid"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับอะม็อกซิซิลลินในเลือดสูงขึ้นและอยู่นานขึ้น บางครั้งแพทย์ใช้ผลนี้โดยตั้งใจ",
+            "en": "Raises amoxicillin blood levels and makes them last longer; doctors sometimes use this on purpose."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาคุมกำเนิดชนิดฮอร์โมน",
+            "en": "Hormonal contraceptives"
+          },
+          "level": "ok",
+          "plain": {
+            "th": "ฉลากยาเตือนว่าอาจลดผลยาคุม แต่การทบทวน 29 การศึกษาไม่พบหลักฐานว่ายาปฏิชีวนะที่ไม่ใช่กลุ่ม rifamycin ลดผลยาคุมจริง",
+            "en": "The label warns it may reduce contraceptive effect, but a review of 29 studies found no evidence that non-rifamycin antibiotics actually do."
+          },
+          "evidence": {
+            "th": "การทบทวนอย่างเป็นระบบ (อ่านเฉพาะบทคัดย่อ)",
+            "en": "Systematic review (abstract only)"
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลส่วนหนึ่งมาจากฉลากยาของสหรัฐฯ ไม่ใช่เอกสารกำกับยาของไทย และบางรายการมาจากรายงานผู้ป่วยรายเดียว ซึ่งเป็นหลักฐานระดับต่ำ",
+        "en": "Part of this comes from the US label, not the Thai package insert, and some items rest on a single case report, which is low-level evidence."
+      },
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dba39df-5df8-31aa-e053-2a95a90adae1"
+    },
+    "price": {
+      "range": {
+        "th": "2–5 บาท/แคปซูล",
+        "en": "0.06–0.15 USD/capsule"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "azithromycin",
+    "name": {
+      "th": "อะซิโทรมัยซิน",
+      "en": "Azithromycin"
+    },
+    "category": "antibiotics",
+    "brandNames": [
+      "Zithromax",
+      "Zithrex",
+      "Azomax",
+      "Binozyt",
+      "Zitrotek"
+    ],
+    "synonyms": [
+      "อะซิโธรมัยซิน",
+      "ยาปฏิชีวนะ 3 วัน",
+      "Azithromycin dihydrate",
+      "Zithro",
+      "AZM"
+    ],
+    "status": "draft",
+    "indications": {
+      "th": "ยาปฏิชีวนะกลุ่มแมคโครไลด์ ใช้รักษาการติดเชื้อทางเดินหายใจ การติดเชื้อที่ผิวหนัง และโรคติดต่อทางเพศสัมพันธ์บางชนิด มีที่ใช้เฉพาะทางมากกว่าอะม็อกซิซิลลิน และเป็นทางเลือกสำคัญสำหรับผู้ที่แพ้เพนิซิลลินจริง ไม่มีผลกับไวรัส",
+      "en": "A macrolide antibiotic for respiratory and skin infections and some sexually transmitted infections. Its role is more specialised than amoxicillin's, and it matters most as an option for people with a genuine penicillin allergy. It has no effect on viruses."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: สูตรที่พบบ่อยคือ 500 มก. วันละครั้ง 3 วัน หรือ 500 มก. ในวันแรกแล้วตามด้วย 250 มก. อีก 4 วัน บางข้อบ่งใช้ให้ครั้งเดียว 1 กรัม ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ยาสะสมในเนื้อเยื่อและมีค่าครึ่งชีวิตราว 68 ชั่วโมง จึงยังออกฤทธิ์ต่อหลังกินยาเม็ดสุดท้ายไปหลายวัน",
+      "en": "Adults: common courses are 500 mg once daily for 3 days, or 500 mg on day 1 followed by 250 mg for 4 more days; some indications use a single 1 g dose. Paediatric doses are calculated by body weight — follow the product label or ask a pharmacist. The drug concentrates in tissue with a half-life of about 68 hours, so it keeps working for days after the last tablet."
+    },
+    "sideEffects": {
+      "th": "ที่พบบ่อยคือคลื่นไส้ ปวดท้อง และท้องเสีย ที่พบน้อยแต่สำคัญคือหัวใจเต้นผิดจังหวะจากช่วง QT ที่ยาวขึ้น ตับอักเสบรุนแรง และอาการของโรค myasthenia gravis แย่ลง",
+      "en": "Nausea, abdominal pain and diarrhoea are the common ones. Uncommon but important: arrhythmia from QT prolongation, severe hepatitis, and worsening of myasthenia gravis."
+    },
+    "warnings": {
+      "th": "ควรหลีกเลี่ยงในผู้ที่มีช่วง QT ยาวหรือหัวใจเต้นผิดจังหวะ ผู้ที่มีโพแทสเซียมหรือแมกนีเซียมในเลือดต่ำ ผู้ที่เคยตับอักเสบจากยานี้ และผู้ป่วย myasthenia gravis ในทารกแรกเกิดสัมพันธ์กับภาวะกระเพาะส่วนปลายตีบ ทำให้ท้องเสียรุนแรงจากเชื้อ Clostridioides difficile ได้แม้หยุดยาไปแล้วกว่า 2 เดือน",
+      "en": "Avoid it in long QT or arrhythmia, in low blood potassium or magnesium, in anyone who has had hepatitis from this drug, and in myasthenia gravis. In newborns it is linked to pyloric stenosis. It can cause severe Clostridioides difficile diarrhoea even more than two months after the last dose."
+    },
+    "properties": {
+      "th": "อะซิโทรมัยซินรบกวนการสร้างโปรตีนของแบคทีเรีย โดยจับกับ 23S rRNA ของไรโบโซมหน่วยย่อย 50S ตรงอุโมงค์ที่สายเพปไทด์ใหม่ใช้ออกจากไรโบโซม ความเข้าใจเดิมคือยากลุ่มนี้อุดอุโมงค์และหยุดการสร้างโปรตีนทุกชนิด แต่หลักฐานใหม่ชี้ว่ายับยั้งแบบเลือก ขึ้นกับลำดับกรดอะมิโนของโปรตีนที่กำลังถูกสร้าง ผลหลักคือยับยั้งการเจริญของเชื้อมากกว่าฆ่าโดยตรง เชื้อดื้อยาที่สำคัญเกิดจากเอนไซม์ Erm ที่เติมหมู่เมทิลที่ตำแหน่ง A2058 ทำให้ยาจับไม่ได้",
+      "en": "Azithromycin disrupts bacterial protein synthesis by binding the 23S rRNA of the 50S ribosomal subunit, inside the tunnel a new peptide chain travels through on its way out. The old picture was that macrolides plug the tunnel and stop all protein synthesis; newer evidence shows the inhibition is selective, depending on the amino-acid sequence being made. The main effect is to stop bacteria growing rather than to kill them outright. The important resistance mechanism is the Erm enzyme, which methylates position A2058 so the drug can no longer bind."
+    },
+    "summary": {
+      "th": "ยาปฏิชีวนะที่กินเป็นคอร์สสั้นได้เพราะค้างในเนื้อเยื่อนาน สะดวกและได้ผลในหลายการติดเชื้อ แต่ไม่ใช่ตัวเลือกแรกในคนทั่วไป เพราะเชื้อในเอเชียดื้อยากลุ่มนี้สูงมาก และมีสัญญาณความเสี่ยงต่อหัวใจที่ยังสรุปไม่ลงตัว องค์การอนามัยโลกจัดอยู่กลุ่ม Watch ซึ่งควรใช้อย่างจำกัด",
+      "en": "An antibiotic that can be given as a short course because it lingers in tissue — convenient and effective across several infections, but not a first choice for most people: resistance in Asia is very high and a cardiac safety signal remains unresolved. The WHO places it in the Watch group, meant for restricted use."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับ 23S rRNA ของไรโบโซม 50S ขัดขวางการสร้างโปรตีนแบบเลือกตามลำดับกรดอะมิโน ยับยั้งการเจริญเป็นหลัก",
+          "en": "Binds the 23S rRNA of the 50S ribosome and selectively blocks protein synthesis depending on the amino-acid sequence; mainly stops growth."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ไม่ต่างจากยาปฏิชีวนะอื่นในทางเดินหายใจส่วนล่าง แต่เชื้อในเอเชียดื้อยากลุ่มนี้สูงมาก ทำให้ผลจริงในไทยอาจด้อยกว่าในงานวิจัยตะวันตก",
+          "en": "No different from other antibiotics in lower respiratory infection, but resistance in Asia is very high, so real-world results in Thailand may fall short of Western trials."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยในคนทั่วไป แต่มีสัญญาณความเสี่ยงต่อหัวใจที่ยังขัดแย้งกัน และทุกงานเป็นงานสังเกต ต้องระวังในโรคหัวใจ",
+          "en": "Safe in the general population, but the cardiac risk signal is conflicting and entirely observational; take care in heart disease."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "น้อยกว่า clarithromycin เพราะไม่ยับยั้ง CYP3A4 ที่ต้องระวัง: ยายืด QT, วาร์ฟาริน, ดิจอกซิน",
+          "en": "Fewer than clarithromycin because it does not inhibit CYP3A4. Watch: QT-prolonging drugs, warfarin, digoxin."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่แพ้เพนิซิลลินจริง การติดเชื้อที่สงสัยเชื้อ atypical ในพื้นที่ที่ดื้อยาต่ำ และผู้ป่วย COPD ที่กำเริบบ่อยภายใต้การดูแลของผู้เชี่ยวชาญ",
+          "en": "People with a genuine penicillin allergy, suspected atypical infections where resistance is low, and COPD patients with frequent flare-ups under specialist care."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Schlünzen F, et al. (2003). Structural basis for the antibiotic activity of ketolides and azalides. Structure.",
+        "url": "https://doi.org/10.1016/s0969-2126(03)00022-4"
+      },
+      {
+        "cite": "Petropoulos AD, et al. (2009). Time-resolved binding of azithromycin to Escherichia coli ribosomes. J Mol Biol.",
+        "url": "https://doi.org/10.1016/j.jmb.2008.11.042"
+      },
+      {
+        "cite": "Vázquez-Laslop N, Mankin AS. (2018). How macrolide antibiotics work. Trends Biochem Sci.",
+        "url": "https://doi.org/10.1016/j.tibs.2018.06.011"
+      },
+      {
+        "cite": "Laopaiboon M, et al. (2015). Azithromycin for acute lower respiratory tract infections. Cochrane Database Syst Rev.",
+        "url": "https://doi.org/10.1002/14651858.CD001954.pub4"
+      },
+      {
+        "cite": "Lau A, et al. (2021). Azithromycin or doxycycline for asymptomatic rectal Chlamydia trachomatis. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa2031631"
+      },
+      {
+        "cite": "Herath SC, et al. (2018). Prophylactic antibiotic therapy for chronic obstructive pulmonary disease (COPD). Cochrane Database Syst Rev.",
+        "url": "https://doi.org/10.1002/14651858.CD009764.pub3"
+      },
+      {
+        "cite": "Ray WA, et al. (2012). Azithromycin and the risk of cardiovascular death. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa1003833"
+      },
+      {
+        "cite": "Svanström H, et al. (2013). Use of azithromycin and death from cardiovascular causes. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa1300799"
+      },
+      {
+        "cite": "Zaroff JG, et al. (2020). Association of azithromycin use with cardiovascular mortality. JAMA Netw Open.",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2020.8199"
+      },
+      {
+        "cite": "Patel PH, et al. (2020). Comparison of cardiac events associated with azithromycin vs amoxicillin. JAMA Netw Open.",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2020.16864"
+      },
+      {
+        "cite": "Andersson NW, et al. (2021). Association between use of macrolides in pregnancy and risk of major birth defects: nationwide register-based cohort study. BMJ.",
+        "url": "https://doi.org/10.1136/bmj.n107"
+      },
+      {
+        "cite": "Kim SH, et al. (2020). Macrolide resistance in Streptococcus pneumoniae among adults in Asia. Vaccine.",
+        "url": "https://doi.org/10.1016/j.vaccine.2019.09.065"
+      },
+      {
+        "cite": "Wang Y, et al. (2022). Global prevalence of macrolide-resistant Mycoplasma pneumoniae. J Antimicrob Chemother.",
+        "url": "https://doi.org/10.1093/jac/dkac170"
+      },
+      {
+        "cite": "Glasheen JJ, et al. (2005). The risk of overanticoagulation with antibiotic use in outpatients on stable warfarin regimens. J Gen Intern Med.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1490169/"
+      },
+      {
+        "cite": "Gomes T, et al. (2009). Macrolide-induced digoxin toxicity: a population-based study. Clin Pharmacol Ther.",
+        "url": "https://doi.org/10.1038/clpt.2009.127"
+      },
+      {
+        "cite": "Gandhi S, et al. (2013). Calcium-channel blocker-clarithromycin drug interactions and acute kidney injury. JAMA.",
+        "url": "https://doi.org/10.1001/jama.2013.282426"
+      },
+      {
+        "cite": "Zithromax (azithromycin) — US prescribing information, DailyMed (updated July 2026).",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db52b91e-79f7-4cc1-9564-f2eee8e31c45"
+      },
+      {
+        "cite": "UK Access, Watch, Reserve and other classification for antibiotics (UK AWaRe), 2025.",
+        "url": "https://www.gov.uk/government/publications/uk-aware-antibiotic-classification/uk-access-watch-reserve-and-other-classification-for-antibiotics-uk-aware-antibiotic-classification"
+      }
+    ],
+    "efficacy": {
+      "score": 3,
+      "th": "ในการติดเชื้อทางเดินหายใจส่วนล่าง Cochrane รวม 15 การทดลอง ผู้ป่วย 2,496 คน พบว่าการรักษาล้มเหลวไม่ต่างจากยาปฏิชีวนะอื่น (RR 1.09; 0.64–1.85) ดูดีกว่าเฉพาะกลุ่มหลอดลมอักเสบเฉียบพลัน (RR 0.63; 0.45–0.88) แต่มีเพียง 3 ใน 16 การทดลองที่ปกปิดการจัดกลุ่มได้ดีพอ ในหนองในเทียมที่ทวารหนัก การให้ครั้งเดียวแพ้ doxycycline 7 วันชัดเจน (หาย 76.4% เทียบกับ 96.9%) จุดที่สำคัญที่สุดสำหรับไทยคือเชื้อดื้อยา: S. pneumoniae ในผู้ใหญ่ 6 ประเทศเอเชียรวมไทยดื้อแมคโครไลด์ 66.8% และ Mycoplasma pneumoniae ในเอเชียดื้อ 63% เทียบกับ 3% ในยุโรป",
+      "en": "In lower respiratory tract infection, a Cochrane review of 15 trials and 2,496 patients found no difference in treatment failure against other antibiotics (RR 1.09; 0.64–1.85); it looked better only in acute bronchitis (RR 0.63; 0.45–0.88), and just 3 of 16 trials concealed allocation adequately. For rectal chlamydia, a single dose was clearly beaten by 7 days of doxycycline (76.4% versus 96.9% cured). The point that matters most in Thailand is resistance: 66.8% of S. pneumoniae in adults across six Asian countries including Thailand are macrolide-resistant, and 63% of Mycoplasma pneumoniae in Asia versus 3% in Europe.",
+      "source": "https://doi.org/10.1002/14651858.CD001954.pub4"
+    },
+    "safety": {
+      "score": 3,
+      "th": "ประเด็นที่ถกเถียงที่สุดคือความเสี่ยงต่อหัวใจ และหลักฐานทุกชิ้นเป็นงานสังเกต จึงสรุปเหตุและผลไม่ได้ Ray 2012 พบการเสียชีวิตจากหัวใจเพิ่มขึ้นเทียบกับอะม็อกซิซิลลิน (HR 2.49; 1.38–4.50) คิดเป็น 47 รายต่อล้านคอร์ส และ 245 รายในกลุ่มเสี่ยงสูงสุด Zaroff 2020 ได้ผลไปทางเดียวกัน (HR 1.82; 1.23–2.67) แต่ Svanström 2013 ในคนอายุ 18–64 ปีไม่พบความเสี่ยงเพิ่ม (RR 0.93; 0.56–1.55) และ Patel 2020 ไม่พบเหตุการณ์ทางหัวใจเพิ่ม (OR 1.08; 0.98–1.20) ยกเว้นในคนที่ใช้ยายืด QT ร่วมด้วย (OR 1.40; 1.04–1.87) อ่านรวมกันแล้ว ความเสี่ยงสัมบูรณ์ในคนทั่วไปต่ำมาก แต่มีน้ำหนักในผู้ที่เป็นโรคหัวใจหรือใช้ยายืด QT อยู่แล้ว ด้านการตั้งครรภ์ งานในเดนมาร์กไม่พบความเสี่ยงเพิ่ม (RR 0.95; 0.84–1.08)",
+      "en": "The contested issue is cardiac risk, and every piece of evidence is observational, so causation cannot be settled. Ray 2012 found more cardiovascular deaths than with amoxicillin (HR 2.49; 1.38–4.50), about 47 extra per million courses and 245 in the highest-risk group; Zaroff 2020 pointed the same way (HR 1.82; 1.23–2.67). But Svanström 2013 found no increase in people aged 18–64 (RR 0.93; 0.56–1.55), and Patel 2020 found no rise in cardiac events (OR 1.08; 0.98–1.20) except among people also taking QT-prolonging drugs (OR 1.40; 1.04–1.87). Read together, the absolute risk is very low in the general population but meaningful in existing heart disease or alongside QT-prolonging drugs. In pregnancy, a large Danish study found no increased risk of birth defects (RR 0.95; 0.84–1.08).",
+      "source": "https://doi.org/10.1056/NEJMoa1003833"
+    },
+    "interactions": {
+      "th": "อะซิโทรมัยซินไม่ยับยั้งเอนไซม์ CYP3A4 ต่างจาก clarithromycin ในกลุ่มเดียวกัน จึงมีปฏิกิริยากับยาอื่นน้อยกว่า ตัวอย่างที่ชัดคือในผู้สูงอายุที่กินยาลดความดันกลุ่ม calcium-channel blocker ผู้ที่ได้ clarithromycin เข้าโรงพยาบาลด้วยไตบาดเจ็บเฉียบพลันมากกว่าผู้ที่ได้อะซิโทรมัยซินราว 2 เท่า",
+      "en": "Unlike clarithromycin in the same class, azithromycin does not inhibit CYP3A4, so it interacts less. A clear illustration: among older adults on calcium-channel blockers, those given clarithromycin were hospitalised with acute kidney injury about twice as often as those given azithromycin.",
+      "list": [
+        {
+          "with": {
+            "th": "ยาที่ยืดช่วง QT",
+            "en": "QT-prolonging drugs"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันเพิ่มเหตุการณ์ทางหัวใจอย่างมีนัยสำคัญ (OR 1.40; 1.04–1.87) ขณะที่อะซิโทรมัยซินเดี่ยวไม่เพิ่ม นี่คือปฏิกิริยาที่ต้องระวังที่สุดของยาตัวนี้",
+            "en": "Taken together they significantly raise cardiac events (OR 1.40; 1.04–1.87), while azithromycin alone does not. This is the interaction to watch most with this drug."
+          },
+          "evidence": {
+            "th": "งานสังเกตขนาดใหญ่",
+            "en": "Large observational study"
+          }
+        },
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ผู้ที่กินวาร์ฟารินคงที่แล้วได้อะซิโทรมัยซิน มีค่า INR เกินเป้าหมาย 31% เทียบกับ 5% ในกลุ่มควบคุม แต่มีผู้ใช้ยานี้เพียง 32 คน ตัวเลขจึงยังไม่แน่นอน",
+            "en": "People on stable warfarin who were given azithromycin had an INR above target 31% of the time versus 5% in controls, but only 32 took the drug, so the figure is uncertain."
+          },
+          "evidence": {
+            "th": "งานสังเกต กลุ่มตัวอย่างเล็ก",
+            "en": "Observational, small sample"
+          }
+        },
+        {
+          "with": {
+            "th": "ดิจอกซิน (Digoxin)",
+            "en": "Digoxin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มโอกาสเข้าโรงพยาบาลจากพิษดิจอกซิน (OR 3.7; 1.1–12.5) แต่ยังต่ำกว่า clarithromycin ที่ OR 14.8 มาก",
+            "en": "Raises the chance of hospital admission for digoxin toxicity (OR 3.7; 1.1–12.5), though far less than clarithromycin at OR 14.8."
+          },
+          "evidence": {
+            "th": "งานสังเกตระดับประชากร (อ่านเฉพาะบทคัดย่อ)",
+            "en": "Population-based observational study (abstract only)"
+          }
+        },
+        {
+          "with": {
+            "th": "เนลฟินาเวียร์ (Nelfinavir)",
+            "en": "Nelfinavir"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ทำให้ระดับอะซิโทรมัยซินในเลือดสูงขึ้นราว 2 เท่า ฉลากยาแนะนำให้เฝ้าระวังผลข้างเคียง",
+            "en": "Roughly doubles azithromycin blood levels; the label advises watching for side effects."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดกรดที่มีอะลูมิเนียมหรือแมกนีเซียม",
+            "en": "Aluminium- or magnesium-containing antacids"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลดระดับสูงสุดของยาในเลือด ฉลากยาแนะนำให้เว้นระยะห่างจากยาลดกรด",
+            "en": "Lower the peak blood level of the drug; the label advises spacing it apart from antacids."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        }
+      ],
+      "note": {
+        "th": "ปฏิกิริยาส่วนใหญ่ของยานี้มาจากงานสังเกตและฉลากยาสหรัฐฯ ไม่ใช่การทดลองแบบสุ่ม จึงบอกความสัมพันธ์ได้ แต่ยืนยันเหตุและผลไม่ได้",
+        "en": "Most of these interactions come from observational studies and the US label rather than randomised trials, so they show association but cannot confirm cause and effect."
+      },
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db52b91e-79f7-4cc1-9564-f2eee8e31c45"
+    },
+    "price": {
+      "range": {
+        "th": "15–40 บาท/เม็ด",
+        "en": "0.45–1.20 USD/tab"
+      },
+      "level": 3
+    }
   }
 ]
