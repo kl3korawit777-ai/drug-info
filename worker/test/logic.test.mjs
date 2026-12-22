@@ -104,3 +104,37 @@ test("next questions from the model are cleaned up", () => {
   assert.deepEqual(n, ["ไอบูโพรเฟนกินตอนท้องว่างได้ไหม", "ใครห้ามกินไอบูโพรเฟน", "ไอบูกับพารา"]);
   assert.deepEqual(parseNext("same question | other one here", "same question"), ["other one here"]);
 });
+
+import { sniffImage, cleanRead, matchDrugs } from "../src/identify.js";
+
+test("photo checks: real image types only", () => {
+  assert.equal(sniffImage(new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 0, 0, 0, 0, 0, 0, 0])), "image/jpeg");
+  assert.equal(sniffImage(new Uint8Array([0x89, 0x50, 0x4e, 0x47, 13, 10, 26, 10, 0, 0, 0, 0])), "image/png");
+  assert.equal(sniffImage(new TextEncoder().encode("RIFF1234WEBPVP8 ")), "image/webp");
+  assert.equal(sniffImage(new TextEncoder().encode("<html><script>")), null);
+  assert.equal(cleanRead({ kind: "rocket", genericNames: ["<b>x</b>", 5] }).kind, "unclear");
+});
+
+test("pack names match the right page", () => {
+  const index = JSON.parse(readFileSync(new URL("../../data/search-index.json", import.meta.url)));
+  const m = (g, b = []) => matchDrugs(cleanRead({ kind: "box", genericNames: g, brandNames: b }), index).map((x) => x.id);
+  assert.equal(m(["Amoxicillin trihydrate", "Potassium clavulanate"])[0], "amoxicillin-clavulanate");
+  assert.ok(!m(["Amoxicillin", "Clavulanic acid"]).includes("amoxicillin"));
+  assert.equal(m(["Amoxicillin"])[0], "amoxicillin");
+  assert.equal(m([], ["Zithromax"])[0], "azithromycin");
+  assert.equal(m(["Ciprofloxacine"])[0], "ciprofloxacin");
+  assert.equal(m(["Herpes zoster vaccine (recombinant, adjuvanted)"], ["Shingrix"])[0], "herpes-zoster-vaccine");
+  assert.equal(m(["Metamizole sodium"], ["Novalgin"])[0], "metamizole");
+  assert.deepEqual(m(["Loratadine"]), []);
+});
+
+test("Latin names match from a word start only", () => {
+  const index = JSON.parse(readFileSync(new URL("../../data/search-index.json", import.meta.url)));
+  const m = (g, b = []) => matchDrugs(cleanRead({ kind: "box", genericNames: g, brandNames: b }), index).map((x) => x.id);
+  assert.ok(!m(["Pneumococcal polysaccharide vaccine"], ["Pneumovax 23"]).includes("paracetamol"));
+  assert.equal(m(["Pneumococcal polysaccharide vaccine"], ["Pneumovax 23"])[0], "pneumococcal-vaccine-adult");
+  assert.ok(m([], ["Prevenar"]).includes("pcv-vaccine-children"));
+  assert.equal(m(["inactivated influenza virus, split"])[0], "influenza-vaccine");
+  assert.equal(m(["Human papillomavirus vaccine"], ["Gardasil"])[0], "hpv-vaccine");
+  assert.deepEqual(findDrugs("co-amoxiclav กินกับนมได้ไหม", index, null), ["amoxicillin-clavulanate"]);
+});

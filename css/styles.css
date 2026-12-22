@@ -1987,6 +1987,26 @@ button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
   background: var(--primary); color: #fff; min-height: 40px;
 }
 .chat-send:disabled { opacity: .5; cursor: wait; }
+.chat-form-actions { display: flex; gap: 8px; align-items: center; }
+.chat-cam {
+  width: 44px; height: 40px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+  background: var(--surface); font-size: 1.15rem; line-height: 1;
+}
+.chat-cam:hover { border-color: var(--accent); background: var(--accent-soft); }
+.chat-cam:disabled { opacity: .5; cursor: wait; }
+.chat-cam:focus-visible, .chat-send:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chat-user-photo { padding: 4px; }
+.chat-photo { display: block; max-width: 180px; max-height: 180px; border-radius: 10px; object-fit: cover; }
+.chat-bot .chat-text + .chat-text { margin-top: 8px; }
+.chat-photo-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.chat-chip-strong { background: var(--primary); color: #fff; border-color: var(--primary); }
+.chat-chip-strong:hover { background: var(--primary-dark); }
+.photo-shortcut {
+  margin-top: 10px; border: 1px dashed var(--accent); background: var(--surface); color: var(--primary);
+  border-radius: 999px; padding: 8px 16px; min-height: 40px; font: inherit; font-size: .9rem; cursor: pointer;
+}
+.photo-shortcut:hover { background: var(--accent-soft); }
+.photo-shortcut[hidden] { display: none; }
 .chat-disclaimer { margin: 0; padding: 4px 14px 10px; font-size: .74rem; color: var(--muted); }
 
 @media (max-width: 600px) {

@@ -124,8 +124,21 @@
   var counter = el("span", "chat-counter");
   var sendBtn = el("button", "chat-send");
   sendBtn.type = "submit";
+  // Phase 3: photo of a medicine pack. capture=environment opens the back
+  // camera on phones; on a computer it is a normal file picker.
+  var camBtn = el("button", "chat-cam", "📷");
+  camBtn.type = "button";
+  var camInput = el("input", "visually-hidden");
+  camInput.type = "file";
+  camInput.accept = "image/*";
+  camInput.setAttribute("capture", "environment");
+  camInput.tabIndex = -1;
+  var rowEnd = el("div", "chat-form-actions");
+  rowEnd.appendChild(camBtn);
+  rowEnd.appendChild(sendBtn);
   row.appendChild(counter);
-  row.appendChild(sendBtn);
+  row.appendChild(rowEnd);
+  form.appendChild(camInput);
   form.appendChild(inputLabel);
   form.appendChild(input);
   form.appendChild(row);
@@ -148,6 +161,8 @@
     input.placeholder = t("chatPlaceholder");
     inputLabel.textContent = t("chatPlaceholder");
     sendBtn.textContent = t("chatSend");
+    camBtn.setAttribute("aria-label", t("photoButton"));
+    camBtn.title = t("photoButton") + " — " + t("photoTip");
     disclaimer.textContent = t("chatDisclaimer");
     updateCounter();
     paintStarters();
@@ -290,12 +305,157 @@
     bubble.appendChild(box);
   }
 
+  // ---- Photo of a medicine pack (Phase 3) ----
+  var MAX_SIDE = 1024;
+
+  // Shrink to at most 1024 px on the long side and re-encode as JPEG.
+  // Re-encoding also drops EXIF data such as location.
+  function shrinkPhoto(file) {
+    return new Promise(function (resolve, reject) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        var scale = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
+        var c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(img.naturalWidth * scale));
+        c.height = Math.max(1, Math.round(img.naturalHeight * scale));
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        var data = c.toDataURL("image/jpeg", 0.8);
+        if (data.indexOf("data:image/jpeg") !== 0) return reject(new Error("encode"));
+        resolve(data);
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); reject(new Error("decode")); };
+      img.src = url;
+    });
+  }
+
+  function addUserPhoto(dataUrl) {
+    var b = el("div", "chat-msg chat-user chat-user-photo");
+    var img = el("img", "chat-photo");
+    img.src = dataUrl;
+    img.alt = t("photoSent");
+    b.appendChild(img);
+    log.appendChild(b);
+    scroll();
+  }
+
+  function readLine(r) {
+    var parts = [].concat(r.brand || [], r.generic || []);
+    if (r.strength) parts.push(r.strength);
+    return parts.length ? t("photoRead") + " " + parts.join(" · ") : "";
+  }
+
+  // The visitor says which page it is: remember it so "กินกับนมได้ไหม" works next.
+  function confirmDrug(bubble, m) {
+    history.push({ q: t("photoSent"), a: t("photoIs") + " " + m.name, drugs: [m.id] });
+    if (history.length > MAX_TURNS) history.shift();
+    var box = bubble.querySelector(".chat-photo-actions");
+    if (box) box.remove();
+    var note = el("p", "chat-text", t("photoConfirmed").replace("{name}", m.name));
+    bubble.appendChild(note);
+    var links = el("div", "chat-sources");
+    var a = el("a", "chat-source", t("photoOpen") + " " + m.name);
+    a.href = "drug.html?id=" + encodeURIComponent(m.id);
+    links.appendChild(a);
+    bubble.appendChild(links);
+    renderFollowups(bubble, m.followups);
+    setPose("happy");
+    later(function () { if (!busy) setPose("idle"); }, 2000);
+    scroll();
+  }
+
+  function renderPhotoResult(bubble, res) {
+    var textEl = bubble.querySelector(".chat-text");
+    var matches = res.matches || [];
+    var line = res.read ? readLine(res.read) : "";
+    if (res.kind === "loose_pill") { textEl.textContent = t("photoLoose"); return; }
+    if (res.kind === "not_medicine") { textEl.textContent = t("photoNotMed"); return; }
+    if (res.kind === "unclear" || (!matches.length && !line)) { textEl.textContent = t("photoUnclear") + " " + t("photoTip"); return; }
+    if (!matches.length) {
+      textEl.textContent = line + "\n" + t("photoMissing");
+      return;
+    }
+    var one = matches.length === 1 || matches[0].score - matches[1].score >= 1.5;
+    textEl.textContent = (one ? t("photoLikely").replace("{name}", matches[0].name) : t("photoMany")) + (line ? "\n" + line : "");
+    var box = el("div", "chat-photo-actions");
+    (one ? [matches[0]] : matches).forEach(function (m) {
+      var b = el("button", "chat-chip chat-chip-strong", one ? t("photoYes") : m.name);
+      b.type = "button";
+      b.addEventListener("click", function () { confirmDrug(bubble, m); });
+      box.appendChild(b);
+    });
+    var no = el("button", "chat-chip", one ? t("photoNo") : t("photoNone"));
+    no.type = "button";
+    no.addEventListener("click", function () {
+      box.remove();
+      if (one && matches.length > 1) {
+        renderPhotoResult(bubble, { kind: res.kind, read: res.read, matches: matches.slice(1).map(function (m) { return Object.assign({}, m, { score: 0 }); }) });
+        return;
+      }
+      bubble.appendChild(el("p", "chat-text", t("photoRetry") + " " + t("photoTip")));
+      scroll();
+    });
+    box.appendChild(no);
+    bubble.appendChild(box);
+  }
+
+  function askPhoto(file) {
+    if (!file || busy) return;
+    wake();
+    suggest.hidden = true;
+    setBusy(true);
+    var bubble;
+    shrinkPhoto(file)
+      .then(function (dataUrl) {
+        addUserPhoto(dataUrl);
+        bubble = addBot(t("photoReading"));
+        bubble.classList.add("is-typing");
+        return fetch(base + "/api/identify", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ image: dataUrl.slice(dataUrl.indexOf(",") + 1), lang: lang() })
+        });
+      })
+      .then(function (r) {
+        if (r.status === 413) throw new Error(t("photoTooBig"));
+        if (r.status === 429) throw new Error(t("chatLimit"));
+        if (!r.ok) throw new Error(t("chatError"));
+        return r.json();
+      })
+      .then(function (res) {
+        bubble.classList.remove("is-typing");
+        renderPhotoResult(bubble, res);
+        setBusy(false);
+        setPose(res.matches && res.matches.length ? "happy" : "think");
+        later(function () { if (!busy) setPose("idle"); }, 2000);
+        scroll();
+      })
+      .catch(function (err) {
+        if (!bubble) bubble = addBot("");
+        bubble.classList.remove("is-typing");
+        bubble.classList.add("is-error");
+        bubble.querySelector(".chat-text").textContent = (err && err.message && err.message.length > 8 ? err.message : t("photoUnclear"));
+        setBusy(false);
+        setPose("surprised");
+        later(function () { if (!busy) setPose("idle"); }, 1800);
+      });
+  }
+
+  camBtn.addEventListener("click", function () { if (!busy) camInput.click(); });
+  camInput.addEventListener("change", function () {
+    var f = camInput.files && camInput.files[0];
+    camInput.value = "";
+    if (f) askPhoto(f);
+  });
+
   // ---- Talking to the Worker ----
   var busy = false;
 
   function setBusy(on) {
     busy = on;
     sendBtn.disabled = on;
+    camBtn.disabled = on;
     input.disabled = on;
     setPose(on ? "think" : "idle");
   }
@@ -454,7 +614,17 @@
     // Show the button only if the Worker is really there.
     fetch(base + "/api/health", { method: "GET" })
       .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { if (d && d.ok) { fab.hidden = false; wake(); } })
+      .then(function (d) {
+        if (!d || !d.ok) return;
+        fab.hidden = false;
+        wake();
+        // "📷 ถ่ายรูปกล่องยา" under the home search box.
+        var shortcut = document.getElementById("panta-photo");
+        if (shortcut) {
+          shortcut.hidden = false;
+          shortcut.addEventListener("click", function () { open(); camInput.click(); });
+        }
+      })
       .catch(function () { /* no Worker: keep the chat hidden */ });
   }
 

@@ -43,6 +43,15 @@ function termsOf(entry) {
 export function findDrugs(question, index, currentId, limit = 3) {
   const q = norm(question);
   const tokens = String(question || "").toLowerCase().match(LATIN_TOKEN) || [];
+  // Latin names only count from a word start: "Calpol" must not be found
+  // inside "pneumococcal polysaccharide". Joins of 1-4 neighbouring words
+  // still find "co-amoxiclav" or "Prevnar 13".
+  const words = String(question || "").toLowerCase().match(/[a-z0-9]+/g) || [];
+  const joins = new Set();
+  for (let i = 0; i < words.length; i++) {
+    let j = "";
+    for (let k = i; k < Math.min(words.length, i + 4); k++) { j += words[k]; joins.add(j); }
+  }
   const hits = [];
 
   for (const entry of index) {
@@ -53,7 +62,7 @@ export function findDrugs(question, index, currentId, limit = 3) {
       if (latin && t.n.length <= 4) {
         // Short codes (ASA, AMC, dT) only as whole words, never inside another word.
         if (tokens.includes(t.n)) score = 100 + t.n.length;
-      } else if (q.includes(t.n)) {
+      } else if (latin ? joins.has(t.n) : q.includes(t.n)) {
         score = 100 + t.n.length;
       } else if (latin && t.n.length >= 5) {
         const max = t.n.length >= 8 ? 2 : 1;

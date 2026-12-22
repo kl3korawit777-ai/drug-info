@@ -7,6 +7,7 @@ import { isEmergency, EMERGENCY_REPLY } from "./safety.js";
 import { SYSTEM_PROMPT, userMessage, catalogMessage, REFUSAL_REPLY, NOT_FOUND_REPLY } from "./prompt.js";
 import { smallTalk } from "./smalltalk.js";
 import { followupsFor } from "./followups.js";
+import { MAX_IMAGE_BYTES, sniffImage, base64ToBytes, matchDrugs, readPack, MOCK_READ } from "./identify.js";
 
 const MAX_QUESTION = 500;
 const MAX_HISTORY = 4;          // turns of conversation the browser may send back
@@ -118,8 +119,10 @@ async function claudeAnswer(env, send, content, lang) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const stream = client.messages.stream({
     model: env.MODEL || "claude-haiku-5-5",
-    max_tokens: 1000,
-    output_config: { effort: "low" },
+    // "medium": the model checks the data before it starts writing, so it
+    // does not open with "yes" and correct itself mid-answer.
+    max_tokens: 2000,
+    output_config: { effort: env.CHAT_EFFORT || "medium" },
     system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content }]
   });
@@ -207,6 +210,63 @@ async function handleFeedback(request, env, origin) {
     await env.MISSES.put(key, String(n + 1), { expirationTtl: 60 * 60 * 24 * 180 });
   }
   return json(200, { ok: true }, origin);
+}
+
+// Phase 3: photo of a pack -> likely pages on the site.
+// The photo is read once and dropped: never stored, never logged.
+async function handleIdentify(request, env, origin) {
+  const len = Number(request.headers.get("Content-Length") || 0);
+  if (len > MAX_IMAGE_BYTES * 1.4 + 2000) return json(413, { error: "too_large" }, origin);
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json(400, { error: "bad_json" }, origin);
+  }
+  const lang = body.lang === "en" ? "en" : "th";
+  const b64 = typeof body.image === "string" ? body.image.replace(/^data:[^,]*,/, "") : "";
+  if (!b64 || !/^[A-Za-z0-9+/=]+$/.test(b64)) return json(400, { error: "bad_image" }, origin);
+  if (b64.length * 0.75 > MAX_IMAGE_BYTES) return json(413, { error: "too_large" }, origin);
+  let bytes;
+  try {
+    bytes = base64ToBytes(b64);
+  } catch {
+    return json(400, { error: "bad_image" }, origin);
+  }
+  const mediaType = sniffImage(bytes);
+  if (!mediaType) return json(400, { error: "bad_image" }, origin);
+  if (!(await takeQuota(env, request))) return json(429, { error: "limit" }, origin);
+
+  let read;
+  try {
+    read = env.MOCK === "1" ? MOCK_READ : await readPack(new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), env, b64, mediaType);
+  } catch (err) {
+    console.error(err && err.status ? "identify api " + err.status : err);
+    return json(502, { error: err && err.status === 529 ? "busy" : "failed" }, origin);
+  }
+  if (!read) return json(200, { kind: "unclear", matches: [] }, origin);
+
+  const out = { kind: read.kind, confidence: read.confidence,
+    read: { generic: read.genericNames, brand: read.brandNames, strength: read.strength }, matches: [] };
+  if (!["box", "blister", "bottle", "vial"].includes(read.kind)) return json(200, out, origin);
+
+  const data = await loadData(env);
+  const byId = new Map(data.drugs.map((d) => [d.id, d]));
+  out.matches = matchDrugs(read, data.index, data.drugs)
+    .filter((m) => byId.has(m.id))
+    .map((m) => {
+      const d = byId.get(m.id);
+      return { ...m, name: (d.name && (d.name[lang] || d.name.th)) || m.id, kind: d.kind || "drug",
+        followups: followupsFor(d, ["summary"], lang) };
+    });
+  // Board: a pack the site lacks becomes a request to add it. Names only.
+  const asked = read.genericNames[0] || read.brandNames[0];
+  if (!out.matches.length && asked && env.MISSES) {
+    const key = "r:" + norm(asked).slice(0, 60);
+    const n = Number((await env.MISSES.get(key)) || 0);
+    await env.MISSES.put(key, String(n + 1), { expirationTtl: 60 * 60 * 24 * 180 });
+  }
+  return json(200, out, origin);
 }
 
 async function handleChat(request, env, origin, ctx) {
@@ -306,6 +366,10 @@ export default {
     if (url.pathname === "/api/feedback" && request.method === "POST") {
       if (!origin) return json(403, { error: "origin_not_allowed" }, null);
       return handleFeedback(request, env, origin);
+    }
+    if (url.pathname === "/api/identify" && request.method === "POST") {
+      if (!origin) return json(403, { error: "origin_not_allowed" }, null);
+      return handleIdentify(request, env, origin);
     }
     if (url.pathname === "/api/chat" && request.method === "POST") {
       if (!origin) return json(403, { error: "origin_not_allowed" }, null);
