@@ -111,12 +111,14 @@ const drugSchema = z
   })
   .superRefine(requireReviewDate);
 
-// Draft for Phase 1 (board section 3): no vaccine data exists yet.
+// Vaccines share the drug card's efficacy / safety ratings, plus their own schedule fields.
 const vaccineSchema = z
   .object({
     ...base,
     kind: z.literal("vaccine"),
     vaccineType: z.enum(["live", "inactivated", "subunit", "toxoid", "mrna", "viral-vector"]),
+    efficacy: rated.optional(),
+    safety: rated.optional(),
     schedule: z
       .array(z.object({ dose: z.number().int().min(1), when: bi, note: bi.optional() }))
       .optional(),

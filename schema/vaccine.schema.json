@@ -200,6 +200,68 @@
         "viral-vector"
       ]
     },
+    "efficacy": {
+      "type": "object",
+      "properties": {
+        "th": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "en": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 500,
+              "format": "uri"
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "th": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "en": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 500,
+              "format": "uri"
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        }
+      }
+    },
     "schedule": {
       "type": "array",
       "items": {

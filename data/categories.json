@@ -22,5 +22,13 @@
       "en": "Antibiotics"
     },
     "color": "#2f6fb0"
+  },
+  {
+    "id": "vaccines",
+    "name": {
+      "th": "วัคซีน",
+      "en": "Vaccines"
+    },
+    "color": "#2e8b74"
   }
 ]

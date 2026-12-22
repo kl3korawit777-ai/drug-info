@@ -209,6 +209,31 @@
     });
   }
 
+  // Vaccine dose schedule: one row per dose.
+  function scheduleSection(id, labelKey, list, lang) {
+    if (!Array.isArray(list) || !list.length) return null;
+    return section(id, labelKey, function (wrap) {
+      var ol = document.createElement("ol");
+      ol.className = "ref-list vaccine-schedule";
+      list.forEach(function (row) {
+        var li = document.createElement("li");
+        var when = document.createElement("span");
+        when.className = "ref-cite";
+        when.textContent = (row.when && row.when[lang]) || "";
+        li.appendChild(when);
+        var note = row.note && row.note[lang];
+        if (note) {
+          var small = document.createElement("span");
+          small.className = "detail-note";
+          small.textContent = " — " + note;
+          li.appendChild(small);
+        }
+        ol.appendChild(li);
+      });
+      wrap.appendChild(ol);
+    });
+  }
+
   function referencesSection(id, labelKey, list) {
     if (!Array.isArray(list) || !list.length) return null;
     return section(id, labelKey, function (wrap) {
@@ -706,6 +731,14 @@
     }
 
     add(summaryTableSection("summary", "summary", drug.summaryTable, lang), "summary", I18N.t("summary"));
+
+    if (drug.kind === "vaccine") {
+      add(easySection("ageRange", "ageRange", drug.ageRange && drug.ageRange[lang]), "ageRange", I18N.t("ageRange"));
+      add(scheduleSection("schedule", "schedule", drug.schedule, lang), "schedule", I18N.t("schedule"));
+      add(easySection("contraindications", "contraindications", drug.contraindications && drug.contraindications[lang]), "contraindications", I18N.t("contraindications"));
+      add(easySection("adverseEvents", "adverseEvents", drug.adverseEvents && drug.adverseEvents[lang]), "adverseEvents", I18N.t("adverseEvents"));
+    }
+
     add(easySection("indications", "indications", drug.indications && drug.indications[lang]), "indications", I18N.t("indications"));
     add(easySection("properties", "howItWorks", drug.properties && drug.properties[lang]), "properties", I18N.t("howItWorks"));
     add(easySection("dosage", "dosage", drug.dosage && drug.dosage[lang]), "dosage", I18N.t("dosage"));

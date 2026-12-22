@@ -4008,5 +4008,1917 @@
       },
       "level": 2
     }
+  },
+  {
+    "id": "influenza-vaccine",
+    "name": {
+      "th": "วัคซีนไข้หวัดใหญ่",
+      "en": "Influenza vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "inactivated",
+    "inThaiEPI": true,
+    "brandNames": [
+      "Vaxigrip Tetra",
+      "Influvac Tetra",
+      "Fluarix Tetra",
+      "Fluquadri"
+    ],
+    "synonyms": [
+      "วัคซีนหวัดใหญ่",
+      "วัคซีนไข้หวัดใหญ่ 4 สายพันธุ์",
+      "Flu vaccine",
+      "Influenza vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนที่ต้องฉีดใหม่ทุกปี เพราะไวรัสไข้หวัดใหญ่เปลี่ยนสายพันธุ์ตลอดเวลา ป้องกันไม่ได้ 100% แต่ลดความรุนแรงและการนอนโรงพยาบาลได้ชัดเจน โดยเฉพาะในผู้สูงอายุ ในไทยรัฐจัดให้ฟรีสำหรับกลุ่มเสี่ยง",
+      "en": "A vaccine that must be repeated every year because influenza viruses keep changing. It is not 100% protective, but it clearly reduces severity and hospitalisation, especially in older people. In Thailand it is provided free to risk groups."
+    },
+    "ageRange": {
+      "th": "ตั้งแต่อายุ 6 เดือนขึ้นไป กลุ่มที่รัฐจัดให้ฟรีในไทยคือหญิงตั้งครรภ์ เด็กอายุ 6 เดือนถึง 2 ปี ผู้สูงอายุ 65 ปีขึ้นไป ผู้ที่มีโรคเรื้อรัง ผู้พิการทางสมอง ผู้ป่วยโรคธาลัสซีเมียและภูมิคุ้มกันบกพร่อง และผู้ที่มีน้ำหนักมากกว่า 100 กิโลกรัม",
+      "en": "From 6 months of age. The groups Thailand provides it free to are pregnant women, children aged 6 months to 2 years, adults 65 and over, people with chronic disease, people with cerebral disability, those with thalassaemia or immune deficiency, and people weighing over 100 kg."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "ปีละ 1 เข็ม ก่อนเข้าฤดูระบาด",
+          "en": "One dose each year, before the season"
+        },
+        "note": {
+          "th": "เด็กอายุต่ำกว่า 9 ปีที่ฉีดครั้งแรกในชีวิต ต้องฉีด 2 เข็ม ห่างกันอย่างน้อย 1 เดือน",
+          "en": "Children under 9 receiving it for the first time need two doses at least a month apart"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนไข้หวัดใหญ่อย่างรุนแรง ผู้ที่เคยเป็นกลุ่มอาการกิลแลง-บาร์เรภายใน 6 สัปดาห์หลังฉีดวัคซีนไข้หวัดใหญ่ครั้งก่อนควรปรึกษาแพทย์ก่อน ผู้ที่มีไข้สูงควรเลื่อนการฉีดออกไปก่อน",
+      "en": "Not for anyone who has had a severe reaction to influenza vaccine. Anyone who developed Guillain-Barré syndrome within 6 weeks of a previous influenza vaccination should consult a doctor first. Postpone it during a high fever."
+    },
+    "adverseEvents": {
+      "th": "ปวด บวม แดงบริเวณที่ฉีดพบได้บ่อยและหายเองใน 1–2 วัน ไข้ต่ำ ปวดเมื่อยและอ่อนเพลียพบได้ในวันแรก ส่วนกลุ่มอาการกิลแลง-บาร์เรเป็นภาวะที่คนกังวลกันมาก แต่ข้อมูลจริงชี้ว่าพบน้อยมาก และการติดเชื้อไข้หวัดใหญ่เองก็เพิ่มความเสี่ยงนี้เช่นกัน",
+      "en": "Pain, swelling and redness at the injection site are common and settle in a day or two; low fever, aches and tiredness can occur on the first day. Guillain-Barré syndrome is the effect people worry about most, but the data show it is very rare — and influenza infection itself also raises that risk."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ร่างกายสร้างแอนติบอดีต่อโปรตีน hemagglutinin บนผิวไวรัส ระดับแอนติบอดีที่สูงพอสัมพันธ์กับการป้องกันโรค",
+          "en": "The body makes antibodies to the virus's surface hemagglutinin; a high enough antibody level correlates with protection."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ช่วยได้จริงแต่ไม่ครบทุกคน ขนาดสูงดีกว่าขนาดมาตรฐานในผู้สูงอายุ ผลต่างกันไปทุกปีตามความตรงของสายพันธุ์",
+          "en": "Genuinely helpful but not for everyone; high dose beats standard dose in older adults, and results vary yearly with strain match."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ผลข้างเคียงส่วนใหญ่เล็กน้อยและหายเอง กิลแลง-บาร์เรพบน้อยมาก และการติดเชื้อเองก็เพิ่มความเสี่ยงนี้",
+          "en": "Most effects are mild and self-limiting; Guillain-Barré is very rare, and the infection itself also raises that risk."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนโควิดได้ การทดลองพบว่าไม่รบกวนภูมิคุ้มกันของกันและกัน",
+          "en": "It can be given with COVID-19 vaccines; trials found no interference between them."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ทุกคนตั้งแต่ 6 เดือนขึ้นไป โดยเฉพาะผู้สูงอายุ หญิงตั้งครรภ์ เด็กเล็ก และผู้มีโรคประจำตัว",
+          "en": "Everyone from 6 months, above all older adults, pregnant women, young children and people with chronic illness."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Ohmit et al. (2011). Influenza Hemagglutination-Inhibition Antibody Titer as a Correlate of Vaccine-Induced Protection.",
+        "url": "https://doi.org/10.1093/infdis/jir661"
+      },
+      {
+        "cite": "Krammer et al. (2019). The human antibody response to influenza A virus infection and vaccination.",
+        "url": "https://doi.org/10.1038/s41577-019-0143-6"
+      },
+      {
+        "cite": "DiazGranados et al. (2014). Efficacy of High-Dose versus Standard-Dose Influenza Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa1315727"
+      },
+      {
+        "cite": "Demicheli et al. (2018). Vaccines for preventing influenza in healthy adults.",
+        "url": "https://doi.org/10.1002/14651858.CD001269.pub6"
+      },
+      {
+        "cite": "Kwong et al. (2013). Risk of Guillain-Barré syndrome after seasonal influenza vaccination and influenza health-care encounters: a self-controlled study.",
+        "url": "https://doi.org/10.1016/S1473-3099(13)70104-X"
+      },
+      {
+        "cite": "Salmon et al. (2013). Association between Guillain-Barré syndrome and influenza A (H1N1) 2009 monovalent inactivated vaccines in the USA: a meta-analysis.",
+        "url": "https://doi.org/10.1016/S0140-6736(12)62189-8"
+      },
+      {
+        "cite": "Lazarus et al. (2021). Safety and immunogenicity of concomitant administration of COVID-19 vaccines (ChAdOx1 or BNT162b2) with seasonal influenza vaccines in adults in the UK (ComFluCOV): a multicentre, randomised, controlled, phase 4 trial.",
+        "url": "https://doi.org/10.1016/S0140-6736(21)02329-1"
+      },
+      {
+        "cite": "Toback et al. (2022). Safety, immunogenicity, and efficacy of a COVID-19 vaccine (NVX-CoV2373) co-administered with seasonal influenza vaccines: an exploratory substudy of a randomised, observer-blinded, placebo-controlled, phase 3 trial.",
+        "url": "https://doi.org/10.1016/S2213-2600(21)00409-4"
+      }
+    ],
+    "efficacy": {
+      "score": 3,
+      "th": "ในผู้สูงอายุ 65 ปีขึ้นไป การทดลองสุ่มผู้เข้าร่วม 31,989 คนพบว่าวัคซีนขนาดสูงป้องกันได้ดีกว่าขนาดมาตรฐาน โดยพบไข้หวัดใหญ่ที่ยืนยันทางห้องปฏิบัติการ 1.4% ในกลุ่มขนาดสูง เทียบกับ 1.9% ในกลุ่มขนาดมาตรฐาน ส่วนในผู้ใหญ่สุขภาพดี Cochrane รวม 52 การทดลอง ผู้เข้าร่วมกว่า 80,000 คน ซึ่งเป็นหลักฐานที่ครอบคลุมที่สุดในขณะนี้ ภาพรวมคือวัคซีนช่วยได้จริงแต่ไม่ได้ป้องกันทุกคน และผลต่างกันไปในแต่ละปีตามความตรงของสายพันธุ์",
+      "en": "In adults 65 and over, a randomised trial of 31,989 participants found the high-dose vaccine protected better than the standard dose, with laboratory-confirmed influenza in 1.4% versus 1.9%. In healthy adults, a Cochrane review pooled 52 trials and over 80,000 people, the most comprehensive evidence available. The overall picture: the vaccine genuinely helps but does not protect everyone, and results vary year to year with how well the strains match.",
+      "source": "https://doi.org/10.1056/NEJMoa1315727"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ความกังวลหลักคือกลุ่มอาการกิลแลง-บาร์เร งานในแคนาดาศึกษาความเสี่ยงหลังฉีดวัคซีนตามฤดูกาลเทียบกับหลังการเข้ารับบริการเพราะไข้หวัดใหญ่เอง และการวิเคราะห์อภิมานของวัคซีนไข้หวัดใหญ่สายพันธุ์ H1N1 ปี 2009 ในสหรัฐฯ ก็ประเมินเรื่องเดียวกัน ข้อสรุปที่ใช้ได้จริงคือความเสี่ยงสัมบูรณ์ต่ำมากเมื่อเทียบกับประโยชน์ และการป่วยเป็นไข้หวัดใหญ่เองก็เพิ่มความเสี่ยงนี้ด้วย",
+      "en": "The main concern is Guillain-Barré syndrome. A Canadian study examined the risk after seasonal vaccination against the risk after health-care encounters for influenza itself, and a US meta-analysis assessed the same question for the 2009 H1N1 vaccines. The practical conclusion is that the absolute risk is very low against the benefit, and that influenza infection itself also raises it.",
+      "source": "https://doi.org/10.1016/S1473-3099(13)70104-X"
+    }
+  },
+  {
+    "id": "hpv-vaccine",
+    "name": {
+      "th": "วัคซีนเอชพีวี",
+      "en": "HPV vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "subunit",
+    "inThaiEPI": true,
+    "brandNames": [
+      "Gardasil 9",
+      "Gardasil",
+      "Cervarix"
+    ],
+    "synonyms": [
+      "วัคซีนมะเร็งปากมดลูก",
+      "วัคซีน HPV",
+      "HPV vaccine",
+      "Gardasil"
+    ],
+    "summary": {
+      "th": "วัคซีนป้องกันมะเร็งปากมดลูกและมะเร็งอื่นที่เกิดจากเชื้อเอชพีวี เป็นหนึ่งในวัคซีนไม่กี่ตัวในโลกที่พิสูจน์ได้ว่าป้องกันมะเร็งจริง ไม่ใช่แค่ป้องกันการติดเชื้อ ได้ผลดีที่สุดเมื่อฉีดก่อนมีเพศสัมพันธ์ครั้งแรก ในไทยอยู่ในแผนสร้างเสริมภูมิคุ้มกันโรคสำหรับนักเรียนหญิง",
+      "en": "A vaccine against cervical cancer and other HPV-related cancers — one of the few vaccines in the world proven to prevent cancer itself, not just infection. It works best when given before first sexual contact. In Thailand it is part of the national immunisation programme for schoolgirls."
+    },
+    "ageRange": {
+      "th": "แนะนำที่อายุ 9–14 ปีเป็นช่วงที่ดีที่สุด เพราะสร้างภูมิคุ้มกันได้สูงกว่าและมักยังไม่เคยสัมผัสเชื้อ ในไทยให้ฟรีแก่นักเรียนหญิงชั้นประถมศึกษาปีที่ 5 ผู้ที่อายุมากกว่านั้นยังฉีดได้แต่ประโยชน์ลดลงตามอายุและการสัมผัสเชื้อที่ผ่านมา ผู้ชายก็ฉีดได้เพื่อป้องกันหูดหงอนไก่และมะเร็งบางชนิด",
+      "en": "Ages 9–14 are the best window: the immune response is stronger and most children have not met the virus yet. Thailand gives it free to girls in grade 5. Older people can still have it, though the benefit falls with age and past exposure. Boys and men can have it too, to prevent genital warts and some cancers."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มแรก ตามอายุที่กำหนด",
+          "en": "First dose at the scheduled age"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ห่างจากเข็มแรก 6–12 เดือน",
+          "en": "6–12 months after the first dose"
+        },
+        "note": {
+          "th": "ผู้ที่เริ่มฉีดตั้งแต่อายุ 15 ปีขึ้นไป หรือมีภูมิคุ้มกันบกพร่อง ต้องฉีด 3 เข็ม",
+          "en": "People starting at 15 or older, or with weakened immunity, need three doses"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนเอชพีวีหรือส่วนประกอบของวัคซีนอย่างรุนแรง ไม่แนะนำให้ฉีดระหว่างตั้งครรภ์ แต่หากฉีดไปแล้วค่อยทราบว่าตั้งครรภ์ ไม่ถือเป็นเหตุให้ต้องยุติการตั้งครรภ์ เพียงเลื่อนเข็มที่เหลือออกไปจนคลอด",
+      "en": "Not for anyone with a severe allergy to the vaccine or its components. It is not recommended during pregnancy, but a dose given before a pregnancy was known is not a reason to end that pregnancy — simply postpone the remaining doses until after delivery."
+    },
+    "adverseEvents": {
+      "th": "ปวดบริเวณที่ฉีดพบบ่อยที่สุด บางคนเป็นลมหลังฉีดซึ่งพบในวัยรุ่นมากกว่าวัยอื่น จึงควรนั่งพัก 15 นาทีหลังฉีด ส่วนข่าวเรื่องโรคภูมิต้านตนเองและโรคทางระบบประสาท งานขนาดใหญ่ในเดนมาร์กและสวีเดนตรวจผลลัพธ์ถึง 53 รายการแล้วไม่พบความสัมพันธ์ที่ยืนยันได้",
+      "en": "Injection-site pain is the commonest effect. Some people faint afterwards, more often adolescents, so sitting for 15 minutes after the dose is advised. As for the reports about autoimmune and neurological disease, a large Danish and Swedish study examined 53 separate outcomes and found no confirmed association."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้โปรตีน L1 ที่ประกอบตัวเองเป็นอนุภาคคล้ายไวรัส ไม่มีสารพันธุกรรมจึงไม่ก่อโรค แต่กระตุ้นภูมิได้สูงมาก",
+          "en": "Uses the L1 protein, which self-assembles into virus-like particles — no genetic material, so it cannot cause disease, yet it is highly immunogenic."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ลดมะเร็งปากมดลูกจริงจาก 94 เหลือ 47 รายต่อแสนคน และป้องกันรอยโรคก่อนมะเร็งได้ 98% ถ้ายังไม่เคยติดเชื้อ",
+          "en": "Actually cut cervical cancer from 94 to 47 per 100,000, and prevented 98% of precancerous lesions in those not previously infected."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ตรวจผลลัพธ์ 53 รายการในงานระดับประเทศแล้วไม่พบความสัมพันธ์ที่ยืนยันได้ ผลข้างเคียงหลักคือปวดแขนและเป็นลม",
+          "en": "National studies examined 53 outcomes and found no confirmed association; the main effects are a sore arm and fainting."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้กาฬหลังแอ่นและ Tdap ได้ ภูมิคุ้มกันไม่ด้อยลง",
+          "en": "It can be given with meningococcal and Tdap vaccines without weakening the response."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เด็กอายุ 9–14 ปีเป็นช่วงที่ได้ประโยชน์สูงสุด ผู้ใหญ่ยังฉีดได้แต่ประโยชน์ลดลง",
+          "en": "Children aged 9–14 gain the most; adults can still have it with less benefit."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Kirnbauer et al. (1992). Papillomavirus L1 major capsid protein self-assembles into virus-like particles that are highly immunogenic..",
+        "url": "https://doi.org/10.1073/pnas.89.24.12180"
+      },
+      {
+        "cite": "Schiller et al. (2018). Explanations for the high potency of HPV prophylactic vaccines.",
+        "url": "https://doi.org/10.1016/j.vaccine.2017.12.079"
+      },
+      {
+        "cite": "FUTURE II Study Group (2007). Quadrivalent Vaccine against Human Papillomavirus to Prevent High-Grade Cervical Lesions.",
+        "url": "https://doi.org/10.1056/NEJMoa061741"
+      },
+      {
+        "cite": "Lei et al. (2020). HPV Vaccination and the Risk of Invasive Cervical Cancer.",
+        "url": "https://doi.org/10.1056/NEJMoa1917338"
+      },
+      {
+        "cite": "Arnheim-Dahlström et al. (2013). Autoimmune, neurological, and venous thromboembolic adverse events after immunisation of adolescent girls with quadrivalent human papillomavirus vaccine in Denmark and Sweden: cohort study.",
+        "url": "https://doi.org/10.1136/bmj.f5906"
+      },
+      {
+        "cite": "Arbyn et al. (2018). Prophylactic vaccination against human papillomaviruses to prevent cervical cancer and its precursors.",
+        "url": "https://doi.org/10.1002/14651858.CD009069.pub3"
+      },
+      {
+        "cite": "Reisinger et al. (2010). Safety, Tolerability, and Immunogenicity of Gardasil Given Concomitantly With Menactra and Adacel.",
+        "url": "https://doi.org/10.1542/peds.2009-2336"
+      },
+      {
+        "cite": "Schilling et al. (2015). Coadministration of a 9-Valent Human Papillomavirus Vaccine With Meningococcal and Tdap Vaccines.",
+        "url": "https://doi.org/10.1542/peds.2014-4199"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "ในสวีเดน การติดตามเด็กหญิงและผู้หญิงจนถึงอายุ 31 ปีพบว่าอุบัติการณ์สะสมของมะเร็งปากมดลูกอยู่ที่ 47 รายต่อ 100,000 คนในกลุ่มที่ได้วัคซีน เทียบกับ 94 รายต่อ 100,000 คนในกลุ่มที่ไม่ได้รับ ซึ่งเป็นหลักฐานโดยตรงว่าวัคซีนป้องกันมะเร็งได้จริง ส่วนการทดลองดั้งเดิมพบประสิทธิภาพป้องกันรอยโรคก่อนมะเร็งระดับรุนแรงถึง 98% ในกลุ่มที่ยังไม่เคยติดเชื้อ แต่เหลือ 44% เมื่อนับรวมผู้ที่เคยติดเชื้อมาก่อน ซึ่งอธิบายว่าทำไมจึงควรฉีดตั้งแต่อายุน้อย",
+      "en": "In Sweden, following girls and women to age 31 found the cumulative incidence of cervical cancer was 47 per 100,000 among the vaccinated versus 94 per 100,000 among the unvaccinated — direct evidence that the vaccine prevents cancer itself. The original trials showed 98% efficacy against high-grade precancerous lesions among those not previously infected, falling to 44% once women with prior infection were included, which is why vaccinating young matters.",
+      "source": "https://doi.org/10.1056/NEJMoa1917338"
+    },
+    "safety": {
+      "score": 5,
+      "th": "งานในเดนมาร์กและสวีเดนตรวจผลลัพธ์ทางภูมิคุ้มกัน ระบบประสาท และลิ่มเลือดอุดตันรวม 53 รายการ พบว่า 20 จาก 23 ภาวะภูมิต้านตนเองไม่เพิ่มขึ้นอย่างมีนัยสำคัญ ส่วนสามภาวะที่พบสัญญาณนั้นผ่านเกณฑ์ที่กำหนดไว้ล่วงหน้าเพียงข้อเดียวจากสามข้อ ซึ่งผู้วิจัยตีความว่าไม่เพียงพอจะสรุปว่าเป็นผลจากวัคซีน",
+      "en": "The Danish and Swedish study examined 53 autoimmune, neurological and venous thromboembolic outcomes. Twenty of 23 autoimmune events showed no significant increase, and the three that produced a signal met only one of three predefined criteria — which the authors read as insufficient to attribute to the vaccine.",
+      "source": "https://doi.org/10.1136/bmj.f5906"
+    }
+  },
+  {
+    "id": "herpes-zoster-vaccine",
+    "name": {
+      "th": "วัคซีนงูสวัด",
+      "en": "Herpes zoster vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "subunit",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Shingrix"
+    ],
+    "synonyms": [
+      "วัคซีนเริมงูสวัด",
+      "วัคซีนงูสวัดชนิดใหม่",
+      "RZV",
+      "Shingrix",
+      "HZ/su"
+    ],
+    "summary": {
+      "th": "วัคซีนชนิดหน่วยย่อยที่ป้องกันงูสวัดได้สูงกว่า 90% แม้ในผู้สูงอายุมาก ซึ่งเป็นกลุ่มที่วัคซีนทั่วไปมักได้ผลน้อยลง จุดแลกเปลี่ยนคืออาการข้างเคียงหลังฉีดค่อนข้างมากเมื่อเทียบกับวัคซีนอื่น ในไทยต้องจ่ายเอง",
+      "en": "A subunit vaccine that prevents shingles in over 90% of people, even the very old, a group in whom most vaccines work less well. The trade-off is that reactions after the dose are heavier than with most vaccines. In Thailand it is self-pay."
+    },
+    "ageRange": {
+      "th": "แนะนำสำหรับผู้ที่อายุ 50 ปีขึ้นไป และผู้ที่อายุ 18 ปีขึ้นไปที่มีภูมิคุ้มกันบกพร่องหรือกำลังได้รับยากดภูมิ ผู้ที่เคยเป็นงูสวัดมาแล้วก็ฉีดได้ เพราะเป็นซ้ำได้",
+      "en": "Recommended from age 50, and from age 18 for people with weakened immunity or on immunosuppressive treatment. People who have already had shingles can still have it, because it can recur."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มแรก",
+          "en": "First dose"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ห่างจากเข็มแรก 2–6 เดือน",
+          "en": "2–6 months after the first dose"
+        },
+        "note": {
+          "th": "ผู้ที่มีภูมิคุ้มกันบกพร่องอาจให้ห่างเพียง 1–2 เดือน",
+          "en": "In people with weakened immunity the interval may be shortened to 1–2 months"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนนี้หรือส่วนประกอบอย่างรุนแรง ควรเลื่อนการฉีดหากมีไข้สูง ผู้ที่มีประวัติกลุ่มอาการกิลแลง-บาร์เรควรปรึกษาแพทย์ เพราะมีข้อมูลว่าความเสี่ยงอาจเพิ่มขึ้นเล็กน้อย",
+      "en": "Not for anyone with a severe allergy to the vaccine or its components, and postpone it during a high fever. Anyone with a history of Guillain-Barré syndrome should consult a doctor, as there is evidence of a small increase in risk."
+    },
+    "adverseEvents": {
+      "th": "อาการหลังฉีดพบบ่อยและมักแรงกว่าวัคซีนทั่วไป ทั้งปวดบริเวณที่ฉีด ปวดเมื่อยตัว อ่อนเพลีย และไข้ ซึ่งมักเป็นอยู่ 1–3 วันแล้วหายเอง ในการวิเคราะห์รวมผู้เข้าร่วมเกือบ 30,000 คน ผู้ได้วัคซีนรายงานอาการไม่พึงประสงค์ 50.5% เทียบกับ 32.0% ในกลุ่มยาหลอก แต่อาการรุนแรงและการเสียชีวิตไม่ต่างกัน",
+      "en": "Reactions are common and usually stronger than with other vaccines — injection-site pain, body aches, fatigue and fever, typically lasting one to three days. In a pooled analysis of nearly 30,000 participants, 50.5% of vaccine recipients reported an unsolicited adverse event versus 32.0% on placebo, while serious events and deaths did not differ."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้โปรตีน glycoprotein E ของไวรัสร่วมกับสารเสริมฤทธิ์ AS01 ซึ่งช่วยให้ผู้สูงอายุสร้างภูมิได้ดีขึ้น",
+          "en": "Uses the virus's glycoprotein E with the AS01 adjuvant, which helps older immune systems respond."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันงูสวัดได้กว่า 90% และยังได้ 89.8% ในผู้ที่อายุ 70 ปีขึ้นไป ซึ่งสูงผิดปกติสำหรับวัคซีนในวัยนี้",
+          "en": "Over 90% protection, still 89.8% in people 70 and over — unusually high for a vaccine at that age."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "อาการหลังฉีดมากกว่าวัคซีนทั่วไปแต่หายเองใน 1–3 วัน กิลแลง-บาร์เรเพิ่มราว 3 รายต่อล้านโดส",
+          "en": "Heavier post-dose reactions than most vaccines but they settle in 1–3 days; Guillain-Barré rises by about 3 per million doses."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้หวัดใหญ่หรือวัคซีนนิวโมคอคคัส 23 สายพันธุ์ได้ ภูมิคุ้มกันไม่ด้อยลง",
+          "en": "It can be given with influenza or 23-valent pneumococcal vaccine without weakening the response."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่อายุ 50 ปีขึ้นไป และผู้มีภูมิคุ้มกันบกพร่องตั้งแต่ 18 ปี รวมถึงผู้ที่เคยเป็นงูสวัดมาแล้ว",
+          "en": "People 50 and over, immunocompromised adults from 18, and anyone who has already had shingles."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Cunningham et al. (2018). Immune Responses to a Recombinant Glycoprotein E Herpes Zoster Vaccine in Adults Aged 50 Years or Older.",
+        "url": "https://doi.org/10.1093/infdis/jiy095"
+      },
+      {
+        "cite": "Didierlaurent et al. (2017). Adjuvant system AS01: helping to overcome the challenges of modern vaccines.",
+        "url": "https://doi.org/10.1080/14760584.2016.1213632"
+      },
+      {
+        "cite": "Lal et al. (2015). Efficacy of an Adjuvanted Herpes Zoster Subunit Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa1501184"
+      },
+      {
+        "cite": "Cunningham et al. (2016). Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older.",
+        "url": "https://doi.org/10.1056/NEJMoa1603800"
+      },
+      {
+        "cite": "Goud et al. (2021). Risk of Guillain-Barré Syndrome Following Recombinant Zoster Vaccine in Medicare Beneficiaries.",
+        "url": "https://doi.org/10.1001/jamainternmed.2021.6227"
+      },
+      {
+        "cite": "López-Fauqued et al. (2019). Safety profile of the adjuvanted recombinant zoster vaccine: Pooled analysis of two large randomised phase 3 trials.",
+        "url": "https://doi.org/10.1016/j.vaccine.2019.03.043"
+      },
+      {
+        "cite": "Schwarz et al. (2017). Immunogenicity and Safety of an Adjuvanted Herpes Zoster Subunit Vaccine Coadministered With Seasonal Influenza Vaccine in Adults Aged 50 Years or Older.",
+        "url": "https://doi.org/10.1093/infdis/jix481"
+      },
+      {
+        "cite": "Maréchal et al. (2018). Immunogenicity and safety of the adjuvanted recombinant zoster vaccine co-administered with the 23-valent pneumococcal polysaccharide vaccine in adults ≥50 years of age: A randomized trial.",
+        "url": "https://doi.org/10.1016/j.vaccine.2018.05.110"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "ในผู้ที่อายุ 50 ปีขึ้นไป การทดลองสุ่มผู้เข้าร่วม 15,411 คนพบงูสวัดเพียง 6 รายในกลุ่มวัคซีน เทียบกับ 210 รายในกลุ่มยาหลอก คิดเป็นอัตรา 0.3 เทียบกับ 9.1 ต่อ 1,000 คน-ปี และในผู้ที่อายุ 70 ปีขึ้นไป ซึ่งเป็นกลุ่มที่วัคซีนมักได้ผลน้อยลง การทดลองในผู้เข้าร่วม 13,900 คนยังได้ประสิทธิภาพถึง 89.8% (95% CI 84 ขึ้นไป) โดยพบงูสวัด 23 รายเทียบกับ 223 ราย",
+      "en": "In people 50 and over, a randomised trial of 15,411 participants found shingles in just 6 vaccine recipients versus 210 on placebo — 0.3 against 9.1 per 1,000 person-years. In those aged 70 and over, where vaccines usually weaken, a trial of 13,900 participants still achieved 89.8% efficacy (95% CI from 84), with 23 cases against 223.",
+      "source": "https://doi.org/10.1056/NEJMoa1501184"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ข้อมูลจาก Medicare ในสหรัฐฯ พบความเสี่ยงกลุ่มอาการกิลแลง-บาร์เรเพิ่มขึ้นเล็กน้อยในช่วง 42 วันหลังฉีด คิดเป็นราว 3 รายต่อการฉีดหนึ่งล้านครั้ง (95% CI 0.62–5.64) ผู้วิจัยสรุปว่าประโยชน์ยังมากกว่าความเสี่ยง ส่วนการวิเคราะห์รวมการทดลองใหญ่สองชิ้นพบว่าอาการรุนแรง การเสียชีวิต และโรคที่เกิดจากภูมิคุ้มกันไม่ต่างจากกลุ่มยาหลอก",
+      "en": "US Medicare data found a small increase in Guillain-Barré syndrome within 42 days of the dose, about 3 excess cases per million doses (95% CI 0.62–5.64); the authors concluded the benefit still outweighs the risk. A pooled analysis of the two large trials found serious events, deaths and immune-mediated disease no different from placebo.",
+      "source": "https://doi.org/10.1001/jamainternmed.2021.6227"
+    }
+  },
+  {
+    "id": "pneumococcal-vaccine-adult",
+    "name": {
+      "th": "วัคซีนปอดอักเสบนิวโมคอคคัส (ผู้ใหญ่)",
+      "en": "Pneumococcal vaccine (adults)"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "subunit",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Prevnar 13",
+      "Prevnar 20",
+      "Pneumovax 23",
+      "Synflorix"
+    ],
+    "synonyms": [
+      "วัคซีนปอดบวม",
+      "วัคซีนนิวโมคอคคัส",
+      "PCV13",
+      "PCV20",
+      "PPSV23",
+      "Pneumococcal vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนป้องกันเชื้อนิวโมคอคคัสซึ่งเป็นสาเหตุสำคัญของปอดอักเสบและการติดเชื้อในกระแสเลือดในผู้สูงอายุ ป้องกันปอดอักเสบจากสายพันธุ์ที่อยู่ในวัคซีนได้ราวครึ่งหนึ่ง แต่ไม่ได้ป้องกันปอดอักเสบจากทุกสาเหตุ ในไทยผู้ใหญ่ต้องจ่ายเอง",
+      "en": "A vaccine against pneumococcus, a major cause of pneumonia and bloodstream infection in older adults. It prevents about half of pneumonia caused by the serotypes it covers, but not pneumonia from all causes. For adults in Thailand it is self-pay."
+    },
+    "ageRange": {
+      "th": "แนะนำสำหรับผู้ที่อายุ 65 ปีขึ้นไป และผู้ที่อายุน้อยกว่านั้นที่มีโรคประจำตัวเพิ่มความเสี่ยง เช่น โรคปอดเรื้อรัง โรคหัวใจ เบาหวาน โรคตับ ผู้ที่ไม่มีม้ามหรือม้ามทำงานบกพร่อง และผู้ที่มีภูมิคุ้มกันบกพร่อง",
+      "en": "Recommended from age 65, and younger for people with conditions that raise risk — chronic lung disease, heart disease, diabetes, liver disease, absent or poorly functioning spleen, and weakened immunity."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "วัคซีนชนิดคอนจูเกต 1 เข็ม",
+          "en": "One dose of the conjugate vaccine"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "วัคซีนชนิดโพลีแซ็กคาไรด์ 23 สายพันธุ์ ห่างอย่างน้อย 1 ปี",
+          "en": "23-valent polysaccharide vaccine, at least a year later"
+        },
+        "note": {
+          "th": "สูตรที่แนะนำต่างกันไปตามชนิดวัคซีนที่มีและโรคประจำตัว ควรให้แพทย์กำหนด",
+          "en": "The recommended combination depends on which products are available and on the person's conditions; a doctor should decide"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนนิวโมคอคคัสหรือวัคซีนที่มีสารพิษคอตีบดัดแปลงอย่างรุนแรง ควรเลื่อนการฉีดหากมีไข้สูง",
+      "en": "Not for anyone with a severe allergy to a pneumococcal vaccine or to any diphtheria-toxoid-containing vaccine. Postpone it during a high fever."
+    },
+    "adverseEvents": {
+      "th": "ปวด บวม แดงบริเวณที่ฉีดพบได้บ่อย สิ่งที่ควรรู้คือการฉีดซ้ำทำให้ปฏิกิริยาที่แขนแรงขึ้น ในการศึกษาผู้ที่ฉีดซ้ำพบปฏิกิริยาบริเวณที่ฉีดขนาดใหญ่กว่า 10.2 เซนติเมตร 11% เทียบกับ 3% ในผู้ที่ฉีดครั้งแรก (RR 3.3; 95% CI 2.1–5.1) แต่ปฏิกิริยาเหล่านี้หายเองโดยเฉลี่ยใน 3 วัน",
+      "en": "Pain, swelling and redness are common. Worth knowing: revaccination makes the arm reaction stronger — in one study, injection-site reactions larger than 10.2 cm occurred in 11% of those revaccinated versus 3% of first-time recipients (RR 3.3; 95% CI 2.1–5.1), though they settled in a median of three days."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้น้ำตาลจากเปลือกหุ้มเชื้อ ชนิดคอนจูเกตจับกับโปรตีนพาหะจึงสร้างความจำภูมิคุ้มกันได้ดีกว่าชนิดโพลีแซ็กคาไรด์ล้วน",
+          "en": "Uses sugars from the bacterial capsule; the conjugate form links them to a carrier protein, giving better immune memory than plain polysaccharide."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันปอดอักเสบจากสายพันธุ์ในวัคซีนได้ 45.6% และการติดเชื้อรุนแรง 75% แต่ไม่ลดปอดอักเสบจากทุกสาเหตุ",
+          "en": "Prevents 45.6% of vaccine-type pneumonia and 75% of invasive disease, but does not reduce pneumonia from all causes."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ผลข้างเคียงส่วนใหญ่เฉพาะที่ การฉีดซ้ำทำให้ปฏิกิริยาที่แขนแรงขึ้นราว 3 เท่าแต่หายเองใน 3 วัน",
+          "en": "Mostly local effects; revaccination roughly triples the arm reaction but it settles in three days."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้หวัดใหญ่ได้ การทดลองระยะที่ 3 ยืนยันว่าภูมิคุ้มกันไม่ด้อยลงทั้งสองฝ่าย",
+          "en": "It can be given with influenza vaccine; phase 3 trials confirmed neither response is weakened."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่อายุ 65 ปีขึ้นไป และผู้มีโรคปอด หัวใจ เบาหวาน ตับ ไม่มีม้าม หรือภูมิคุ้มกันบกพร่อง",
+          "en": "People 65 and over, and anyone with lung, heart, liver disease, diabetes, no spleen or weakened immunity."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Romero-Steiner et al. (2006). Use of Opsonophagocytosis for Serological Evaluation of Pneumococcal Vaccines.",
+        "url": "https://doi.org/10.1128/CVI.13.2.165-169.2006"
+      },
+      {
+        "cite": "Jackson et al. (2013). Immunogenicity and safety of a 13-valent pneumococcal conjugate vaccine compared to a 23-valent pneumococcal polysaccharide vaccine in pneumococcal vaccine-naive adults.",
+        "url": "https://doi.org/10.1016/j.vaccine.2013.04.085"
+      },
+      {
+        "cite": "Bonten et al. (2015). Polysaccharide Conjugate Vaccine against Pneumococcal Pneumonia in Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa1408544"
+      },
+      {
+        "cite": "Moberley et al. (2013). Vaccines for preventing pneumococcal infection in adults.",
+        "url": "https://doi.org/10.1002/14651858.CD000422.pub3"
+      },
+      {
+        "cite": "Essink et al. (2022). Pivotal Phase 3 Randomized Clinical Trial of the Safety, Tolerability, and Immunogenicity of 20-Valent Pneumococcal Conjugate Vaccine in Adults Aged ≥18 Years.",
+        "url": "https://doi.org/10.1093/cid/ciab990"
+      },
+      {
+        "cite": "Jackson et al. (1999). Safety of Revaccination With Pneumococcal Polysaccharide Vaccine.",
+        "url": "https://doi.org/10.1001/jama.281.3.243"
+      },
+      {
+        "cite": "Cannon et al. (2023). Safety and immunogenicity of a 20-valent pneumococcal conjugate vaccine coadministered with quadrivalent influenza vaccine: A phase 3 randomized trial.",
+        "url": "https://doi.org/10.1016/j.vaccine.2022.11.046"
+      },
+      {
+        "cite": "Schwarz et al. (2011). A randomized, double-blind trial to evaluate immunogenicity and safety of 13-valent pneumococcal conjugate vaccine given concomitantly with trivalent influenza vaccine in adults aged ≥65 years.",
+        "url": "https://doi.org/10.1016/j.vaccine.2011.05.031"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "การทดลองสุ่มผู้สูงอายุ 84,496 คนในเนเธอร์แลนด์พบว่า PCV13 ป้องกันปอดอักเสบชุมชนจากสายพันธุ์ในวัคซีนได้ 45.6% (95.2% CI 21.8–62.5) และป้องกันการติดเชื้อนิวโมคอคคัสชนิดรุนแรงได้ 75.0% (95% CI 41.4–90.8) แต่ไม่ได้ป้องกันปอดอักเสบจากทุกสาเหตุ (5.1%) ส่วนวัคซีนชนิดโพลีแซ็กคาไรด์ Cochrane รวม 18 การทดลอง ผู้เข้าร่วม 64,852 คน พบหลักฐานหนักแน่นว่าป้องกันการติดเชื้อชนิดรุนแรงได้ (OR 0.26; 95% CI 0.14–0.45)",
+      "en": "A randomised trial of 84,496 older adults in the Netherlands found PCV13 prevented 45.6% of community-acquired pneumonia caused by vaccine serotypes (95.2% CI 21.8–62.5) and 75.0% of invasive pneumococcal disease (95% CI 41.4–90.8), but not pneumonia from all causes (5.1%). For the polysaccharide vaccine, a Cochrane review of 18 trials and 64,852 participants found strong evidence against invasive disease (OR 0.26; 95% CI 0.14–0.45).",
+      "source": "https://doi.org/10.1056/NEJMoa1408544"
+    },
+    "safety": {
+      "score": 4,
+      "th": "การทดลองระยะที่ 3 ของวัคซีน 20 สายพันธุ์พบว่าความรุนแรงและความถี่ของปฏิกิริยาเฉพาะที่และอาการทั่วร่างกายใกล้เคียงกับวัคซีน 13 สายพันธุ์ และไม่พบประเด็นด้านความปลอดภัยใหม่ ประเด็นที่ต้องรู้จริง ๆ คือการฉีดซ้ำด้วยวัคซีนโพลีแซ็กคาไรด์ทำให้ปฏิกิริยาที่แขนแรงขึ้นราว 3 เท่า แต่เป็นอาการเฉพาะที่และหายเอง",
+      "en": "The phase 3 trial of the 20-valent vaccine found local reactions and systemic events similar in severity and frequency to the 13-valent vaccine, with no new safety concerns. The thing that genuinely matters is that revaccination with the polysaccharide vaccine roughly triples the arm reaction — but it is local and self-limiting.",
+      "source": "https://doi.org/10.1093/cid/ciab990"
+    }
+  },
+  {
+    "id": "dengue-vaccine",
+    "name": {
+      "th": "วัคซีนไข้เลือดออก",
+      "en": "Dengue vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "live",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Qdenga",
+      "TAK-003"
+    ],
+    "synonyms": [
+      "วัคซีนเดงกี",
+      "คิวเด็งก้า",
+      "TAK-003",
+      "Qdenga",
+      "Dengue vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนเชื้อเป็นอ่อนฤทธิ์ที่ป้องกันไข้เลือดออกได้ทั้งสี่สายพันธุ์ ลดการนอนโรงพยาบาลได้มากกว่าลดการป่วยทั่วไป จุดสำคัญสำหรับไทยคือใช้ได้ทั้งคนที่เคยและไม่เคยติดเชื้อมาก่อน ต่างจากวัคซีนรุ่นก่อน แต่ประสิทธิภาพต่างกันตามสายพันธุ์และประวัติการติดเชื้อ",
+      "en": "A live attenuated vaccine covering all four dengue serotypes. It reduces hospitalisation more than it reduces illness overall. What matters for Thailand is that it can be used in people with or without prior infection, unlike the earlier vaccine — though efficacy differs by serotype and by infection history."
+    },
+    "ageRange": {
+      "th": "ใช้ได้ตั้งแต่อายุ 4 ปีขึ้นไป เหมาะกับผู้ที่อาศัยในพื้นที่ที่มีไข้เลือดออกระบาด ซึ่งครอบคลุมเกือบทั้งประเทศไทย ผู้ที่เคยเป็นไข้เลือดออกมาแล้วก็ฉีดได้และได้ประโยชน์สูง เพราะการติดเชื้อครั้งที่สองมักรุนแรงกว่าครั้งแรก",
+      "en": "Licensed from age 4, for people living where dengue circulates — which covers nearly all of Thailand. People who have already had dengue can have it and gain a lot, because a second infection is often more severe than the first."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มแรก",
+          "en": "First dose"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ห่างจากเข็มแรก 3 เดือน",
+          "en": "3 months after the first dose"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในหญิงตั้งครรภ์และหญิงให้นมบุตร ผู้ที่มีภูมิคุ้มกันบกพร่องหรือได้รับยากดภูมิ และผู้ติดเชื้อเอชไอวีที่ควบคุมโรคไม่ได้ เพราะเป็นวัคซีนเชื้อเป็น ผู้หญิงวัยเจริญพันธุ์ควรคุมกำเนิดอย่างน้อย 1 เดือนหลังฉีด",
+      "en": "Not for pregnant or breastfeeding women, people with weakened immunity or on immunosuppressive treatment, or people with uncontrolled HIV, because it is a live vaccine. Women of childbearing age should avoid pregnancy for at least a month after the dose."
+    },
+    "adverseEvents": {
+      "th": "อาการที่พบมากกว่ายาหลอกอย่างชัดเจนคือปวด คัน และแดงบริเวณที่ฉีด ซึ่งส่วนใหญ่ไม่รุนแรง อาการทั่วร่างกายเช่นปวดศีรษะและปวดเมื่อยพบได้ในวันแรก ๆ ในการติดตาม 4 ปีครึ่งไม่พบสัญญาณว่าวัคซีนทำให้โรครุนแรงขึ้นเมื่อติดเชื้อภายหลัง ซึ่งเป็นข้อกังวลหลักของวัคซีนไข้เลือดออกรุ่นก่อน",
+      "en": "The effects clearly more common than placebo are injection-site pain, itching and redness, mostly mild; headache and aches can occur in the first days. Over four and a half years of follow-up there was no signal that the vaccine worsens later infection — the central worry with the earlier dengue vaccine."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้ไวรัสเดงกีสายพันธุ์ 2 ที่อ่อนฤทธิ์เป็นโครงหลัก แล้วใส่ยีนของอีกสามสายพันธุ์เข้าไป จึงครอบคลุมทั้งสี่",
+          "en": "Built on a weakened dengue serotype 2 backbone carrying genes from the other three, so it covers all four."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันการป่วย 62% ที่ 3 ปี แต่ป้องกันการนอนโรงพยาบาลได้ถึง 83.6% ซึ่งเป็นผลลัพธ์ที่สำคัญกว่า",
+          "en": "62% against illness at three years, but 83.6% against hospitalisation — the outcome that matters more."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "อาการส่วนใหญ่เฉพาะที่และไม่รุนแรง ติดตาม 4 ปีครึ่งไม่พบว่าทำให้ติดเชื้อภายหลังรุนแรงขึ้น",
+          "en": "Mostly mild local effects; four and a half years of follow-up showed no worsening of later infection."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้เหลืองได้ และใช้ได้ในผู้ที่เคยฉีดวัคซีนไข้สมองอักเสบเจอีมาก่อน",
+          "en": "It can be given with yellow fever vaccine and works in people previously vaccinated against Japanese encephalitis."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่อายุ 4 ปีขึ้นไปในพื้นที่ระบาด ทั้งที่เคยและไม่เคยเป็นไข้เลือดออก ห้ามในหญิงตั้งครรภ์",
+          "en": "People aged 4 and over in endemic areas, whether or not they have had dengue. Not in pregnancy."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Huang et al. (2013). Genetic and Phenotypic Characterization of Manufacturing Seeds for a Tetravalent Dengue Vaccine (DENVax).",
+        "url": "https://doi.org/10.1371/journal.pntd.0002243"
+      },
+      {
+        "cite": "Waickman et al. (2019). Dissecting the heterogeneity of DENV vaccine-elicited cellular immunity using single-cell RNA sequencing and metabolic profiling.",
+        "url": "https://doi.org/10.1038/s41467-019-11634-7"
+      },
+      {
+        "cite": "Biswal et al. (2019). Efficacy of a Tetravalent Dengue Vaccine in Healthy Children and Adolescents.",
+        "url": "https://doi.org/10.1056/NEJMoa1903869"
+      },
+      {
+        "cite": "Tricou et al. (2024). Long-term efficacy and safety of a tetravalent dengue vaccine (TAK-003): 4·5-year results from a phase 3, randomised, double-blind, placebo-controlled trial.",
+        "url": "https://doi.org/10.1016/S2214-109X(23)00522-3"
+      },
+      {
+        "cite": "Sirivichayakul et al. (2016). Safety and Immunogenicity of a Tetravalent Dengue Vaccine Candidate in Healthy Children and Adults in Dengue-Endemic Regions: A Randomized, Placebo-Controlled Phase 2 Study.",
+        "url": "https://doi.org/10.1093/infdis/jiv762"
+      },
+      {
+        "cite": "Rivera et al. (2022). Three-year Efficacy and Safety of Takeda’s Dengue Vaccine Candidate (TAK-003).",
+        "url": "https://doi.org/10.1093/cid/ciab864"
+      },
+      {
+        "cite": "Tricou et al. (2023). Immunogenicity and safety of concomitant and sequential administration of yellow fever YF-17D vaccine and tetravalent dengue vaccine candidate TAK-003: A phase 3 randomized, controlled study.",
+        "url": "https://doi.org/10.1371/journal.pntd.0011124"
+      },
+      {
+        "cite": "Sirivichayakul et al. (2024). Efficacy and Safety of a Tetravalent Dengue Vaccine (TAK-003) in Children With Prior Japanese Encephalitis or Yellow Fever Vaccination.",
+        "url": "https://doi.org/10.1093/infdis/jiae222"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "การทดลองสุ่มเด็กและวัยรุ่น 20,071 คนในพื้นที่ระบาดพบประสิทธิภาพโดยรวม 80.9% (95% CI 75.2–85.3) ในปีแรก เมื่อติดตามครบ 3 ปี ประสิทธิภาพสะสมลดลงเหลือ 62.0% (95% CI 56.6–66.7) ต่อไข้เลือดออกที่ยืนยันด้วยไวรัส แต่ยังป้องกันการนอนโรงพยาบาลได้ถึง 83.6% (76.8–88.4) ซึ่งเป็นผลลัพธ์ที่สำคัญกว่า ในผู้ที่ไม่เคยติดเชื้อมาก่อนประสิทธิภาพอยู่ที่ 54.3% ต่อการป่วย และ 77.1% ต่อการนอนโรงพยาบาล",
+      "en": "A randomised trial of 20,071 children and adolescents in endemic areas found 80.9% overall efficacy (95% CI 75.2–85.3) in the first year. By three years, cumulative efficacy fell to 62.0% (95% CI 56.6–66.7) against virologically confirmed dengue, but it still prevented 83.6% of hospitalisations (76.8–88.4) — the outcome that matters more. Among those never previously infected, efficacy was 54.3% against illness and 77.1% against hospitalisation.",
+      "source": "https://doi.org/10.1056/NEJMoa1903869"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ในการทดลองระยะที่ 2 อาการที่พบบ่อยกว่ายาหลอกคือปฏิกิริยาเฉพาะที่ซึ่งส่วนใหญ่ไม่รุนแรง และการสร้างภูมิคุ้มกันสูงกว่า 95% ต่อสายพันธุ์ DENV-1 ถึง 3 ส่วน DENV-4 อยู่ที่ 72.7–100% การติดตามถึง 3 ปีและต่อเนื่องถึง 4 ปีครึ่งไม่พบสัญญาณว่าวัคซีนทำให้การติดเชื้อภายหลังรุนแรงขึ้น ซึ่งเป็นข้อแตกต่างสำคัญจากวัคซีนไข้เลือดออกรุ่นก่อนหน้า",
+      "en": "In the phase 2 trial the effects more frequent than placebo were local reactions, mostly mild, with seropositivity above 95% for DENV-1 to 3 and 72.7–100% for DENV-4. Follow-up to three years and on to four and a half found no signal that the vaccine worsens later infection — the key difference from the earlier dengue vaccine.",
+      "source": "https://doi.org/10.1093/cid/ciab864"
+    }
+  },
+  {
+    "id": "rsv-vaccine",
+    "name": {
+      "th": "วัคซีนอาร์เอสวี",
+      "en": "RSV vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "subunit",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Arexvy",
+      "Abrysvo"
+    ],
+    "synonyms": [
+      "วัคซีน RSV",
+      "วัคซีนไวรัสอาร์เอสวี",
+      "RSVpreF",
+      "RSVPreF3",
+      "Arexvy",
+      "Abrysvo"
+    ],
+    "summary": {
+      "th": "วัคซีนใหม่สำหรับผู้สูงอายุ ป้องกันโรคทางเดินหายใจส่วนล่างจากเชื้ออาร์เอสวีได้กว่า 80% ในฤดูแรก ความสำเร็จมาจากการค้นพบว่าต้องตรึงโปรตีนของไวรัสไว้ในรูปร่างก่อนเข้าเซลล์ ซึ่งเป็นงานที่เปลี่ยนวงการวัคซีนทั้งวงการ ในไทยต้องจ่ายเอง",
+      "en": "A new vaccine for older adults, preventing over 80% of RSV lower respiratory disease in the first season. Its success came from the discovery that the viral protein must be locked in its pre-fusion shape — work that changed vaccine design generally. In Thailand it is self-pay."
+    },
+    "ageRange": {
+      "th": "แนะนำสำหรับผู้ที่อายุ 60 ปีขึ้นไป โดยเฉพาะผู้ที่มีโรคปอดเรื้อรัง โรคหัวใจ เบาหวาน หรือภูมิคุ้มกันบกพร่อง ซึ่งเป็นกลุ่มที่อาร์เอสวีทำให้ป่วยหนักได้มากที่สุด วัคซีนบางยี่ห้อยังใช้ในหญิงตั้งครรภ์เพื่อป้องกันทารกแรกเกิด",
+      "en": "Recommended from age 60, especially for people with chronic lung disease, heart disease, diabetes or weakened immunity, in whom RSV causes the most severe illness. One product is also used in pregnancy to protect the newborn."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มเดียว",
+          "en": "A single dose"
+        },
+        "note": {
+          "th": "ข้อมูลการติดตาม 2 ฤดูกาลพบว่าเข็มเดียวยังป้องกันได้ การฉีดซ้ำยังไม่มีคำแนะนำที่ชัดเจน",
+          "en": "Two-season follow-up shows one dose still protects; there is no settled recommendation on revaccination"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนนี้หรือส่วนประกอบอย่างรุนแรง ผู้ที่เคยเป็นกลุ่มอาการกิลแลง-บาร์เรควรปรึกษาแพทย์ก่อน เพราะมีสัญญาณความเสี่ยงที่กำลังถูกติดตามอยู่",
+      "en": "Not for anyone with a severe allergy to the vaccine or its components. Anyone with a history of Guillain-Barré syndrome should consult a doctor first, because a risk signal is under active surveillance."
+    },
+    "adverseEvents": {
+      "th": "ปวดบริเวณที่ฉีด อ่อนเพลีย ปวดศีรษะและปวดกล้ามเนื้อพบได้บ่อยและหายเองในไม่กี่วัน ประเด็นที่ยังต้องติดตามคือกลุ่มอาการกิลแลง-บาร์เร ซึ่งสหรัฐฯ รายงานความเสี่ยงที่สูงขึ้นในปีแรกของโครงการ และงานระดับประเทศในอังกฤษที่ติดตามผู้ได้รับวัคซีน 2.5 ล้านคนกำลังประเมินเรื่องนี้อยู่",
+      "en": "Injection-site pain, fatigue, headache and muscle aches are common and settle within days. The open question is Guillain-Barré syndrome: the US reported a raised risk in the first year of its programme, and a national English study following 2.5 million vaccinated people is assessing it."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้โปรตีน F ที่ถูกตรึงไว้ในรูปร่างก่อนเข้าเซลล์ ซึ่งเป็นรูปที่แอนติบอดีลบล้างฤทธิ์จับได้ดีที่สุด",
+          "en": "Uses the F protein locked in its pre-fusion shape, the form that neutralising antibodies bind best."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันโรคทางเดินหายใจส่วนล่างได้ 82.6% ในฤดูแรก และยังได้ 67.2% เมื่อผ่านไป 2 ฤดูกาล",
+          "en": "82.6% against lower respiratory disease in the first season, still 67.2% across two seasons."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "อาการทั่วไปไม่รุนแรง แต่ยังมีคำถามเปิดเรื่องกิลแลง-บาร์เรที่กำลังติดตามในหลายประเทศ",
+          "en": "Ordinary reactions are mild, but an open question about Guillain-Barré is being tracked in several countries."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้หวัดใหญ่ได้ ภูมิคุ้มกันลดลงเล็กน้อยแต่ยังอยู่ในเกณฑ์ที่ยอมรับได้",
+          "en": "It can be given with influenza vaccine; the response dips slightly but stays within acceptable limits."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่อายุ 60 ปีขึ้นไป โดยเฉพาะผู้มีโรคปอด หัวใจ เบาหวาน หรือภูมิคุ้มกันบกพร่อง",
+          "en": "People 60 and over, above all with lung or heart disease, diabetes or weakened immunity."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "McLellan et al. (2013). Structure of RSV Fusion Glycoprotein Trimer Bound to a Prefusion-Specific Neutralizing Antibody.",
+        "url": "https://doi.org/10.1126/science.1234914"
+      },
+      {
+        "cite": "McLellan et al. (2013). Structure-Based Design of a Fusion Glycoprotein Vaccine for Respiratory Syncytial Virus.",
+        "url": "https://doi.org/10.1126/science.1243283"
+      },
+      {
+        "cite": "Papi et al. (2023). Respiratory Syncytial Virus Prefusion F Protein Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa2209604"
+      },
+      {
+        "cite": "Walsh et al. (2023). Efficacy and Safety of a Bivalent RSV Prefusion F Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa2213836"
+      },
+      {
+        "cite": "Stowe et al. (2025). Assessing the risk of Guillain-Barré syndrome in older adults after bivalent RSV pre-F vaccination in England.",
+        "url": "https://doi.org/10.1038/s41467-025-66280-z"
+      },
+      {
+        "cite": "Ison et al. (2024). Efficacy and Safety of Respiratory Syncytial Virus (RSV) Prefusion F Protein Vaccine (RSVPreF3 OA) in Older Adults Over 2 RSV Seasons.",
+        "url": "https://doi.org/10.1093/cid/ciae010"
+      },
+      {
+        "cite": "Chandler et al. (2024). Immunogenicity, Reactogenicity, and Safety of AS01E-adjuvanted Respiratory Syncytial Virus (RSV) Prefusion F Protein-based Candidate Vaccine (RSVPreF3 OA) When Co-administered With a Seasonal Quadrivalent Influenza Vaccine in Older Adults: Results of a Phase 3, Open-Label, Randomized Controlled Trial.",
+        "url": "https://doi.org/10.1093/cid/ciad786"
+      },
+      {
+        "cite": "Athan et al. (2024). Safety and Immunogenicity of Bivalent RSVpreF Vaccine Coadministered With Seasonal Inactivated Influenza Vaccine in Older Adults.",
+        "url": "https://doi.org/10.1093/cid/ciad707"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การทดลองสุ่มผู้สูงอายุ 24,966 คนพบประสิทธิภาพ 82.6% (96.95% CI 57.9–94.1) ต่อโรคทางเดินหายใจส่วนล่างจากอาร์เอสวีที่ยืนยันด้วย RT-PCR โดยพบ 7 รายในกลุ่มวัคซีนเทียบกับ 40 รายในกลุ่มยาหลอก วัคซีนอีกยี่ห้อในผู้เข้าร่วม 34,284 คนพบ 11 รายเทียบกับ 33 ราย เมื่อติดตามครบ 2 ฤดูกาล ประสิทธิภาพของเข็มเดียวลดลงเหลือ 67.2% (97.5% CI 48.2–80.0) และ 78.8% ต่อโรครุนแรง ซึ่งยังถือว่าดี",
+      "en": "A randomised trial of 24,966 older adults found 82.6% efficacy (96.95% CI 57.9–94.1) against RT-PCR-confirmed RSV lower respiratory disease, with 7 cases in the vaccine group against 40 on placebo. Another product in 34,284 participants found 11 cases against 33. Over two seasons, one dose fell to 67.2% efficacy (97.5% CI 48.2–80.0) and 78.8% against severe disease — still good.",
+      "source": "https://doi.org/10.1056/NEJMoa2209604"
+    },
+    "safety": {
+      "score": 3,
+      "th": "คะแนนไม่เต็มเพราะยังมีคำถามที่เปิดอยู่เรื่องกลุ่มอาการกิลแลง-บาร์เร สหรัฐฯ รายงานความเสี่ยงที่สูงขึ้นในผู้สูงอายุในปีแรกของโครงการ และงานระดับประเทศในอังกฤษกำลังประเมินความเสี่ยงนี้ในผู้ได้รับวัคซีนชนิด bivalent pre-F จำนวน 2.5 ล้านคน ส่วนอาการทั่วไปในการทดลองใหญ่ถือว่าไม่รุนแรง วัคซีนนี้ยังใหม่มาก ข้อมูลความปลอดภัยระยะยาวจึงยังสะสมอยู่",
+      "en": "The score is held back by an open question about Guillain-Barré syndrome. The US reported a raised risk in older adults during the first year of its programme, and a national English study is assessing it across 2.5 million people given the bivalent pre-F vaccine. Ordinary reactions in the large trials were mild. The vaccine is very new, so long-term safety data are still accumulating.",
+      "source": "https://doi.org/10.1038/s41467-025-66280-z"
+    }
+  },
+  {
+    "id": "tdap-dt-vaccine",
+    "name": {
+      "th": "วัคซีนคอตีบ-บาดทะยัก-ไอกรน",
+      "en": "Tdap / dT vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "toxoid",
+    "inThaiEPI": true,
+    "brandNames": [
+      "Boostrix",
+      "Adacel",
+      "Tdap",
+      "dT"
+    ],
+    "synonyms": [
+      "วัคซีนบาดทะยัก",
+      "วัคซีนคอตีบบาดทะยัก",
+      "Tdap",
+      "dT",
+      "DTP booster"
+    ],
+    "summary": {
+      "th": "วัคซีนกระตุ้นสำหรับคอตีบ บาดทะยัก และไอกรน จุดที่สำคัญที่สุดคือการฉีดในหญิงตั้งครรภ์ ซึ่งส่งภูมิคุ้มกันผ่านรกไปปกป้องทารกในช่วงเดือนแรกที่ยังฉีดวัคซีนเองไม่ได้ และเป็นช่วงที่ไอกรนอันตรายที่สุด ในไทยอยู่ในแผนสร้างเสริมภูมิคุ้มกันโรค",
+      "en": "A booster against diphtheria, tetanus and pertussis. Its most important use is in pregnancy, passing antibodies across the placenta to protect the baby through the first months — before it can be vaccinated and when whooping cough is most dangerous. It is part of Thailand's national programme."
+    },
+    "ageRange": {
+      "th": "หญิงตั้งครรภ์ควรฉีดทุกครั้งที่ตั้งครรภ์ โดยช่วงที่แนะนำคือไตรมาสที่สามหรือตั้งแต่สัปดาห์ที่ 27 ขึ้นไป ผู้ใหญ่ทั่วไปควรฉีดกระตุ้นทุก 10 ปี ผู้ที่ดูแลทารกแรกเกิดใกล้ชิดก็ควรฉีด เพราะไอกรนในผู้ใหญ่มักอาการน้อยแต่แพร่เชื้อให้เด็กได้",
+      "en": "Pregnant women should have it in every pregnancy, ideally in the third trimester from week 27. Other adults should have a booster every 10 years. Anyone caring closely for a newborn should also have it, because pertussis in adults is often mild but readily passed to infants."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "หญิงตั้งครรภ์: 1 เข็มในไตรมาสที่สาม ทุกครั้งที่ตั้งครรภ์",
+          "en": "Pregnancy: one dose in the third trimester, every pregnancy"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ผู้ใหญ่ทั่วไป: กระตุ้นทุก 10 ปี",
+          "en": "Other adults: a booster every 10 years"
+        },
+        "note": {
+          "th": "ผู้ที่ไม่เคยได้วัคซีนพื้นฐานมาก่อนต้องให้ครบชุดก่อน",
+          "en": "People never given the primary series need that first"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนนี้อย่างรุนแรง หรือเคยมีภาวะสมองอักเสบภายใน 7 วันหลังได้วัคซีนที่มีส่วนประกอบไอกรนโดยไม่มีสาเหตุอื่นอธิบายได้ ผู้ที่เคยมีกลุ่มอาการกิลแลง-บาร์เรภายใน 6 สัปดาห์หลังได้วัคซีนบาดทะยักควรปรึกษาแพทย์",
+      "en": "Not for anyone with a severe allergy to it, or with encephalopathy within 7 days of a pertussis-containing vaccine with no other explanation. Anyone who developed Guillain-Barré syndrome within 6 weeks of a tetanus-containing vaccine should consult a doctor."
+    },
+    "adverseEvents": {
+      "th": "ปวด บวม แดงบริเวณที่ฉีดพบบ่อยที่สุด ไข้ต่ำและปวดเมื่อยพบได้ ความกังวลที่สำคัญคือความปลอดภัยในหญิงตั้งครรภ์ ซึ่งงานในผู้หญิงจำนวนมากไม่พบว่าเพิ่มการคลอดก่อนกำหนด (6.3% ในกลุ่มที่ฉีด เทียบกับ 7.8% ในกลุ่มที่ไม่ฉีด) หรือทารกตัวเล็กกว่าอายุครรภ์ (8.4% เทียบกับ 8.3%)",
+      "en": "Injection-site pain, swelling and redness are the commonest effects, with low fever and aches. The key concern is safety in pregnancy, and a large study found no increase in preterm delivery (6.3% of vaccinated versus 7.8% of unvaccinated) or small-for-gestational-age birth (8.4% versus 8.3%)."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้สารพิษของเชื้อที่ถูกทำให้หมดฤทธิ์ ร่างกายจึงสร้างแอนติบอดีลบล้างสารพิษโดยไม่ต้องเจอเชื้อจริง",
+          "en": "Uses inactivated bacterial toxins, so the body makes toxin-neutralising antibodies without meeting the real organism."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "โครงการฉีดในหญิงตั้งครรภ์ที่อังกฤษลดผู้ป่วยไอกรนได้ 78% และลดการนอนโรงพยาบาลในสัดส่วนใกล้เคียงกัน",
+          "en": "England's maternal programme cut pertussis cases by 78% and hospital admissions by a similar share."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยในหญิงตั้งครรภ์ ไม่เพิ่มการคลอดก่อนกำหนดหรือทารกตัวเล็ก และฉีดกระตุ้นเร็วกว่ากำหนดก็ไม่แย่ลง",
+          "en": "Safe in pregnancy, with no rise in preterm birth or small babies, and early boosting is no worse."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนไข้หวัดใหญ่หรือวัคซีนงูสวัดได้ แต่ภูมิต่อแอนติเจน pertactin อาจลดลงเล็กน้อย",
+          "en": "It can be given with influenza or zoster vaccine, though the response to the pertactin antigen may dip slightly."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "หญิงตั้งครรภ์ทุกครั้งที่ตั้งครรภ์ ผู้ดูแลทารกแรกเกิด และผู้ใหญ่ทั่วไปทุก 10 ปี",
+          "en": "Pregnant women in every pregnancy, anyone caring for a newborn, and all adults every 10 years."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Warfel et al. (2014). Acellular pertussis vaccines protect against disease but fail to prevent infection and transmission in a nonhuman primate model.",
+        "url": "https://doi.org/10.1073/pnas.1314688110"
+      },
+      {
+        "cite": "Hammarlund et al. (2016). Durability of Vaccine-Induced Immunity Against Tetanus and Diphtheria Toxins: A Cross-sectional Analysis.",
+        "url": "https://doi.org/10.1093/cid/ciw066"
+      },
+      {
+        "cite": "Ward et al. (2005). Efficacy of an Acellular Pertussis Vaccine among Adolescents and Adults.",
+        "url": "https://doi.org/10.1056/NEJMoa050824"
+      },
+      {
+        "cite": "Amirthalingam et al. (2014). Effectiveness of maternal pertussis vaccination in England: an observational study.",
+        "url": "https://doi.org/10.1016/S0140-6736(14)60686-3"
+      },
+      {
+        "cite": "Kharbanda et al. (2014). Evaluation of the Association of Maternal Pertussis Vaccination With Obstetric Events and Birth Outcomes.",
+        "url": "https://doi.org/10.1001/jama.2014.14825"
+      },
+      {
+        "cite": "Talbot et al. (2010). The safety of immunizing with tetanus–diphtheria–acellular pertussis vaccine (Tdap) less than 2 years following previous tetanus vaccination: Experience during a mass vaccination campaign of healthcare personnel during a respiratory illness outbreak.",
+        "url": "https://doi.org/10.1016/j.vaccine.2010.09.034"
+      },
+      {
+        "cite": "Strezova et al. (2019). The adjuvanted recombinant zoster vaccine co-administered with a tetanus, diphtheria and pertussis vaccine in adults aged ≥50 years: A randomized trial.",
+        "url": "https://doi.org/10.1016/j.vaccine.2019.08.001"
+      },
+      {
+        "cite": "Weston et al. (2009). Safety and immunogenicity of a tetanus toxoid, reduced diphtheria toxoid, and acellular pertussis vaccine when co-administered with influenza vaccine in adults.",
+        "url": "https://doi.org/10.4161/hv.9961"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "หลักฐานที่หนักแน่นที่สุดมาจากอังกฤษ หลังเริ่มโครงการฉีดในหญิงตั้งครรภ์ช่วงการระบาดปี 2555 จำนวนผู้ป่วยไอกรนที่ยืนยันแล้วในช่วง 9 เดือนแรกของปี 2556 ลดลง 78% เทียบกับช่วงเดียวกันของปี 2555 (จาก 328 เหลือ 72 ราย) และการนอนโรงพยาบาลลดลงในสัดส่วนใกล้เคียงกัน (จาก 440 เหลือ 140 ครั้ง) ส่วนการทดลองในวัยรุ่นและผู้ใหญ่ 2,781 คนพบว่าวัคซีนปลอดภัยและกระตุ้นภูมิได้ดี",
+      "en": "The strongest evidence comes from England. After maternal vaccination began during the 2012 outbreak, confirmed pertussis cases in the first nine months of 2013 fell 78% against the same period in 2012 (from 328 to 72), with hospital admissions falling by a similar share (from 440 to 140). A trial in 2,781 adolescents and adults found the vaccine safe and immunogenic.",
+      "source": "https://doi.org/10.1016/S0140-6736(14)60686-3"
+    },
+    "safety": {
+      "score": 5,
+      "th": "ข้อมูลความปลอดภัยในหญิงตั้งครรภ์หนักแน่น งานขนาดใหญ่ไม่พบความสัมพันธ์กับผลลัพธ์การคลอดที่ไม่ดี ทั้งการคลอดก่อนกำหนด (RR ปรับแล้ว 1.03; 95% CI 0.97–1.09) และทารกตัวเล็กกว่าอายุครรภ์ (RR 1.00; 0.96–1.06) การฉีดก่อนสัปดาห์ที่ 20 ก็ไม่สัมพันธ์กับภาวะความดันโลหิตสูงขณะตั้งครรภ์ ส่วนการฉีดกระตุ้นเร็วกว่า 2 ปีหลังเข็มก่อน การศึกษาในบุคลากรสาธารณสุข 2,221 คนพบว่าปฏิกิริยาที่แขนไม่มากกว่าการเว้นระยะตามปกติ",
+      "en": "Safety in pregnancy is well established: large studies found no association with adverse birth outcomes — preterm delivery (adjusted RR 1.03; 95% CI 0.97–1.09) or small-for-gestational-age birth (RR 1.00; 0.96–1.06) — and vaccination before week 20 was not linked to hypertensive disorders. On boosting sooner than two years after a previous dose, a study of 2,221 health-care workers found arm reactions no worse than with the usual interval.",
+      "source": "https://doi.org/10.1001/jama.2014.14825"
+    }
+  },
+  {
+    "id": "pcv-vaccine-children",
+    "name": {
+      "th": "วัคซีนไอพีดี (นิวโมคอคคัสในเด็ก)",
+      "en": "IPD / PCV vaccine (children)"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "subunit",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Prevnar 13",
+      "Synflorix",
+      "Prevnar 20"
+    ],
+    "synonyms": [
+      "วัคซีนไอพีดี",
+      "วัคซีน IPD",
+      "PCV13",
+      "PCV10",
+      "วัคซีนปอดอักเสบเด็ก",
+      "Pneumococcal conjugate vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนเสริมที่ป้องกันการติดเชื้อนิวโมคอคคัสชนิดรุนแรงในเด็กเล็กได้เกือบสมบูรณ์ เช่น เยื่อหุ้มสมองอักเสบและติดเชื้อในกระแสเลือด ส่วนปอดอักเสบป้องกันได้บางส่วน ในไทยยังไม่อยู่ในแผนสร้างเสริมภูมิคุ้มกันโรค ผู้ปกครองต้องจ่ายเอง ซึ่งเป็นประเด็นที่มีการผลักดันให้เปลี่ยน",
+      "en": "An optional vaccine that almost completely prevents severe pneumococcal infection in young children — meningitis and bloodstream infection — and partly prevents pneumonia. It is not yet in Thailand's national programme, so parents pay for it, a situation there is active advocacy to change."
+    },
+    "ageRange": {
+      "th": "เด็กเล็กตั้งแต่อายุ 2 เดือนขึ้นไป เป็นช่วงที่เสี่ยงต่อการติดเชื้อชนิดรุนแรงมากที่สุด เด็กที่เริ่มฉีดช้าใช้จำนวนเข็มน้อยลงตามอายุ เด็กที่มีโรคประจำตัวเช่นไม่มีม้าม โรคหัวใจ โรคปอดเรื้อรัง หรือภูมิคุ้มกันบกพร่อง ควรได้รับเป็นลำดับต้น",
+      "en": "Infants from 2 months, the age at greatest risk of severe infection. Children starting later need fewer doses. Children with conditions such as absent spleen, heart disease, chronic lung disease or weakened immunity should be a priority."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "อายุ 2 เดือน",
+          "en": "2 months"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "อายุ 4 เดือน",
+          "en": "4 months"
+        }
+      },
+      {
+        "dose": 3,
+        "when": {
+          "th": "อายุ 6 เดือน",
+          "en": "6 months"
+        }
+      },
+      {
+        "dose": 4,
+        "when": {
+          "th": "กระตุ้นที่อายุ 12–15 เดือน",
+          "en": "Booster at 12–15 months"
+        },
+        "note": {
+          "th": "เด็กที่เริ่มฉีดหลังอายุ 1 ปีใช้จำนวนเข็มน้อยกว่านี้ ให้แพทย์กำหนด",
+          "en": "Children starting after their first birthday need fewer doses; a doctor should decide"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในเด็กที่เคยแพ้วัคซีนนิวโมคอคคัสหรือวัคซีนที่มีสารพิษคอตีบดัดแปลงอย่างรุนแรง ควรเลื่อนการฉีดหากมีไข้สูง",
+      "en": "Not for a child with a severe allergy to a pneumococcal vaccine or any diphtheria-toxoid-containing vaccine. Postpone it during a high fever."
+    },
+    "adverseEvents": {
+      "th": "ไข้ งอแง ปวดบริเวณที่ฉีด และผื่นพบได้บ่อย การเฝ้าระวังหลังออกสู่ตลาดในสหรัฐฯ ได้รับรายงาน 4,154 ครั้ง คิดเป็น 13.2 รายงานต่อการกระจายวัคซีน 100,000 โดส โดย 74.3% ของรายงานเป็นกรณีที่ได้วัคซีนหลายชนิดพร้อมกัน จึงแยกสาเหตุได้ยาก อาการที่รายงานบ่อยที่สุดคือไข้ ปฏิกิริยาบริเวณที่ฉีด งอแง และผื่น",
+      "en": "Fever, irritability, injection-site pain and rash are common. US post-marketing surveillance received 4,154 reports, 13.2 per 100,000 doses distributed, and 74.3% of them involved several vaccines given together, which makes attribution hard. The most frequently reported were fever, injection-site reactions, fussiness and rash."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "น้ำตาลจากเปลือกเชื้อถูกเชื่อมกับโปรตีนพาหะ ทำให้เด็กเล็กซึ่งตอบสนองต่อน้ำตาลล้วนได้ไม่ดีสร้างภูมิและความจำได้",
+          "en": "Capsule sugars linked to a carrier protein, so infants — who respond poorly to sugars alone — build immunity and memory."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันการติดเชื้อรุนแรงจากสายพันธุ์ในวัคซีนได้ 97.4% ส่วนปอดอักเสบจากภาพรังสีป้องกันได้ 27%",
+          "en": "97.4% against invasive disease from vaccine serotypes; 27% against radiologically confirmed pneumonia."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ไข้และงอแงพบบ่อยแต่ไม่รุนแรง รายงานอาการรุนแรงส่วนใหญ่เกิดตอนได้วัคซีนหลายชนิดพร้อมกัน",
+          "en": "Fever and fussiness are common but mild; most serious reports involved several vaccines given together."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนอื่นตามตารางได้ การให้พาราเซตามอลดักไข้ลดไข้ได้จริงแต่ลดระดับแอนติบอดีลงด้วย",
+          "en": "It can be given with the other scheduled vaccines; prophylactic paracetamol does lower fever but also lowers antibody levels."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เด็กอายุ 2 เดือนขึ้นไป โดยเฉพาะเด็กที่ไม่มีม้าม มีโรคหัวใจ โรคปอด หรือภูมิคุ้มกันบกพร่อง",
+          "en": "Infants from 2 months, above all those with no spleen, heart or lung disease, or weakened immunity."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Pollard et al. (2009). Maintaining protection against invasive bacteria with protein–polysaccharide conjugate vaccines.",
+        "url": "https://doi.org/10.1038/nri2494"
+      },
+      {
+        "cite": "Dagan et al. (2002). Reduction of Nasopharyngeal Carriage ofStreptococcus pneumoniaeafter Administration of a 9‐Valent Pneumococcal Conjugate Vaccine to Toddlers Attending Day Care Centers.",
+        "url": "https://doi.org/10.1086/339525"
+      },
+      {
+        "cite": "Black et al. (2000). Efficacy, safety and immunogenicity of heptavalent pneumococcal conjugate vaccine in children.",
+        "url": "https://doi.org/10.1097/00006454-200003000-00003"
+      },
+      {
+        "cite": "Lucero et al. (2009). Pneumococcal conjugate vaccines for preventing vaccine-type invasive pneumococcal disease and X-ray defined pneumonia in children less than two years of age.",
+        "url": "https://doi.org/10.1002/14651858.CD004977.pub2"
+      },
+      {
+        "cite": "Wise et al. (2004). Postlicensure Safety Surveillance for 7-Valent Pneumococcal Conjugate Vaccine.",
+        "url": "https://doi.org/10.1001/jama.292.14.1702"
+      },
+      {
+        "cite": "Yeh et al. (2010). Immunogenicity and Safety of 13-Valent Pneumococcal Conjugate Vaccine in Infants and Toddlers.",
+        "url": "https://doi.org/10.1542/peds.2009-3027"
+      },
+      {
+        "cite": "Tse et al. (2012). Signal identification and evaluation for risk of febrile seizures in children following trivalent inactivated influenza vaccine in the Vaccine Safety Datalink Project, 2010–2011.",
+        "url": "https://doi.org/10.1016/j.vaccine.2012.01.027"
+      },
+      {
+        "cite": "Prymula et al. (2009). Effect of prophylactic paracetamol administration at time of vaccination on febrile reactions and antibody responses in children: two open-label, randomised controlled trials.",
+        "url": "https://doi.org/10.1016/S0140-6736(09)61208-3"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การทดลองสุ่มเด็ก 37,868 คนในแคลิฟอร์เนียพบประสิทธิภาพ 97.4% (95% CI 82.7–99.9) ต่อการติดเชื้อชนิดรุนแรงจากสายพันธุ์ในวัคซีนในเด็กที่ได้วัคซีนครบ และ 93.9% ในการวิเคราะห์แบบตั้งใจรักษา ส่วน Cochrane รวม 6 การทดลอง เด็กที่ได้วัคซีน 57,015 คน พบประสิทธิภาพต่อการติดเชื้อรุนแรงจากสายพันธุ์ในวัคซีน 80% (95% CI 58–90) ต่อการติดเชื้อรุนแรงทุกสายพันธุ์ 58% (29–75) และต่อปอดอักเสบที่ยืนยันด้วยภาพรังสี 27% (15–36) ซึ่งสะท้อนว่าป้องกันโรครุนแรงได้ดีกว่าโรคทั่วไป",
+      "en": "A randomised trial of 37,868 Californian children found 97.4% efficacy (95% CI 82.7–99.9) against invasive disease from vaccine serotypes in fully vaccinated children, and 93.9% on intention-to-treat. A Cochrane review of 6 trials and 57,015 vaccinated children found 80% efficacy against vaccine-type invasive disease (95% CI 58–90), 58% against invasive disease of any serotype (29–75) and 27% against radiologically confirmed pneumonia (15–36) — better against severe disease than against common illness.",
+      "source": "https://doi.org/10.1097/00006454-200003000-00003"
+    },
+    "safety": {
+      "score": 4,
+      "th": "การเฝ้าระวังหลังออกสู่ตลาดพบรายงานอาการรุนแรง 14.6% ของรายงานทั้งหมด และมีรายงานการเสียชีวิต 117 ราย แต่ส่วนใหญ่ได้วัคซีนหลายชนิดพร้อมกันจึงสรุปสาเหตุไม่ได้ ส่วนวัคซีน 13 สายพันธุ์ การทดลองพบว่าระดับแอนติบอดีไม่ด้อยกว่าวัคซีน 7 สายพันธุ์สำหรับ 7 สายพันธุ์เดิม และสูงกว่าชัดเจนสำหรับ 6 สายพันธุ์ที่เพิ่มเข้ามา โดยไม่มีประเด็นความปลอดภัยใหม่",
+      "en": "Post-marketing surveillance classed 14.6% of reports as serious and included 117 deaths, though most involved several vaccines at once so causation cannot be assigned. For the 13-valent vaccine, trials found antibody levels non-inferior to the 7-valent product for the seven shared serotypes and clearly higher for the six added ones, with no new safety concerns.",
+      "source": "https://doi.org/10.1001/jama.292.14.1702"
+    }
+  },
+  {
+    "id": "ev71-vaccine",
+    "name": {
+      "th": "วัคซีนมือเท้าปาก (อีวี 71)",
+      "en": "EV71 vaccine (hand, foot and mouth disease)"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "inactivated",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Sinovac EV71",
+      "Vigoo EV71",
+      "Inlive"
+    ],
+    "synonyms": [
+      "วัคซีนมือเท้าปาก",
+      "วัคซีน EV71",
+      "วัคซีนเอนเทอโรไวรัส 71",
+      "Hand foot mouth vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนที่ป้องกันโรคมือเท้าปากเฉพาะที่เกิดจากเชื้อเอนเทอโรไวรัส 71 ซึ่งเป็นสายพันธุ์ที่ทำให้เกิดภาวะแทรกซ้อนทางสมองและเสียชีวิตได้ ป้องกันได้กว่า 90% แต่ไม่ครอบคลุมเชื้ออื่นที่ทำให้เกิดมือเท้าปากเช่นกัน ปัจจุบันผลิตและใช้ในจีนเป็นหลัก",
+      "en": "A vaccine against hand, foot and mouth disease caused specifically by enterovirus 71, the strain that can cause brain complications and death. It prevents over 90% of that disease but does not cover the other viruses that also cause the illness. It is made and used mainly in China."
+    },
+    "ageRange": {
+      "th": "ใช้ในเด็กอายุ 6 เดือนถึง 5 ปี ซึ่งเป็นช่วงที่เสี่ยงต่อภาวะแทรกซ้อนรุนแรงที่สุด เด็กที่โตกว่านี้มักมีภูมิคุ้มกันตามธรรมชาติแล้ว วัคซีนนี้ยังไม่ได้ขึ้นทะเบียนในไทย ผู้ปกครองที่สนใจควรปรึกษากุมารแพทย์",
+      "en": "For children aged 6 months to 5 years, the window of greatest risk of severe complications; older children usually have natural immunity. The vaccine is not registered in Thailand, so interested parents should discuss it with a paediatrician."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มแรก",
+          "en": "First dose"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ห่างจากเข็มแรก 1 เดือน",
+          "en": "1 month after the first dose"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในเด็กที่เคยแพ้วัคซีนนี้หรือส่วนประกอบอย่างรุนแรง ควรเลื่อนการฉีดหากมีไข้หรือกำลังป่วยเฉียบพลัน",
+      "en": "Not for a child with a severe allergy to the vaccine or its components. Postpone it during fever or acute illness."
+    },
+    "adverseEvents": {
+      "th": "ไข้เป็นอาการที่พบบ่อยที่สุด รองลงมาคือปฏิกิริยาบริเวณที่ฉีด ในการทดลองระยะที่ 3 ผู้เข้าร่วมกว่า 10,000 คน อาการไม่พึงประสงค์รุนแรงพบ 2.2% ในกลุ่มวัคซีน เทียบกับ 2.6% ในกลุ่มยาหลอก ซึ่งไม่ต่างกัน การติดตามการใช้จริงในเมืองกว่างโจวระหว่างปี 2559–2562 ก็ประเมินความครอบคลุมและความปลอดภัยของวัคซีนจากสามผู้ผลิต",
+      "en": "Fever is the commonest effect, then injection-site reactions. In a phase 3 trial of over 10,000 participants, serious adverse events occurred in 2.2% of the vaccine group against 2.6% on placebo — no difference. Real-world follow-up in Guangzhou from 2016 to 2019 assessed coverage and safety across three manufacturers' products."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้ไวรัสอีวี 71 ที่ถูกฆ่าด้วยฟอร์มาลิน ระดับแอนติบอดีลบล้างฤทธิ์ที่ 1:16 สัมพันธ์กับการป้องกันโรค",
+          "en": "Uses formalin-killed EV71; a neutralising antibody titre of 1:16 correlates with protection."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันโรคจากเชื้ออีวี 71 ได้ 94.8% และป้องกันการนอนโรงพยาบาลกับภาวะแทรกซ้อนทางสมองได้ 100%",
+          "en": "94.8% against EV71 disease and 100% against hospitalisation and neurological complications."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ไข้พบบ่อยที่สุด อาการรุนแรงไม่ต่างจากยาหลอก ข้อมูลเกือบทั้งหมดมาจากจีน",
+          "en": "Fever is the commonest effect and serious events matched placebo; almost all data come from China."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนตับอักเสบบีและไข้กาฬหลังแอ่นได้ รวมถึงวัคซีน MMR และไข้สมองอักเสบเจอีชนิดเชื้อเป็น",
+          "en": "It can be given with hepatitis B and meningococcal A vaccines, and with MMR and live Japanese encephalitis vaccine."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เด็กอายุ 6 เดือนถึง 5 ปี ยังไม่ขึ้นทะเบียนในไทย ไม่ครอบคลุมเชื้ออื่นที่ทำให้เกิดมือเท้าปาก",
+          "en": "Children 6 months to 5 years. Not registered in Thailand, and it does not cover the other viruses that cause the illness."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Jin et al. (2016). Validation and evaluation of serological correlates of protection for inactivated enterovirus 71 vaccine in children aged 6-35 months.",
+        "url": "https://doi.org/10.1080/21645515.2015.1118595"
+      },
+      {
+        "cite": "Chou et al. (2013). Formalin-Inactivated EV71 Vaccine Candidate Induced Cross-Neutralizing Antibody against Subgenotypes B1, B4, B5 and C4A in Adult Volunteers.",
+        "url": "https://doi.org/10.1371/journal.pone.0079783"
+      },
+      {
+        "cite": "Zhu et al. (2014). Efficacy, Safety, and Immunogenicity of an Enterovirus 71 Vaccine in China.",
+        "url": "https://doi.org/10.1056/NEJMoa1304923"
+      },
+      {
+        "cite": "Li et al. (2014). An Inactivated Enterovirus 71 Vaccine in Healthy Children.",
+        "url": "https://doi.org/10.1056/NEJMoa1303224"
+      },
+      {
+        "cite": "Zhu et al. (2013). Efficacy, safety, and immunology of an inactivated alum-adjuvant enterovirus 71 vaccine in children in China: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+        "url": "https://doi.org/10.1016/S0140-6736(13)61049-1"
+      },
+      {
+        "cite": "Li et al. (2021). Analysis of the coverage of inactivated enterovirus 71 (EV71) vaccine and adverse events following immunization with the EV71 vaccine among children from 2016 to 2019 in Guangzhou.",
+        "url": "https://doi.org/10.1080/14760584.2021.1933451"
+      },
+      {
+        "cite": "Zhang et al. (2019). Immunogenicity and Safety of an Inactivated Enterovirus 71 Vaccine Administered Simultaneously With Hepatitis B Vaccine and Group A Meningococcal Polysaccharide Vaccine: A Phase 4, Open-Label, Single-Center, Randomized, Noninferiority Trial.",
+        "url": "https://doi.org/10.1093/infdis/jiz129"
+      },
+      {
+        "cite": "Liu et al. (2021). Immunogenicity and safety of an inactivated enterovirus 71 vaccine co-administered with measles-mumps-rubella vaccine and live-attenuated Japanese encephalitis vaccine: a phase 4, single-center, randomized controlled trial.",
+        "url": "https://doi.org/10.1080/21645515.2021.2010428"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การทดลองสุ่มเด็กอายุ 6–35 เดือน 10,007 คนในจีนพบโรคที่เกิดจากเชื้ออีวี 71 ใน 0.3% ของกลุ่มวัคซีน (13 จาก 5,041 คน) เทียบกับ 2.1% ของกลุ่มยาหลอก (106 จาก 5,028 คน) คิดเป็นประสิทธิภาพ 94.8% (95% CI 87.2–97.9) และป้องกันการนอนโรงพยาบาลกับภาวะแทรกซ้อนทางระบบประสาทได้ 100% การทดลองอีกชิ้นในเด็ก 12,000 คนได้ประสิทธิภาพ 97.4% (95% CI 92.9–99.0) ซึ่งสอดคล้องกัน",
+      "en": "A randomised trial of 10,007 children aged 6–35 months in China found EV71-associated disease in 0.3% of the vaccine group (13 of 5,041) against 2.1% on placebo (106 of 5,028) — 94.8% efficacy (95% CI 87.2–97.9) — and 100% protection against hospitalisation and neurological complications. A second trial in 12,000 children found 97.4% efficacy (95% CI 92.9–99.0), closely matching.",
+      "source": "https://doi.org/10.1056/NEJMoa1304923"
+    },
+    "safety": {
+      "score": 4,
+      "th": "การทดลองระยะที่ 3 ในผู้เข้าร่วม 10,245 คนพบประสิทธิภาพ 90.0% (95% CI 67.1–96.9) และรายงานว่าวัคซีนทนได้ดี ส่วนการใช้จริงในกว่างโจวติดตามความครอบคลุมและเหตุการณ์ไม่พึงประสงค์หลังได้รับวัคซีนจากระบบรายงานของจีน ข้อจำกัดที่ควรรู้คือข้อมูลเกือบทั้งหมดมาจากประชากรจีน ยังไม่มีข้อมูลในเด็กไทยโดยตรง",
+      "en": "A phase 3 trial of 10,245 participants found 90.0% efficacy (95% CI 67.1–96.9) and reported the vaccine well tolerated. Real-world use in Guangzhou tracked coverage and adverse events through China's reporting system. A limitation worth knowing: almost all the data come from Chinese populations, with none directly in Thai children.",
+      "source": "https://doi.org/10.1016/S0140-6736(13)61049-1"
+    }
+  },
+  {
+    "id": "varicella-vaccine",
+    "name": {
+      "th": "วัคซีนอีสุกอีใส",
+      "en": "Varicella vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "live",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Varivax",
+      "Varilrix",
+      "ProQuad",
+      "Priorix-Tetra"
+    ],
+    "synonyms": [
+      "วัคซีนสุกใส",
+      "วัคซีนอีสุกอีใส",
+      "Varicella vaccine",
+      "Varivax",
+      "VZV vaccine"
+    ],
+    "summary": {
+      "th": "วัคซีนเชื้อเป็นอ่อนฤทธิ์ที่พัฒนาในญี่ปุ่นตั้งแต่ปี 2517 ป้องกันอีสุกอีใสรุนแรงได้เกือบสมบูรณ์ แม้จะยังติดเชื้อแบบอาการน้อยได้ การฉีด 2 เข็มดีกว่าเข็มเดียวชัดเจน ในไทยเป็นวัคซีนเสริมที่ต้องจ่ายเอง",
+      "en": "A live attenuated vaccine developed in Japan in 1974. It almost completely prevents severe chickenpox, though mild breakthrough infection still happens, and two doses are clearly better than one. In Thailand it is an optional, self-pay vaccine."
+    },
+    "ageRange": {
+      "th": "เด็กอายุ 12 เดือนขึ้นไป ผู้ใหญ่ที่ไม่เคยเป็นอีสุกอีใสและไม่เคยฉีดวัคซีนก็ควรฉีด เพราะอีสุกอีใสในผู้ใหญ่รุนแรงกว่าในเด็กมาก โดยเฉพาะบุคลากรทางการแพทย์และผู้ที่วางแผนตั้งครรภ์ซึ่งควรฉีดก่อนตั้งครรภ์",
+      "en": "Children from 12 months. Adults who have never had chickenpox and never been vaccinated should also have it, because the illness is far more severe in adults — especially health-care workers and women planning pregnancy, who should be vaccinated beforehand."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "อายุ 12–18 เดือน",
+          "en": "12–18 months"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "อายุ 4–6 ปี",
+          "en": "4–6 years"
+        },
+        "note": {
+          "th": "ผู้ใหญ่และวัยรุ่นฉีด 2 เข็มห่างกัน 4–8 สัปดาห์",
+          "en": "Adolescents and adults have two doses 4–8 weeks apart"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในหญิงตั้งครรภ์ ผู้ที่มีภูมิคุ้มกันบกพร่องรุนแรง และผู้ที่ได้รับยากดภูมิขนาดสูง เพราะเป็นวัคซีนเชื้อเป็น ผู้หญิงควรคุมกำเนิดอย่างน้อย 1 เดือนหลังฉีด ผู้ที่ได้รับเลือดหรืออิมมูโนโกลบุลินควรเลื่อนการฉีดออกไป",
+      "en": "Not for pregnant women, people with severe immune deficiency or on high-dose immunosuppressants, because it is a live vaccine. Women should avoid pregnancy for at least a month afterwards. Anyone who has had blood or immunoglobulin should postpone it."
+    },
+    "adverseEvents": {
+      "th": "ปวดบริเวณที่ฉีดและไข้ต่ำพบได้บ่อย บางคนมีผื่นคล้ายอีสุกอีใสจำนวนไม่กี่ตุ่มในช่วง 1–3 สัปดาห์หลังฉีด ซึ่งไม่รุนแรง ประเด็นที่ผู้ปกครองควรทราบคือวัคซีนรวม MMRV เพิ่มความเสี่ยงชักจากไข้ในช่วงวันที่ 7–10 หลังฉีดเมื่อเทียบกับการแยกฉีด MMR กับอีสุกอีใสคนละเข็ม (RR 1.98) จึงมีคำแนะนำให้แยกฉีดในเข็มแรกของเด็กเล็ก",
+      "en": "Injection-site pain and low fever are common, and some children get a few chickenpox-like spots one to three weeks later, which is mild. Parents should know that the combined MMRV vaccine raises the risk of febrile seizure on days 7–10 compared with giving MMR and varicella as separate injections (RR 1.98), which is why separate injections are advised for a young child's first dose."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้ไวรัสอีสุกอีใสสายพันธุ์ Oka ที่ถูกทำให้อ่อนฤทธิ์ ร่างกายสร้างภูมิเหมือนติดเชื้อจริงแต่ไม่ป่วย",
+          "en": "Uses the weakened Oka strain, so the body builds immunity as if infected without the illness."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "เข็มเดียวป้องกันโรครุนแรงได้ 98% แต่ป้องกันโรคทุกระดับได้ 81% การฉีด 2 เข็มเพิ่มเป็น 92%",
+          "en": "One dose prevents 98% of severe disease but 81% of all varicella; two doses raise that to 92%."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยดีจากการเฝ้าระวัง 10 ปี ประเด็นเดียวคือวัคซีนรวม MMRV เพิ่มความเสี่ยงชักจากไข้ในเข็มแรก",
+          "en": "Safe across ten years of surveillance; the one issue is that combined MMRV raises febrile-seizure risk at the first dose."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีนตับอักเสบเอได้ แต่เข็มแรกในเด็กเล็กควรแยกจาก MMR แทนการใช้วัคซีนรวม MMRV",
+          "en": "It can be given with hepatitis A vaccine, but a young child's first dose is better given separately from MMR rather than as combined MMRV."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เด็กอายุ 12 เดือนขึ้นไป และผู้ใหญ่ที่ไม่เคยเป็น โดยเฉพาะบุคลากรทางการแพทย์และผู้วางแผนตั้งครรภ์",
+          "en": "Children from 12 months and adults who have never had it, especially health-care workers and women planning pregnancy."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Takahashi et al. (1974). LIVE VACCINE USED TO PREVENT THE SPREAD OF VARICELLA IN CHILDREN IN HOSPITAL.",
+        "url": "https://doi.org/10.1016/S0140-6736(74)90144-5"
+      },
+      {
+        "cite": "Gershon et al. (2015). Varicella zoster virus infection.",
+        "url": "https://doi.org/10.1038/nrdp.2015.16"
+      },
+      {
+        "cite": "Marin et al. (2016). Global Varicella Vaccine Effectiveness: A Meta-analysis.",
+        "url": "https://doi.org/10.1542/peds.2015-3741"
+      },
+      {
+        "cite": "Kuter et al. (2004). Ten year follow-up of healthy children who received one or two injections of varicella vaccine.",
+        "url": "https://doi.org/10.1097/01.inf.0000109287.97518.67"
+      },
+      {
+        "cite": "Galea et al. (2008). The Safety Profile of Varicella Vaccine: A 10‐Year Review.",
+        "url": "https://doi.org/10.1086/522125"
+      },
+      {
+        "cite": "Klein et al. (2010). Measles-Mumps-Rubella-Varicella Combination Vaccine and the Risk of Febrile Seizures.",
+        "url": "https://doi.org/10.1542/peds.2010-0665"
+      },
+      {
+        "cite": "Verstraeten et al. (2003). A Retrospective Cohort Study of the Association of Varicella Vaccine Failure With Asthma, Steroid Use, Age at Vaccination, and Measles-Mumps-Rubella Vaccination.",
+        "url": "https://doi.org/10.1542/peds.112.2.e98"
+      },
+      {
+        "cite": "Jacobsen et al. (2009). Observational safety study of febrile convulsion following first dose MMRV vaccination in a managed care setting.",
+        "url": "https://doi.org/10.1016/j.vaccine.2009.05.056"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "การวิเคราะห์อภิมานระดับโลกพบว่าวัคซีนเข็มเดียวป้องกันอีสุกอีใสทุกระดับได้ 81% (95% CI 78–84) และป้องกันอีสุกอีใสระดับปานกลางถึงรุนแรงได้ 98% (95% CI 97–99) โดยค่ามัธยฐานของการป้องกันโรครุนแรงอยู่ที่ 100% ส่วนการฉีด 2 เข็มป้องกันอีสุกอีใสทุกระดับได้ 92% (95% CI 88–95) การติดตาม 10 ปีในเด็กพบว่าผู้ที่ได้ 2 เข็มเกิดอีสุกอีใสน้อยกว่าผู้ที่ได้เข็มเดียวถึง 3.3 เท่า (2.2% เทียบกับ 7.3%)",
+      "en": "A global meta-analysis found one dose prevented 81% of varicella of any severity (95% CI 78–84) and 98% of moderate-to-severe varicella (95% CI 97–99), with a median of 100% against severe disease. Two doses prevented 92% of varicella of any severity (95% CI 88–95). Ten-year follow-up found children given two doses had 3.3 times less varicella than those given one (2.2% versus 7.3%).",
+      "source": "https://doi.org/10.1542/peds.2015-3741"
+    },
+    "safety": {
+      "score": 4,
+      "th": "การทบทวนความปลอดภัย 10 ปีจากการเฝ้าระวังทั่วโลกหลังออกสู่ตลาดสรุปว่าวัคซีนปลอดภัยดี ส่วนประเด็นชักจากไข้ งานในผู้ได้รับวัคซีน MMRV 83,107 คน เทียบกับผู้ได้ MMR แยกกับอีสุกอีใส 376,354 คน พบว่าความเสี่ยงชักในวันที่ 7–10 สูงกว่าในกลุ่ม MMRV (RR 1.98) อีกงานหนึ่งในเด็ก 31,298 คนพบอัตราชักจากไข้ 1.41 ต่อ 1,000 คนในกลุ่ม MMRV เทียบกับ 1.28 ต่อ 1,000 คนในกลุ่มแยกฉีด (RR 1.10; 95% CI 0.72–1.69) ซึ่งไม่ต่างกันอย่างมีนัยสำคัญ",
+      "en": "A ten-year review of worldwide post-marketing surveillance concluded the vaccine is safe. On febrile seizures, a study of 83,107 MMRV recipients against 376,354 given MMR and varicella separately found higher seizure risk on days 7–10 with MMRV (RR 1.98). Another study of 31,298 children found febrile convulsion rates of 1.41 per 1,000 with MMRV against 1.28 per 1,000 with separate injections (RR 1.10; 95% CI 0.72–1.69), not a significant difference.",
+      "source": "https://doi.org/10.1542/peds.2010-0665"
+    }
+  },
+  {
+    "id": "hepatitis-a-vaccine",
+    "name": {
+      "th": "วัคซีนไวรัสตับอักเสบเอ",
+      "en": "Hepatitis A vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "inactivated",
+    "inThaiEPI": false,
+    "brandNames": [
+      "Havrix",
+      "Vaqta",
+      "Avaxim",
+      "Healive"
+    ],
+    "synonyms": [
+      "วัคซีนตับอักเสบเอ",
+      "วัคซีนไวรัสตับอักเสบ A",
+      "Hepatitis A vaccine",
+      "Havrix"
+    ],
+    "summary": {
+      "th": "วัคซีนที่ป้องกันตับอักเสบเอได้เกือบสมบูรณ์ และภูมิคุ้มกันอยู่ได้นานมาก เป็นวัคซีนเสริมที่มีเหตุผลชัดเจนในไทย เพราะโรคนี้ติดต่อทางอาหารและน้ำ และอาการจะรุนแรงขึ้นตามอายุที่ติดเชื้อ เด็กมักไม่มีอาการ แต่ผู้ใหญ่อาจป่วยหนัก",
+      "en": "A vaccine that prevents hepatitis A almost completely, with very long-lasting immunity. It is an optional vaccine with a clear rationale in Thailand, because the infection spreads through food and water and becomes more severe the later in life it is caught — children often have no symptoms, while adults can be seriously ill."
+    },
+    "ageRange": {
+      "th": "เด็กอายุ 12 เดือนขึ้นไป และผู้ใหญ่ที่ยังไม่มีภูมิคุ้มกัน กลุ่มที่ควรฉีดเป็นลำดับต้นคือผู้ที่เดินทางไปพื้นที่ที่มีการระบาด ผู้ที่ทำงานเกี่ยวกับอาหาร ผู้ที่มีโรคตับเรื้อรังอยู่แล้ว เพราะหากติดเชื้อซ้ำเติมจะอันตรายมาก",
+      "en": "Children from 12 months and adults without immunity. Priority groups are travellers to areas where it circulates, food handlers, and anyone with existing chronic liver disease, for whom an added infection is dangerous."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "เข็มแรก",
+          "en": "First dose"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "ห่างจากเข็มแรก 6–12 เดือน",
+          "en": "6–12 months after the first dose"
+        },
+        "note": {
+          "th": "เข็มแรกเพียงเข็มเดียวก็ป้องกันได้แล้วในระยะสั้น เข็มที่สองทำให้ภูมิอยู่ได้นานหลายสิบปี",
+          "en": "The first dose alone already protects in the short term; the second makes immunity last decades"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้วัคซีนนี้หรือส่วนประกอบอย่างรุนแรง ควรเลื่อนการฉีดหากมีไข้สูง เป็นวัคซีนเชื้อตายจึงใช้ได้ในผู้ที่มีภูมิคุ้มกันบกพร่อง แม้การตอบสนองอาจน้อยกว่าคนทั่วไป",
+      "en": "Not for anyone with a severe allergy to the vaccine or its components, and postpone it during a high fever. It is an inactivated vaccine, so it can be used in people with weakened immunity, though their response may be smaller."
+    },
+    "adverseEvents": {
+      "th": "ปวดบริเวณที่ฉีดเป็นอาการที่พบบ่อยที่สุด รองลงมาคือปวดศีรษะและอ่อนเพลีย การวิเคราะห์รายงานในระบบ VAERS ของสหรัฐฯ ตั้งแต่ปี 2538 ถึง 2567 รวม 45,645 รายงาน พบว่าอาการที่รายงานบ่อยที่สุดไม่รุนแรง ได้แก่ ไข้ 5,951 รายงาน และผื่นแดงบริเวณที่ฉีด 5,071 รายงาน",
+      "en": "Injection-site pain is the commonest effect, then headache and tiredness. An analysis of 45,645 reports in the US VAERS system from 1995 to 2024 found the most frequently reported effects were non-serious: fever in 5,951 reports and injection-site redness in 5,071."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้ไวรัสตับอักเสบเอที่ถูกฆ่าแล้ว ร่างกายสร้างแอนติบอดีที่คงอยู่ได้หลายสิบปีหลังฉีดครบ 2 เข็ม",
+          "en": "Uses killed hepatitis A virus; after two doses the antibodies last for decades."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันตับอักเสบเอที่มีอาการได้ 100% ในการทดลองเทียบยาหลอกในเด็ก",
+          "en": "100% protection against symptomatic hepatitis A in the placebo-controlled trial in children."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ข้อมูลกว่า 30 ปีสม่ำเสมอ อาการที่รายงานบ่อยที่สุดคือไข้และผื่นแดงบริเวณที่ฉีด",
+          "en": "Over 30 years of consistent data; the most reported effects are fever and injection-site redness."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "ฉีดพร้อมวัคซีน MMRV และวัคซีนนิวโมคอคคัสได้ รวมถึงพร้อมวัคซีนอีสุกอีใสชนิดเชื้อเป็น",
+          "en": "It can be given with MMRV and pneumococcal vaccines, and with live varicella vaccine."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เด็กอายุ 12 เดือนขึ้นไป ผู้เดินทาง ผู้ทำงานเกี่ยวกับอาหาร และผู้ที่มีโรคตับเรื้อรังอยู่แล้ว",
+          "en": "Children from 12 months, travellers, food handlers and anyone with existing chronic liver disease."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Van Damme et al. (2003). Hepatitis A booster vaccination: is there a need?.",
+        "url": "https://doi.org/10.1016/S0140-6736(03)14418-2"
+      },
+      {
+        "cite": "Theeten et al. (2015). Long-term antibody persistence after vaccination with a 2-dose Havrix™ (inactivated hepatitis A vaccine): 20 years of observed data, and long-term model-based predictions.",
+        "url": "https://doi.org/10.1016/j.vaccine.2015.07.008"
+      },
+      {
+        "cite": "Innis et al. (1994). Protection Against Hepatitis A by an Inactivated Vaccine.",
+        "url": "https://doi.org/10.1001/jama.1994.03510410040030"
+      },
+      {
+        "cite": "Werzberger et al. (1992). A Controlled Trial of a Formalin-Inactivated Hepatitis A Vaccine in Healthy Children.",
+        "url": "https://doi.org/10.1056/NEJM199208133270702"
+      },
+      {
+        "cite": "Ren et al. (2025). Safety Surveillance for Hepatitis A Vaccine using the U.S. Vaccine Adverse Event Reporting System (VAERS) database.",
+        "url": "https://doi.org/10.1080/21645515.2025.2554010"
+      },
+      {
+        "cite": "Niu et al. (1998). Two‐Year Review of Hepatitis A Vaccine Safety: Data from the Vaccine Adverse Event Reporting System (VAERS).",
+        "url": "https://doi.org/10.1086/517673"
+      },
+      {
+        "cite": "Yetman et al. (2013). Concomitant administration of hepatitis A vaccine with measles/mumps/rubella/varicella and pneumococcal vaccines in healthy 12- to 23-month-old children.",
+        "url": "https://doi.org/10.4161/hv.24873"
+      },
+      {
+        "cite": "Sun et al. (2023). Immunogenicity and safety of a live attenuated varicella vaccine co-administered with inactive hepatitis A vaccine: A phase 4, single-center, randomized, controlled trial.",
+        "url": "https://doi.org/10.1080/21645515.2022.2161789"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การทดลองสุ่มเด็ก 1,037 คน แบ่งเป็นกลุ่มวัคซีน 519 คนและกลุ่มยาหลอก 518 คน พบว่าตั้งแต่วันที่ 50 หลังฉีดเป็นต้นไป เกิดตับอักเสบเอที่มีอาการชัดเจน 25 รายในกลุ่มยาหลอก และไม่มีเลยในกลุ่มวัคซีน (P<0.001) คิดเป็นประสิทธิภาพ 100% ซึ่งเป็นตัวเลขที่พบได้ยากมากในวัคซีนใด ๆ ส่วนการศึกษาระยะยาวพบว่าภูมิคุ้มกันหลังฉีดครบ 2 เข็มคงอยู่ได้หลายสิบปี",
+      "en": "A randomised trial of 1,037 children — 519 given vaccine and 518 placebo — found that from day 50 onwards there were 25 cases of clinically apparent hepatitis A in the placebo group and none in the vaccine group (P<0.001): 100% efficacy, a figure very rarely seen for any vaccine. Long-term studies show immunity after the two-dose course lasts for decades.",
+      "source": "https://doi.org/10.1056/NEJM199208133270702"
+    },
+    "safety": {
+      "score": 5,
+      "th": "ข้อมูลความปลอดภัยสะสมมากว่า 30 ปีและสม่ำเสมอ การวิเคราะห์ระบบรายงานของสหรัฐฯ พบว่าอาการที่รายงานบ่อยที่สุดไม่รุนแรง ส่วนการทบทวนข้อมูล 2 ปีแรกหลังออกสู่ตลาดก็ให้ข้อสรุปเดียวกัน ผู้วิจัยแนะนำให้ผู้ผลิตประเมินสัญญาณใหม่บางรายการเพิ่มเติมและปรับปรุงเอกสารกำกับยา แต่ไม่ได้ตั้งคำถามกับความปลอดภัยโดยรวม",
+      "en": "Safety data span more than 30 years and are consistent. The US reporting-system analysis found the most frequently reported effects were non-serious, and a review of the first two years after licensure reached the same conclusion. The authors recommended that manufacturers evaluate some newly detected signals and update package inserts, but did not question overall safety.",
+      "source": "https://doi.org/10.1080/21645515.2025.2554010"
+    }
+  },
+  {
+    "id": "rotavirus-vaccine",
+    "name": {
+      "th": "วัคซีนโรต้า",
+      "en": "Rotavirus vaccine"
+    },
+    "category": "vaccines",
+    "kind": "vaccine",
+    "status": "draft",
+    "vaccineType": "live",
+    "inThaiEPI": true,
+    "brandNames": [
+      "Rotarix",
+      "RotaTeq",
+      "Rotasiil"
+    ],
+    "synonyms": [
+      "วัคซีนโรตา",
+      "วัคซีนท้องเสียในเด็ก",
+      "Rotavirus vaccine",
+      "Rotarix",
+      "RotaTeq"
+    ],
+    "summary": {
+      "th": "วัคซีนชนิดหยอดปากที่ป้องกันท้องเสียรุนแรงจากเชื้อโรต้าในทารก ซึ่งเคยเป็นสาเหตุการนอนโรงพยาบาลอันดับต้นของเด็กเล็ก ในไทยบรรจุอยู่ในแผนสร้างเสริมภูมิคุ้มกันโรคแล้ว จึงได้ฟรี ความเสี่ยงลำไส้กลืนกันมีจริงแต่พบน้อยมากเมื่อเทียบกับประโยชน์",
+      "en": "An oral vaccine that prevents severe rotavirus diarrhoea in infants, once a leading cause of hospital admission in young children. Thailand has it in the national immunisation programme, so it is free. The intussusception risk is real but very small against the benefit."
+    },
+    "ageRange": {
+      "th": "ทารกเริ่มหยอดเข็มแรกตั้งแต่อายุ 6 สัปดาห์ถึง 15 สัปดาห์ และต้องให้ครบก่อนอายุ 8 เดือน การเริ่มช้ากว่ากำหนดไม่แนะนำ เพราะความเสี่ยงลำไส้กลืนกันสูงขึ้นตามอายุที่เริ่ม",
+      "en": "Infants start between 6 and 15 weeks of age and must complete the course before 8 months. Starting later is not recommended, because the intussusception risk rises with the age at first dose."
+    },
+    "schedule": [
+      {
+        "dose": 1,
+        "when": {
+          "th": "อายุ 2 เดือน",
+          "en": "2 months"
+        }
+      },
+      {
+        "dose": 2,
+        "when": {
+          "th": "อายุ 4 เดือน",
+          "en": "4 months"
+        },
+        "note": {
+          "th": "วัคซีนบางยี่ห้อต้องหยอด 3 ครั้ง โดยครั้งที่สามที่อายุ 6 เดือน ให้ดูชนิดที่สถานพยาบาลใช้",
+          "en": "Some products need a third dose at 6 months; check which one the clinic uses"
+        }
+      }
+    ],
+    "contraindications": {
+      "th": "ห้ามใช้ในทารกที่เคยมีภาวะลำไส้กลืนกัน ทารกที่มีความผิดปกติของลำไส้ที่เพิ่มความเสี่ยงลำไส้กลืนกัน และทารกที่มีภาวะภูมิคุ้มกันบกพร่องชนิดรุนแรงแบบ SCID เพราะเป็นวัคซีนเชื้อเป็น ควรเลื่อนการหยอดหากทารกกำลังท้องเสียหรืออาเจียนรุนแรง",
+      "en": "Not for an infant who has had intussusception, who has a bowel abnormality that raises that risk, or who has severe combined immunodeficiency, because it is a live vaccine. Postpone it if the baby has severe diarrhoea or vomiting."
+    },
+    "adverseEvents": {
+      "th": "ส่วนใหญ่ไม่มีอาการ บางรายงุดงิด ท้องเสียเล็กน้อยหรืออาเจียนในช่วงไม่กี่วันแรก ความเสี่ยงที่ต้องรู้คือลำไส้กลืนกัน ซึ่งพบมากที่สุดในช่วง 1–7 วันหลังหยอดครั้งแรก หากทารกร้องกวนเป็นพัก ๆ ขาชันงอ อาเจียน หรือถ่ายเป็นมูกเลือด ต้องพาไปโรงพยาบาลทันที",
+      "en": "Most babies have no symptoms; some are unsettled or have mild diarrhoea or vomiting in the first few days. The risk to know about is intussusception, which peaks 1–7 days after the first dose. If the baby cries in spasms, draws the legs up, vomits, or passes blood and mucus, take them to hospital at once."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "กระตุ้นภูมิคุ้มกันอย่างไร",
+          "en": "How it builds immunity"
+        },
+        "text": {
+          "th": "ใช้ไวรัสโรต้าที่อ่อนฤทธิ์หยอดทางปาก กระตุ้นภูมิที่ผนังลำไส้โดยตรง ระดับแอนติบอดี IgA สัมพันธ์กับการป้องกัน",
+          "en": "Weakened rotavirus given by mouth, raising immunity directly in the gut lining; IgA antibody levels correlate with protection."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ป้องกันท้องเสียรุนแรงจากโรต้าได้ 85% และลดการนอนโรงพยาบาลจากท้องเสียทุกสาเหตุลง 42%",
+          "en": "85% against severe rotavirus diarrhoea and a 42% cut in hospitalisation for diarrhoea of any cause."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ลำไส้กลืนกันเป็นความเสี่ยงจริงในช่วง 1–7 วันหลังหยอดครั้งแรก แต่พบน้อยมากเทียบกับประโยชน์",
+          "en": "Intussusception is a real risk 1–7 days after the first dose, but very rare against the benefit."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ฉีดร่วมกับวัคซีนอื่น",
+          "en": "Giving it with other vaccines"
+        },
+        "text": {
+          "th": "หยอดพร้อมวัคซีนโปลิโอชนิดกินหรือฉีดและวัคซีนพื้นฐานอื่นได้ ภูมิคุ้มกันไม่ลดลง",
+          "en": "It can be given with oral or injected polio vaccine and the other routine vaccines without weakening the response."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ทารกทุกคนตั้งแต่อายุ 6 สัปดาห์ ต้องเริ่มก่อน 15 สัปดาห์และให้ครบก่อน 8 เดือน",
+          "en": "All infants from 6 weeks, starting before 15 weeks and finishing before 8 months."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Patel et al. (2013). A Systematic Review of Anti-Rotavirus Serum IgA Antibody Titer as a Potential Correlate of Rotavirus Vaccine Efficacy.",
+        "url": "https://doi.org/10.1093/infdis/jit166"
+      },
+      {
+        "cite": "Angel et al. (2007). Rotavirus vaccines: recent developments and future considerations.",
+        "url": "https://doi.org/10.1038/nrmicro1692"
+      },
+      {
+        "cite": "Ruiz-Palacios et al. (2006). Safety and Efficacy of an Attenuated Vaccine against Severe Rotavirus Gastroenteritis.",
+        "url": "https://doi.org/10.1056/NEJMoa052434"
+      },
+      {
+        "cite": "Vesikari et al. (2006). Safety and Efficacy of a Pentavalent Human–Bovine (WC3) Reassortant Rotavirus Vaccine.",
+        "url": "https://doi.org/10.1056/NEJMoa052664"
+      },
+      {
+        "cite": "Yih et al. (2014). Intussusception Risk after Rotavirus Vaccination in U.S. Infants.",
+        "url": "https://doi.org/10.1056/NEJMoa1303164"
+      },
+      {
+        "cite": "Patel et al. (2011). Intussusception Risk and Health Benefits of Rotavirus Vaccination in Mexico and Brazil.",
+        "url": "https://doi.org/10.1056/NEJMoa1012952"
+      },
+      {
+        "cite": "Steele et al. (2010). Co-administration study in South African infants of a live-attenuated oral human rotavirus vaccine (RIX4414) and poliovirus vaccines.",
+        "url": "https://doi.org/10.1016/j.vaccine.2008.08.034"
+      },
+      {
+        "cite": "Rodriguez et al. (2007). Concomitant Use of an Oral Live Pentavalent Human-Bovine Reassortant Rotavirus Vaccine With Licensed Parenteral Pediatric Vaccines in the United States.",
+        "url": "https://doi.org/10.1097/01.inf.0000254391.71103.e8"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การทดลองในละตินอเมริกาพบว่าวัคซีนป้องกันท้องเสียรุนแรงจากเชื้อโรต้าและการนอนโรงพยาบาลจากเชื้อโรต้าได้ 85% (P<0.001) และป้องกันได้ 100% สำหรับกรณีที่รุนแรงมาก นอกจากนี้ยังลดการนอนโรงพยาบาลจากท้องเสียทุกสาเหตุลง 42% (95% CI 29–53) ซึ่งสะท้อนว่าเชื้อโรต้าเป็นสาเหตุหลักของท้องเสียรุนแรงในเด็กเล็กจริง การทดลองของวัคซีนอีกยี่ห้อในทารก 68,038 คนก็ยืนยันผลในทิศทางเดียวกัน",
+      "en": "A trial in Latin America found the vaccine prevented 85% of severe rotavirus gastroenteritis and rotavirus hospitalisation (P<0.001), reaching 100% against the most severe cases. It also cut hospitalisation for diarrhoea of any cause by 42% (95% CI 29–53), showing how much of severe infant diarrhoea rotavirus accounts for. A trial of another product in 68,038 infants confirmed the same direction.",
+      "source": "https://doi.org/10.1056/NEJMoa052434"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ความเสี่ยงลำไส้กลืนกันมีจริงและวัดได้ ในการเฝ้าระวังที่สหรัฐฯ ซึ่งครอบคลุมการหยอดครั้งแรก 507,874 ครั้ง พบจำนวนรายที่เกินมาจากวัคซีนชนิด 5 สายพันธุ์สูงขึ้นอย่างมีนัยสำคัญ ส่วนงานในเม็กซิโกและบราซิลพบความเสี่ยงเพิ่มขึ้นในช่วง 1–7 วันหลังหยอดครั้งแรกในเม็กซิโก (อัตราส่วนอุบัติการณ์ 5.3; 95% CI 3.0–9.3) แต่ไม่พบนัยสำคัญในบราซิล ในการทดลองดั้งเดิมที่ทารก 68,038 คน พบลำไส้กลืนกัน 12 รายในกลุ่มวัคซีนเทียบกับ 15 รายในกลุ่มยาหลอก ซึ่งไม่ต่างกัน ภาพรวมคือความเสี่ยงต่ำมากเมื่อเทียบกับการป้องกันการนอนโรงพยาบาล",
+      "en": "The intussusception risk is real and measurable. US surveillance covering 507,874 first doses found a significantly raised number of excess cases with the pentavalent product. Work in Mexico and Brazil found increased risk 1–7 days after the first dose in Mexico (incidence ratio 5.3; 95% CI 3.0–9.3) but no significant rise in Brazil. In the original trial of 68,038 infants there were 12 cases in the vaccine group against 15 on placebo, no difference. Overall the risk is very small against the hospitalisations prevented.",
+      "source": "https://doi.org/10.1056/NEJMoa1303164"
+    }
   }
 ]

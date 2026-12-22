@@ -293,5 +293,209 @@
       "Clindamycin phosphate",
       "ยาแก้สิวชนิดทา"
     ]
+  },
+  {
+    "id": "influenza-vaccine",
+    "th": "วัคซีนไข้หวัดใหญ่",
+    "en": "Influenza vaccine",
+    "brands": [
+      "Vaxigrip Tetra",
+      "Influvac Tetra",
+      "Fluarix Tetra",
+      "Fluquadri"
+    ],
+    "synonyms": [
+      "วัคซีนหวัดใหญ่",
+      "วัคซีนไข้หวัดใหญ่ 4 สายพันธุ์",
+      "Flu vaccine",
+      "Influenza vaccine"
+    ]
+  },
+  {
+    "id": "hpv-vaccine",
+    "th": "วัคซีนเอชพีวี",
+    "en": "HPV vaccine",
+    "brands": [
+      "Gardasil 9",
+      "Gardasil",
+      "Cervarix"
+    ],
+    "synonyms": [
+      "วัคซีนมะเร็งปากมดลูก",
+      "วัคซีน HPV",
+      "HPV vaccine",
+      "Gardasil"
+    ]
+  },
+  {
+    "id": "herpes-zoster-vaccine",
+    "th": "วัคซีนงูสวัด",
+    "en": "Herpes zoster vaccine",
+    "brands": [
+      "Shingrix"
+    ],
+    "synonyms": [
+      "วัคซีนเริมงูสวัด",
+      "วัคซีนงูสวัดชนิดใหม่",
+      "RZV",
+      "Shingrix",
+      "HZ/su"
+    ]
+  },
+  {
+    "id": "pneumococcal-vaccine-adult",
+    "th": "วัคซีนปอดอักเสบนิวโมคอคคัส (ผู้ใหญ่)",
+    "en": "Pneumococcal vaccine (adults)",
+    "brands": [
+      "Prevnar 13",
+      "Prevnar 20",
+      "Pneumovax 23",
+      "Synflorix"
+    ],
+    "synonyms": [
+      "วัคซีนปอดบวม",
+      "วัคซีนนิวโมคอคคัส",
+      "PCV13",
+      "PCV20",
+      "PPSV23",
+      "Pneumococcal vaccine"
+    ]
+  },
+  {
+    "id": "dengue-vaccine",
+    "th": "วัคซีนไข้เลือดออก",
+    "en": "Dengue vaccine",
+    "brands": [
+      "Qdenga",
+      "TAK-003"
+    ],
+    "synonyms": [
+      "วัคซีนเดงกี",
+      "คิวเด็งก้า",
+      "TAK-003",
+      "Qdenga",
+      "Dengue vaccine"
+    ]
+  },
+  {
+    "id": "rsv-vaccine",
+    "th": "วัคซีนอาร์เอสวี",
+    "en": "RSV vaccine",
+    "brands": [
+      "Arexvy",
+      "Abrysvo"
+    ],
+    "synonyms": [
+      "วัคซีน RSV",
+      "วัคซีนไวรัสอาร์เอสวี",
+      "RSVpreF",
+      "RSVPreF3",
+      "Arexvy",
+      "Abrysvo"
+    ]
+  },
+  {
+    "id": "tdap-dt-vaccine",
+    "th": "วัคซีนคอตีบ-บาดทะยัก-ไอกรน",
+    "en": "Tdap / dT vaccine",
+    "brands": [
+      "Boostrix",
+      "Adacel",
+      "Tdap",
+      "dT"
+    ],
+    "synonyms": [
+      "วัคซีนบาดทะยัก",
+      "วัคซีนคอตีบบาดทะยัก",
+      "Tdap",
+      "dT",
+      "DTP booster"
+    ]
+  },
+  {
+    "id": "pcv-vaccine-children",
+    "th": "วัคซีนไอพีดี (นิวโมคอคคัสในเด็ก)",
+    "en": "IPD / PCV vaccine (children)",
+    "brands": [
+      "Prevnar 13",
+      "Synflorix",
+      "Prevnar 20"
+    ],
+    "synonyms": [
+      "วัคซีนไอพีดี",
+      "วัคซีน IPD",
+      "PCV13",
+      "PCV10",
+      "วัคซีนปอดอักเสบเด็ก",
+      "Pneumococcal conjugate vaccine"
+    ]
+  },
+  {
+    "id": "ev71-vaccine",
+    "th": "วัคซีนมือเท้าปาก (อีวี 71)",
+    "en": "EV71 vaccine (hand, foot and mouth disease)",
+    "brands": [
+      "Sinovac EV71",
+      "Vigoo EV71",
+      "Inlive"
+    ],
+    "synonyms": [
+      "วัคซีนมือเท้าปาก",
+      "วัคซีน EV71",
+      "วัคซีนเอนเทอโรไวรัส 71",
+      "Hand foot mouth vaccine"
+    ]
+  },
+  {
+    "id": "varicella-vaccine",
+    "th": "วัคซีนอีสุกอีใส",
+    "en": "Varicella vaccine",
+    "brands": [
+      "Varivax",
+      "Varilrix",
+      "ProQuad",
+      "Priorix-Tetra"
+    ],
+    "synonyms": [
+      "วัคซีนสุกใส",
+      "วัคซีนอีสุกอีใส",
+      "Varicella vaccine",
+      "Varivax",
+      "VZV vaccine"
+    ]
+  },
+  {
+    "id": "hepatitis-a-vaccine",
+    "th": "วัคซีนไวรัสตับอักเสบเอ",
+    "en": "Hepatitis A vaccine",
+    "brands": [
+      "Havrix",
+      "Vaqta",
+      "Avaxim",
+      "Healive"
+    ],
+    "synonyms": [
+      "วัคซีนตับอักเสบเอ",
+      "วัคซีนไวรัสตับอักเสบ A",
+      "Hepatitis A vaccine",
+      "Havrix"
+    ]
+  },
+  {
+    "id": "rotavirus-vaccine",
+    "th": "วัคซีนโรต้า",
+    "en": "Rotavirus vaccine",
+    "brands": [
+      "Rotarix",
+      "RotaTeq",
+      "Rotasiil"
+    ],
+    "synonyms": [
+      "วัคซีนโรตา",
+      "วัคซีนท้องเสียในเด็ก",
+      "Rotavirus vaccine",
+      "Rotarix",
+      "RotaTeq"
+    ]
   }
 ]
