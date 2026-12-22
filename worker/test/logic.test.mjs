@@ -96,3 +96,11 @@ test("follow-up questions skip what was just asked", () => {
   const meta = followupsFor(drugs.find((d) => d.id === "metamizole"), ["summary"], "en");
   assert.ok(meta[0].includes("Metamizole") && !meta[0].includes("("));
 });
+
+import { parseNext } from "../src/index.js";
+
+test("next questions from the model are cleaned up", () => {
+  const n = parseNext(" ไอบูโพรเฟนกินตอนท้องว่างได้ไหม | [[ibuprofen#dosage]] ใครห้ามกินไอบูโพรเฟน | ไอบูโพรเฟนกินตอนท้องว่างได้ไหม | **ไอบูกับพารา** | x\nextra", "ไอบูกินกับพาราได้ไหม");
+  assert.deepEqual(n, ["ไอบูโพรเฟนกินตอนท้องว่างได้ไหม", "ใครห้ามกินไอบูโพรเฟน", "ไอบูกับพารา"]);
+  assert.deepEqual(parseNext("same question | other one here", "same question"), ["other one here"]);
+});

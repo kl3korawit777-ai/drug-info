@@ -123,15 +123,42 @@ async function claudeAnswer(env, send, content, lang) {
     system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content }]
   });
+  // The answer streams to the visitor; the "<<next>> q1 | q2 | q3" line at
+  // the end does not. A few characters are held back so a marker split over
+  // two deltas never leaks.
+  let full = "", sent = 0, cut = -1;
   for await (const event of stream) {
-    if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
-      await send({ type: "delta", text: event.delta.text });
-    }
+    if (event.type !== "content_block_delta" || event.delta.type !== "text_delta") continue;
+    full += event.delta.text;
+    if (cut < 0) cut = full.indexOf(NEXT_MARK);
+    const upTo = cut >= 0 ? cut : full.length - (NEXT_MARK.length - 1);
+    if (upTo > sent) { await send({ type: "delta", text: full.slice(sent, upTo) }); sent = upTo; }
   }
+  if (cut < 0 && full.length > sent) await send({ type: "delta", text: full.slice(sent) });
   const final = await stream.finalMessage();
-  if (final.stop_reason === "refusal") await send({ type: "replace", text: REFUSAL_REPLY[lang] });
+  if (final.stop_reason === "refusal") {
+    await send({ type: "replace", text: REFUSAL_REPLY[lang] });
+    return { stop: final.stop_reason, next: [] };
+  }
   console.log(JSON.stringify({ usage: final.usage, stop: final.stop_reason }));
-  return final.stop_reason;
+  return { stop: final.stop_reason, next: cut >= 0 ? parseNext(full.slice(cut + NEXT_MARK.length)) : [] };
+}
+
+const NEXT_MARK = "<<next>>";
+
+// "a | b | c" from the model -> up to 3 short, plain questions.
+export function parseNext(text, question = "") {
+  const q = String(question).replace(/\s+/g, "").toLowerCase();
+  const seen = new Set();
+  return String(text).split("\n")[0].split("|")
+    .map((s) => s.replace(/\[\[[^\]]*\]\]|[<>\[\]{}*#]/g, "").replace(/\s+/g, " ").trim())
+    .filter((s) => {
+      const k = s.replace(/\s+/g, "").toLowerCase();
+      if ([...s].length < 4 || [...s].length > 80 || k === q || seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    })
+    .slice(0, 3);
 }
 
 // One line per page: id | Thai name | English name | category | used for.
@@ -239,15 +266,20 @@ async function handleChat(request, env, origin, ctx) {
           await send({ type: "done", drugs: [], notFound: true, suggest: true });
           return;
         }
-        await claudeAnswer(env, send, catalogMessage(catalogText(data, lang), question, lang, history), lang);
+        const res = await claudeAnswer(env, send, catalogMessage(catalogText(data, lang), question, lang, history), lang);
         const all = data.drugs.map((d) => ({ id: d.id, name: d.name && (d.name[lang] || d.name.th) }));
-        await send({ type: "done", drugs: all, general: true, suggest: true });
+        const next = parseNext(res.next.join(" | "), question);
+        await send({ type: "done", drugs: all, general: true, suggest: true, followups: next });
         return;
       }
       const { text: context, fields } = buildContext(records, question, lang);
+      // Next questions: the ones the model wrote for this answer, or the
+      // fixed per-medicine templates if it wrote none.
+      let next = [];
       if (env.MOCK === "1") await mockAnswer(send, records, fields, question, lang);
-      else await claudeAnswer(env, send, userMessage(context, question, lang, history), lang);
-      await send({ type: "done", drugs, topic: records.map((d) => d.id), followups: followupsFor(records[0], fields, lang) });
+      else next = parseNext((await claudeAnswer(env, send, userMessage(context, question, lang, history), lang)).next.join(" | "), question);
+      if (next.length < 2) next = followupsFor(records[0], fields, lang);
+      await send({ type: "done", drugs, topic: records.map((d) => d.id), followups: next });
     } catch (err) {
       console.error(err && err.stack ? err.stack : err);
       const busy = err instanceof Anthropic.RateLimitError || err instanceof Anthropic.InternalServerError;

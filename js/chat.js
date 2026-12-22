@@ -150,15 +150,36 @@
     sendBtn.textContent = t("chatSend");
     disclaimer.textContent = t("chatDisclaimer");
     updateCounter();
+    paintStarters();
+    if (!log.children.length) addBot(t("chatHello"));
+    else if (log.firstChild && log.firstChild.dataset.greeting) log.firstChild.querySelector(".chat-text").textContent = t("chatHello");
+  }
+
+  // Starter questions: 3 picked at random from a pool of 12, so each new
+  // visit (and each "↺") shows a different mix.
+  var POOL_SIZE = 12;
+  var starterPicks = null;
+  function pickStarters() {
+    var all = [];
+    for (var i = 1; i <= POOL_SIZE; i++) all.push(i);
+    for (var j = all.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var tmp = all[j]; all[j] = all[k]; all[k] = tmp;
+    }
+    starterPicks = all.slice(0, 3);
+  }
+  function starters() {
+    if (!starterPicks) pickStarters();
+    return starterPicks.map(function (n) { return t("chatTry" + n); });
+  }
+  function paintStarters() {
     suggest.innerHTML = "";
-    [t("chatTry1"), t("chatTry2"), t("chatTry3")].forEach(function (q) {
+    starters().forEach(function (q) {
       var b = el("button", "chat-chip", q);
       b.type = "button";
       b.addEventListener("click", function () { ask(q); });
       suggest.appendChild(b);
     });
-    if (!log.children.length) addBot(t("chatHello"));
-    else if (log.firstChild && log.firstChild.dataset.greeting) log.firstChild.querySelector(".chat-text").textContent = t("chatHello");
   }
 
   function updateCounter() {
@@ -215,7 +236,7 @@
   // or the general examples after a greeting.
   function renderFollowups(bubble, list) {
     var box = el("div", "chat-followups");
-    (list && list.length ? list : [t("chatTry1"), t("chatTry2"), t("chatTry3")]).forEach(function (q) {
+    (list && list.length ? list : starters()).forEach(function (q) {
       var b = el("button", "chat-chip", q);
       b.type = "button";
       b.addEventListener("click", function () { ask(q); });
@@ -385,6 +406,8 @@
   }
 
   function open() {
+    // Not chatting yet: show a fresh set of starter questions each time.
+    if (!history.length && !busy && !suggest.hidden) { pickStarters(); paintStarters(); }
     panel.hidden = false;
     fab.setAttribute("aria-expanded", "true");
     fab.classList.add("is-open");
@@ -406,6 +429,8 @@
     if (busy) return;
     history = [];
     log.innerHTML = "";
+    pickStarters();
+    paintStarters();
     suggest.hidden = false;
     addBot(t("chatHello"));
     setPose("wave");
