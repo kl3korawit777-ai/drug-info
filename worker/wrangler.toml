@@ -9,7 +9,8 @@ compatibility_flags = ["nodejs_compat"]
 MODEL = "claude-haiku-5-5"
 SITE_URL = "https://kl3korawit777-ai.github.io/drug-info"
 ALLOWED_ORIGINS = "https://kl3korawit777-ai.github.io,http://localhost:8000"
-DAILY_LIMIT = "20"
+# Questions per visitor per day. "0" = no limit (owner's choice, 2026-12-22).
+DAILY_LIMIT = "0"
 MOCK = "0"
 
 # Local dev (wrangler dev) works with these placeholder ids.

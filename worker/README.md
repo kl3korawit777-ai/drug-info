@@ -1,8 +1,8 @@
 # Panta AI chat Worker
 
 Cloudflare Worker that answers questions on the Pharrex site. It keeps the
-Anthropic API key out of the browser, limits each visitor to 20 questions a
-day, screens emergency questions before any AI call, and answers only from
+Anthropic API key out of the browser, can limit each visitor's questions per
+day (`DAILY_LIMIT` in wrangler.toml, "0" = no limit), screens emergency questions before any AI call, and answers only from
 `data/drugs.json` on the live site (refetched every 10 minutes).
 
 ## Local test (no account needed)

@@ -53,8 +53,9 @@ async function loadData(env) {
 }
 
 // Counts per hashed IP per UTC day. Returns false when over the limit.
+// DAILY_LIMIT "0" turns the limit off.
 async function takeQuota(env, request) {
-  if (!env.RATE) return true;
+  if (!env.RATE || env.DAILY_LIMIT === "0") return true;
   const ip = request.headers.get("CF-Connecting-IP") || "local";
   const day = new Date().toISOString().slice(0, 10);
   const key = "q:" + (await sha256(day + "|" + ip)).slice(0, 32);
