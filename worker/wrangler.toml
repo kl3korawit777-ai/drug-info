@@ -1,0 +1,24 @@
+# Panta AI chat proxy. See README.md in this folder for setup.
+name = "pharrex-chat"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Model choice still needs the owner's confirmation before the first deploy.
+MODEL = "claude-haiku-5-5"
+SITE_URL = "https://kl3korawit777-ai.github.io/drug-info"
+ALLOWED_ORIGINS = "https://kl3korawit777-ai.github.io,http://localhost:8000"
+DAILY_LIMIT = "20"
+MOCK = "0"
+
+# Local dev (wrangler dev) works with these placeholder ids.
+# Before deploying, run `npx wrangler kv namespace create RATE` (and MISSES)
+# and paste the ids it prints here.
+[[kv_namespaces]]
+binding = "RATE"
+id = "local-rate"
+
+[[kv_namespaces]]
+binding = "MISSES"
+id = "local-misses"

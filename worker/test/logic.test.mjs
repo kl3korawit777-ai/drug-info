@@ -1,0 +1,61 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { findDrugs } from "../src/retrieve.js";
+import { fieldsFor, buildContext } from "../src/sections.js";
+import { isEmergency } from "../src/safety.js";
+
+const index = JSON.parse(readFileSync(new URL("../../data/search-index.json", import.meta.url)));
+const drugs = JSON.parse(readFileSync(new URL("../../data/drugs.json", import.meta.url)));
+
+test("finds drugs by Thai short names and brands", () => {
+  assert.deepEqual(findDrugs("พารากินกับไอบูได้ไหม", index).sort(), ["ibuprofen", "paracetamol"]);
+  assert.deepEqual(findDrugs("Sara กับ Ponstan", index).sort(), ["mefenamic-acid", "paracetamol"]);
+  assert.deepEqual(findDrugs("วัคซีนมะเร็งปากมดลูกฉีดกี่เข็ม", index), ["hpv-vaccine"]);
+});
+
+test("tolerates misspelled Latin names", () => {
+  assert.deepEqual(findDrugs("augmentim side effects", index), ["amoxicillin-clavulanate"]);
+  assert.deepEqual(findDrugs("can I take ibuprofin", index), ["ibuprofen"]);
+});
+
+test("prefers the longer combined name over its part", () => {
+  assert.deepEqual(findDrugs("Amoxicillin/Clavulanate dose", index), ["amoxicillin-clavulanate"]);
+});
+
+test("short codes only match whole words", () => {
+  assert.deepEqual(findDrugs("is asa safe", index), ["aspirin"]);
+  assert.deepEqual(findDrugs("kasama hello", index), []);
+});
+
+test("current page drug comes first, max 3", () => {
+  const ids = findDrugs("กินกับพารา ไอบู ไดโคลฟีแนค เซเลค็อกซิบ ได้ไหม", index, "aspirin");
+  assert.equal(ids[0], "aspirin");
+  assert.equal(ids.length, 3);
+  assert.deepEqual(findDrugs("ใช้กับยาอื่นได้ไหม", index, "aspirin"), ["aspirin"]);
+});
+
+test("unknown drug returns nothing", () => {
+  assert.deepEqual(findDrugs("ยาลดความดันตัวไหนดี", index), []);
+});
+
+test("section picking", () => {
+  assert.ok(fieldsFor("พารากินกับไอบูได้ไหม").includes("interactions"));
+  assert.ok(fieldsFor("พารา ไอบู", 2).includes("interactions"));
+  assert.ok(fieldsFor("วันละกี่เม็ด").includes("dosage"));
+  assert.ok(fieldsFor("ฉีดกี่เข็ม").includes("schedule"));
+  assert.deepEqual(fieldsFor("hello"), ["summary", "summaryTable"]);
+  const { text } = buildContext([drugs.find((d) => d.id === "ibuprofen")], "กินกับพาราได้ไหม", "th");
+  assert.match(text, /<section id="interactions">/);
+  assert.doesNotMatch(text, /https?:\/\//);
+  assert.doesNotMatch(text, /"en"/);
+});
+
+test("emergency screen", () => {
+  for (const q of ["กินพาราไป 20 เม็ด", "ลูกกินยาหมดแผง", "I took 12 pills", "อยากตาย", "overdose on ibuprofen"]) {
+    assert.ok(isEmergency(q), q);
+  }
+  for (const q of ["กินพาราวันละ 2 เม็ดได้ไหม", "ไปหาหมอดีไหม", "ibuprofen 400 mg dose", "กินครั้งละ 1-2 เม็ด"]) {
+    assert.ok(!isEmergency(q), q);
+  }
+});

@@ -812,6 +812,9 @@
     .then(function (set) {
       if (set) isFav = set.has(drug.id);
       render();
+      // Links from the chat point at a section: drug.html?id=x#sec-dosage
+      var target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) setTimeout(function () { target.scrollIntoView({ block: "start" }); }, 60);
     })
     .catch(function (err) {
       detailEl.innerHTML = "";

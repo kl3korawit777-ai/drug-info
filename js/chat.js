@@ -1,0 +1,358 @@
+// Panta AI: floating Q&A chat. Talks to the Cloudflare Worker in worker/.
+// The Worker URL comes from <meta name="pharrex-chat-url">. With no URL, or
+// when the Worker does not answer, the chat button is never shown.
+(function () {
+  "use strict";
+
+  var meta = document.querySelector('meta[name="pharrex-chat-url"]');
+  var base = (meta && meta.content.trim()) || "";
+  if (!base && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) base = "http://localhost:8787";
+  base = base.replace(/\/$/, "");
+  if (!base || !window.fetch || !window.ReadableStream) return;
+
+  var MAX_LEN = 500;
+  var SLEEP_AFTER_MS = 60000;
+  var SECTION_LABEL = {
+    summary: "summary", ageRange: "ageRange", schedule: "schedule",
+    contraindications: "contraindications", adverseEvents: "adverseEvents",
+    indications: "indications", properties: "howItWorks", dosage: "dosage",
+    sideEffects: "sideEffects", warnings: "warnings", safety: "safety",
+    interactions: "interactions", efficacy: "efficacy", price: "price"
+  };
+
+  var t = function (k) { return window.I18N ? I18N.t(k) : k; };
+  var lang = function () { return window.I18N ? I18N.getLang() : "th"; };
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  // ---- Mascot: one SVG built from the same parts as the character sheet ----
+  var uid = 0;
+  function mascot(extraClass) {
+    uid += 1;
+    var g = "pantaBody" + uid, h = "pantaHand" + uid;
+    var dots = "";
+    for (var i = 0; i < 5; i++) {
+      var a = (-90 + i * 72) * Math.PI / 180;
+      dots += '<circle cx="' + (200 + 17 * Math.cos(a)).toFixed(1) + '" cy="' + (276 + 17 * Math.sin(a)).toFixed(1) + '" r="6"/>';
+    }
+    var wrap = document.createElement("span");
+    wrap.className = "panta " + (extraClass || "");
+    wrap.setAttribute("aria-hidden", "true");
+    wrap.innerHTML =
+      '<svg viewBox="40 40 330 330" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs><linearGradient id="' + g + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a3ff0"/><stop offset=".5" stop-color="#3f6ff5"/><stop offset="1" stop-color="#31e3ea"/></linearGradient>' +
+      '<radialGradient id="' + h + '" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8f8cff"/><stop offset=".6" stop-color="#4b5df2"/><stop offset="1" stop-color="#3a3fd6"/></radialGradient></defs>' +
+      '<g class="p-zzz"><text x="300" y="98">Z</text><text x="330" y="70" font-size="26">z</text></g>' +
+      '<g class="p-bob">' +
+      '<g class="p-feet"><ellipse cx="165" cy="340" rx="34" ry="14" fill="#4a5ff0"/><ellipse cx="235" cy="340" rx="34" ry="14" fill="#4a5ff0"/></g>' +
+      '<polygon points="200,88 300,158 276,292 124,292 100,158" fill="url(#' + g + ')" stroke="url(#' + g + ')" stroke-width="44" stroke-linejoin="round"/>' +
+      '<path d="M128 112 Q180 70 214 78" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".45"/>' +
+      '<rect x="110" y="142" width="180" height="104" rx="48" fill="#121640" stroke="#3550c8" stroke-width="5"/>' +
+      '<g class="p-eyes p-eyes-open"><g class="p-blink"><ellipse cx="166" cy="194" rx="19" ry="25"/><ellipse cx="234" cy="194" rx="19" ry="25"/></g></g>' +
+      '<g class="p-eyes p-eyes-happy"><path d="M148 200 Q166 174 184 200"/><path d="M216 200 Q234 174 252 200"/></g>' +
+      '<g class="p-eyes p-eyes-closed"><path d="M148 192 Q166 208 184 192"/><path d="M216 192 Q234 208 252 192"/></g>' +
+      '<g class="p-eyes p-eyes-up"><ellipse cx="163" cy="186" rx="17" ry="22"/><ellipse cx="231" cy="186" rx="17" ry="22"/></g>' +
+      '<path class="p-mouth p-mouth-smile" d="M186 220 Q200 232 214 220"/>' +
+      '<path class="p-mouth p-mouth-hmm" d="M190 226 Q202 221 212 224"/>' +
+      '<path class="p-mouth p-mouth-grin" d="M182 216 Q200 240 218 216 Z"/>' +
+      '<g class="p-chest">' + dots + '</g>' +
+      '<circle class="p-hand p-hand-l" cx="64" cy="246" r="31" fill="url(#' + h + ')"/>' +
+      '<circle class="p-hand p-hand-r" cx="336" cy="246" r="31" fill="url(#' + h + ')"/>' +
+      '</g></svg>';
+    return wrap;
+  }
+
+  function setPose(pose) {
+    [fabMascot, headMascot].forEach(function (m) {
+      m.className = m.className.replace(/\bis-\w+/g, "").trim() + " is-" + pose;
+    });
+  }
+
+  // ---- DOM ----
+  var fab = el("button", "panta-fab");
+  fab.type = "button";
+  fab.hidden = true;
+  var fabMascot = mascot("panta-fab-art");
+  fab.appendChild(fabMascot);
+
+  var panel = el("section", "chat-panel");
+  panel.hidden = true;
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "false");
+  panel.id = "chat-panel";
+  fab.setAttribute("aria-controls", panel.id);
+  fab.setAttribute("aria-expanded", "false");
+
+  var head = el("header", "chat-head");
+  var headMascot = mascot("panta-head-art");
+  var titleBox = el("div", "chat-title-box");
+  var title = el("h2", "chat-title", "Panta AI");
+  title.id = "chat-title";
+  panel.setAttribute("aria-labelledby", title.id);
+  var subtitle = el("p", "chat-subtitle");
+  titleBox.appendChild(title);
+  titleBox.appendChild(subtitle);
+  var closeBtn = el("button", "chat-close", "×");
+  closeBtn.type = "button";
+  head.appendChild(headMascot);
+  head.appendChild(titleBox);
+  head.appendChild(closeBtn);
+
+  var log = el("div", "chat-log");
+  log.setAttribute("role", "log");
+  log.setAttribute("aria-live", "polite");
+
+  var suggest = el("div", "chat-suggest");
+
+  var form = el("form", "chat-form");
+  var input = el("textarea", "chat-input");
+  input.rows = 2;
+  input.maxLength = MAX_LEN;
+  input.id = "chat-input";
+  var inputLabel = el("label", "visually-hidden");
+  inputLabel.htmlFor = input.id;
+  var row = el("div", "chat-form-row");
+  var counter = el("span", "chat-counter");
+  var sendBtn = el("button", "chat-send");
+  sendBtn.type = "submit";
+  row.appendChild(counter);
+  row.appendChild(sendBtn);
+  form.appendChild(inputLabel);
+  form.appendChild(input);
+  form.appendChild(row);
+
+  var disclaimer = el("p", "chat-disclaimer");
+
+  panel.appendChild(head);
+  panel.appendChild(log);
+  panel.appendChild(suggest);
+  panel.appendChild(form);
+  panel.appendChild(disclaimer);
+
+  function paintText() {
+    fab.setAttribute("aria-label", t("chatOpen"));
+    fab.title = t("chatOpen");
+    subtitle.textContent = t("chatSubtitle");
+    closeBtn.setAttribute("aria-label", t("chatClose"));
+    input.placeholder = t("chatPlaceholder");
+    inputLabel.textContent = t("chatPlaceholder");
+    sendBtn.textContent = t("chatSend");
+    disclaimer.textContent = t("chatDisclaimer");
+    updateCounter();
+    suggest.innerHTML = "";
+    [t("chatTry1"), t("chatTry2"), t("chatTry3")].forEach(function (q) {
+      var b = el("button", "chat-chip", q);
+      b.type = "button";
+      b.addEventListener("click", function () { ask(q); });
+      suggest.appendChild(b);
+    });
+    if (!log.children.length) addBot(t("chatHello"));
+    else if (log.firstChild && log.firstChild.dataset.greeting) log.firstChild.querySelector(".chat-text").textContent = t("chatHello");
+  }
+
+  function updateCounter() {
+    counter.textContent = [...input.value].length + " / " + MAX_LEN;
+  }
+
+  // ---- Messages ----
+  function addUser(text) {
+    var b = el("div", "chat-msg chat-user");
+    b.appendChild(el("p", "chat-text", text));
+    log.appendChild(b);
+    scroll();
+  }
+
+  function addBot(text) {
+    var b = el("div", "chat-msg chat-bot");
+    if (!log.children.length) b.dataset.greeting = "1";
+    var p = el("p", "chat-text", text || "");
+    b.appendChild(p);
+    log.appendChild(b);
+    scroll();
+    return b;
+  }
+
+  function scroll() { log.scrollTop = log.scrollHeight; }
+
+  var TAG = /\[\[([a-z0-9-]{1,60})#([A-Za-z]{1,30})\]\]/g;
+
+  // Strip [[id#section]] tags (and an unfinished "[[..." at the end) from the
+  // visible text; return the tags as sources.
+  function splitSources(raw) {
+    var sources = [];
+    var seen = {};
+    var visible = raw.replace(TAG, function (_, id, sec) {
+      var key = id + "#" + sec;
+      if (!seen[key]) { seen[key] = 1; sources.push({ id: id, sec: sec }); }
+      return "";
+    });
+    visible = visible.replace(/\[\[[^\]]*$/, "").replace(/[ \t]+$/gm, "").trim();
+    return { text: visible, sources: sources };
+  }
+
+  function renderSources(bubble, sources, drugs) {
+    var names = {};
+    (drugs || []).forEach(function (d) { names[d.id] = d.name; });
+    var valid = sources.filter(function (s) { return names[s.id]; });
+    if (!valid.length) return;
+    var box = el("div", "chat-sources");
+    box.appendChild(el("span", "chat-sources-label", t("chatSources")));
+    valid.forEach(function (s) {
+      var a = el("a", "chat-source");
+      a.href = "drug.html?id=" + encodeURIComponent(s.id) + "#sec-" + encodeURIComponent(s.sec);
+      var label = SECTION_LABEL[s.sec] ? t(SECTION_LABEL[s.sec]) : s.sec;
+      a.textContent = names[s.id] + " · " + label;
+      box.appendChild(a);
+    });
+    bubble.appendChild(box);
+  }
+
+  // ---- Talking to the Worker ----
+  var busy = false;
+
+  function setBusy(on) {
+    busy = on;
+    sendBtn.disabled = on;
+    input.disabled = on;
+    setPose(on ? "think" : "idle");
+  }
+
+  function drugIdOnPage() {
+    if (!/drug\.html$/.test(location.pathname)) return null;
+    var id = new URLSearchParams(location.search).get("id");
+    return id && /^[a-z0-9-]{1,60}$/.test(id) ? id : null;
+  }
+
+  function ask(question) {
+    question = String(question || "").trim();
+    if (!question || busy) return;
+    if ([...question].length > MAX_LEN) question = [...question].slice(0, MAX_LEN).join("");
+    wake();
+    suggest.hidden = true;
+    addUser(question);
+    input.value = "";
+    updateCounter();
+    var bubble = addBot("");
+    bubble.classList.add("is-typing");
+    var textEl = bubble.querySelector(".chat-text");
+    var raw = "";
+    var drugs = [];
+    var finished = false;
+    setBusy(true);
+
+    fetch(base + "/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question: question, lang: lang(), drugId: drugIdOnPage() })
+    })
+      .then(function (res) {
+        if (!res.ok) {
+          return res.json().catch(function () { return {}; }).then(function (body) {
+            var msg = res.status === 429 ? (body.message || t("chatLimit")) : t("chatError");
+            throw new Error(msg);
+          });
+        }
+        var reader = res.body.getReader();
+        var decoder = new TextDecoder();
+        var buf = "";
+        function handle(evt) {
+          if (evt.type === "delta") raw += evt.text;
+          else if (evt.type === "replace") raw = evt.text;
+          else if (evt.type === "done") { finished = true; drugs = evt.drugs || []; }
+          else if (evt.type === "error") throw new Error(evt.code === "busy" ? t("chatBusy") : t("chatError"));
+          textEl.textContent = splitSources(raw).text;
+          scroll();
+        }
+        function pump() {
+          return reader.read().then(function (r) {
+            if (r.done) return;
+            buf += decoder.decode(r.value, { stream: true });
+            var parts = buf.split("\n\n");
+            buf = parts.pop();
+            parts.forEach(function (chunk) {
+              var line = chunk.split("\n").filter(function (l) { return l.indexOf("data: ") === 0; })[0];
+              if (line) handle(JSON.parse(line.slice(6)));
+            });
+            return pump();
+          });
+        }
+        return pump();
+      })
+      .then(function () {
+        if (!finished) throw new Error(t("chatError"));
+        var out = splitSources(raw);
+        textEl.textContent = out.text;
+        renderSources(bubble, out.sources, drugs);
+        bubble.classList.remove("is-typing");
+        setBusy(false);
+        setPose("happy");
+        later(function () { setPose("idle"); }, 2200);
+      })
+      .catch(function (err) {
+        bubble.classList.remove("is-typing");
+        bubble.classList.add("is-error");
+        textEl.textContent = (raw ? splitSources(raw).text + "\n\n" : "") + (err && err.message ? err.message : t("chatError"));
+        setBusy(false);
+        setPose("surprised");
+        later(function () { setPose("idle"); }, 2200);
+      })
+      .then(function () { input.focus(); scroll(); });
+  }
+
+  // ---- Poses over time: wave on open, sleep when left alone ----
+  var timers = [];
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+  var sleepTimer = null;
+  function wake() {
+    if (fabMascot.className.indexOf("is-sleep") >= 0 && !busy) setPose("idle");
+    clearTimeout(sleepTimer);
+    sleepTimer = setTimeout(function () { if (!busy) setPose("sleep"); }, SLEEP_AFTER_MS);
+  }
+
+  function open() {
+    panel.hidden = false;
+    fab.setAttribute("aria-expanded", "true");
+    fab.classList.add("is-open");
+    setPose("wave");
+    later(function () { if (!busy) setPose("idle"); }, 1600);
+    wake();
+    input.focus();
+  }
+  function close() {
+    panel.hidden = true;
+    fab.setAttribute("aria-expanded", "false");
+    fab.classList.remove("is-open");
+    fab.focus();
+  }
+
+  fab.addEventListener("click", function () { panel.hidden ? open() : close(); });
+  closeBtn.addEventListener("click", close);
+  panel.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  input.addEventListener("input", function () { updateCounter(); wake(); });
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(input.value); }
+  });
+  form.addEventListener("submit", function (e) { e.preventDefault(); ask(input.value); });
+  ["pointermove", "keydown"].forEach(function (ev) { document.addEventListener(ev, wake, { passive: true }); });
+
+  function mount() {
+    document.body.appendChild(panel);
+    document.body.appendChild(fab);
+    paintText();
+    setPose("idle");
+    if (window.I18N) I18N.onChange(paintText);
+    // Show the button only if the Worker is really there.
+    fetch(base + "/api/health", { method: "GET" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.ok) { fab.hidden = false; wake(); } })
+      .catch(function () { /* no Worker: keep the chat hidden */ });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+  else mount();
+})();

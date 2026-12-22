@@ -1,0 +1,18 @@
+{
+  "name": "pharrex-chat-worker",
+  "private": true,
+  "description": "Cloudflare Worker: Panta AI Q&A proxy for Pharrex (keeps the Anthropic API key server-side)",
+  "scripts": {
+    "dev": "wrangler dev --var MOCK:1 --var SITE_URL:http://localhost:8000",
+    "dev:live": "wrangler dev --var SITE_URL:http://localhost:8000",
+    "test": "node --test",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.2"
+  },
+  "type": "module"
+}
