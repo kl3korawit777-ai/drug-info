@@ -75,10 +75,13 @@ function words(s) {
   return (String(s).toLowerCase().match(LATIN) || []).filter((w) => !FILLER.has(w));
 }
 
-// "clavulanic" and "clavulanate" are the same ingredient; so are small misreads.
-function sameWord(a, b) {
+// Small misreads count as the same word. With stem, so does a shared
+// 6-letter start ("clavulanic" = "clavulanate"); that is only safe inside a
+// combination, where every other ingredient must match too: on its own,
+// "ciprofibrate" would pass for "ciprofloxacin".
+function sameWord(a, b, stem = false) {
   if (a === b) return true;
-  if (a.length >= 6 && b.length >= 6 && a.slice(0, 6) === b.slice(0, 6)) return true;
+  if (stem && a.length >= 6 && b.length >= 6 && a.slice(0, 6) === b.slice(0, 6)) return true;
   const max = Math.min(a.length, b.length) >= 8 ? 2 : 1;
   return levenshtein(a, b, max) <= max;
 }
@@ -90,7 +93,7 @@ function comboHits(readWords, index) {
   for (const e of index) {
     const parts = String(e.en || "").split("/").map((p) => words(p)).filter((w) => w.length);
     if (parts.length < 2) continue;
-    if (parts.every((pw) => pw.every((w) => readWords.some((r) => sameWord(r, w))))) hits.push(e.id);
+    if (parts.every((pw) => pw.every((w) => readWords.some((r) => sameWord(r, w, true))))) hits.push(e.id);
   }
   return hits;
 }

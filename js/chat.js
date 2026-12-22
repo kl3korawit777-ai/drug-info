@@ -322,10 +322,10 @@
         c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
         URL.revokeObjectURL(url);
         var data = c.toDataURL("image/jpeg", 0.8);
-        if (data.indexOf("data:image/jpeg") !== 0) return reject(new Error("encode"));
+        if (data.indexOf("data:image/jpeg") !== 0) return reject(photoError(t("photoUnclear")));
         resolve(data);
       };
-      img.onerror = function () { URL.revokeObjectURL(url); reject(new Error("decode")); };
+      img.onerror = function () { URL.revokeObjectURL(url); reject(photoError(t("photoUnclear"))); };
       img.src = url;
     });
   }
@@ -365,6 +365,14 @@
     scroll();
   }
 
+  // Only our own messages reach the visitor; a browser's "Failed to fetch"
+  // or a JSON parse error does not.
+  function photoError(msg) {
+    var e = new Error(msg);
+    e.forVisitor = true;
+    return e;
+  }
+
   function renderPhotoResult(bubble, res) {
     var textEl = bubble.querySelector(".chat-text");
     var matches = res.matches || [];
@@ -376,8 +384,10 @@
       textEl.textContent = line + "\n" + t("photoMissing");
       return;
     }
-    var one = matches.length === 1 || matches[0].score - matches[1].score >= 1.5;
-    textEl.textContent = (one ? t("photoLikely").replace("{name}", matches[0].name) : t("photoMany")) + (line ? "\n" + line : "");
+    // A name read with low confidence is never offered as the single answer.
+    var unsure = res.confidence === "low";
+    var one = !unsure && (matches.length === 1 || matches[0].score - matches[1].score >= 1.5);
+    textEl.textContent = (one ? t("photoLikely").replace("{name}", matches[0].name) : unsure ? t("photoUnsure") : t("photoMany")) + (line ? "\n" + line : "");
     var box = el("div", "chat-photo-actions");
     (one ? [matches[0]] : matches).forEach(function (m) {
       var b = el("button", "chat-chip chat-chip-strong", one ? t("photoYes") : m.name);
@@ -390,7 +400,7 @@
     no.addEventListener("click", function () {
       box.remove();
       if (one && matches.length > 1) {
-        renderPhotoResult(bubble, { kind: res.kind, read: res.read, matches: matches.slice(1).map(function (m) { return Object.assign({}, m, { score: 0 }); }) });
+        renderPhotoResult(bubble, { kind: res.kind, confidence: res.confidence, read: res.read, matches: matches.slice(1).map(function (m) { return Object.assign({}, m, { score: 0 }); }) });
         return;
       }
       bubble.appendChild(el("p", "chat-text", t("photoRetry") + " " + t("photoTip")));
@@ -418,9 +428,9 @@
         });
       })
       .then(function (r) {
-        if (r.status === 413) throw new Error(t("photoTooBig"));
-        if (r.status === 429) throw new Error(t("chatLimit"));
-        if (!r.ok) throw new Error(t("chatError"));
+        if (r.status === 413) throw photoError(t("photoTooBig"));
+        if (r.status === 429) throw photoError(t("chatLimit"));
+        if (!r.ok) throw photoError(t("chatError"));
         return r.json();
       })
       .then(function (res) {
@@ -435,7 +445,7 @@
         if (!bubble) bubble = addBot("");
         bubble.classList.remove("is-typing");
         bubble.classList.add("is-error");
-        bubble.querySelector(".chat-text").textContent = (err && err.message && err.message.length > 8 ? err.message : t("photoUnclear"));
+        bubble.querySelector(".chat-text").textContent = (err && err.forVisitor ? err.message : t("chatError"));
         setBusy(false);
         setPose("surprised");
         later(function () { if (!busy) setPose("idle"); }, 1800);

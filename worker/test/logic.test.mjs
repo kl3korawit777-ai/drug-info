@@ -126,6 +126,9 @@ test("pack names match the right page", () => {
   assert.equal(m(["Herpes zoster vaccine (recombinant, adjuvanted)"], ["Shingrix"])[0], "herpes-zoster-vaccine");
   assert.equal(m(["Metamizole sodium"], ["Novalgin"])[0], "metamizole");
   assert.deepEqual(m(["Loratadine"]), []);
+  // Same first letters, different medicine: no match, so it becomes an add request.
+  assert.deepEqual(m(["Ciprofibrate"]), []);
+  assert.deepEqual(m(["Metamucil"]), []);
 });
 
 test("Latin names match from a word start only", () => {
