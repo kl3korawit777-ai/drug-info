@@ -24,6 +24,14 @@
     "color": "#2f6fb0"
   },
   {
+    "id": "other-analgesics",
+    "name": {
+      "th": "ยาแก้ปวดลดไข้อื่น ๆ",
+      "en": "Other analgesics"
+    },
+    "color": "#8a6ab0"
+  },
+  {
     "id": "vaccines",
     "name": {
       "th": "วัคซีน",

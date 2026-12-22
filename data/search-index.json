@@ -76,6 +76,25 @@
     ]
   },
   {
+    "id": "aspirin",
+    "th": "แอสไพริน",
+    "en": "Aspirin",
+    "brands": [
+      "Aspent",
+      "Cardiprin",
+      "Aspirin GPO",
+      "Bayer Aspirin",
+      "Ascot"
+    ],
+    "synonyms": [
+      "ASA",
+      "กรดอะซิทิลซาลิไซลิก",
+      "Acetylsalicylic acid",
+      "แอสเพนท์",
+      "ยาต้านเกล็ดเลือด"
+    ]
+  },
+  {
     "id": "amoxicillin",
     "th": "อะม็อกซิซิลลิน",
     "en": "Amoxicillin",
@@ -292,6 +311,24 @@
       "Clindamycin hydrochloride",
       "Clindamycin phosphate",
       "ยาแก้สิวชนิดทา"
+    ]
+  },
+  {
+    "id": "metamizole",
+    "th": "เมตามิโซล (ไดไพโรน)",
+    "en": "Metamizole (dipyrone)",
+    "brands": [
+      "Novalgin",
+      "Nolotil",
+      "Baralgin",
+      "Dipirona"
+    ],
+    "synonyms": [
+      "ไดไพโรน",
+      "Dipyrone",
+      "Metamizole",
+      "โนวาลจิน",
+      "ยาแก้ปวดที่ถูกเพิกถอน"
     ]
   },
   {

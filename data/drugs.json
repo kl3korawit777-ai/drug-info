@@ -1341,6 +1341,261 @@
     }
   },
   {
+    "id": "aspirin",
+    "name": {
+      "th": "แอสไพริน",
+      "en": "Aspirin"
+    },
+    "category": "nsaids",
+    "status": "draft",
+    "brandNames": [
+      "Aspent",
+      "Cardiprin",
+      "Aspirin GPO",
+      "Bayer Aspirin",
+      "Ascot"
+    ],
+    "synonyms": [
+      "ASA",
+      "กรดอะซิทิลซาลิไซลิก",
+      "Acetylsalicylic acid",
+      "แอสเพนท์",
+      "ยาต้านเกล็ดเลือด"
+    ],
+    "properties": {
+      "th": "แอสไพรินเป็น NSAID ตัวแรกของโลก แต่ทุกวันนี้บทบาทหลักไม่ใช่ยาแก้ปวดแล้ว กลับเป็นยาต้านเกล็ดเลือดขนาดต่ำสำหรับป้องกันหัวใจขาดเลือดและอัมพาต ความต่างอยู่ที่กลไก: NSAID ตัวอื่นจับกับเอนไซม์ COX แบบชั่วคราวแล้วหลุดออก แต่แอสไพรินเติมหมู่อะซิทิลเข้าไปที่เอนไซม์อย่างถาวร เกล็ดเลือดซึ่งไม่มีนิวเคลียสจึงสร้างเอนไซม์ใหม่ไม่ได้ตลอดอายุของมันราว 7–10 วัน ยาวันละครั้งขนาดเล็กจึงกดการทำงานของเกล็ดเลือดได้ทั้งวัน",
+      "en": "Aspirin was the world's first NSAID, but its main role today is no longer as a painkiller — it is a low-dose antiplatelet drug for preventing heart attack and stroke. The difference is mechanistic: other NSAIDs bind COX reversibly and let go, while aspirin permanently acetylates the enzyme. Platelets have no nucleus and cannot make new enzyme, so a single small daily dose suppresses them for their whole 7–10 day lifespan."
+    },
+    "indications": {
+      "th": "ขนาดต่ำ (75–100 มก. ต่อวัน) ใช้ป้องกันหัวใจขาดเลือดซ้ำและอัมพาตซ้ำในผู้ที่เคยเป็นมาแล้ว ซึ่งเป็นข้อบ่งใช้ที่หลักฐานหนักแน่นที่สุด ส่วนขนาดสูง (300–1,000 มก.) ใช้แก้ปวดและลดไข้ได้ แต่ปัจจุบันมียาที่ปลอดภัยกว่าจึงไม่นิยมแล้ว การใช้ในผู้ที่ยังไม่เคยเป็นโรคหัวใจ (primary prevention) เป็นเรื่องที่ยังถกเถียงกันอยู่ และไม่ควรเริ่มเองโดยไม่ปรึกษาแพทย์",
+      "en": "Low dose (75–100 mg daily) prevents recurrent heart attack and stroke in people who have already had one — the indication with the strongest evidence. Higher doses (300–1,000 mg) relieve pain and fever, but safer drugs now exist, so this use has fallen away. Use in people with no established heart disease (primary prevention) remains contested and should not be started without a doctor."
+    },
+    "dosage": {
+      "th": "ป้องกันโรคหัวใจและหลอดเลือด: 75–100 มก. วันละครั้ง กินต่อเนื่องระยะยาว ควรกินหลังอาหารทันทีและดื่มน้ำตาม ห้ามเคี้ยวหรือบดเม็ดชนิดเคลือบลำไส้ แก้ปวดลดไข้ในผู้ใหญ่: 300–600 มก. ทุก 4–6 ชั่วโมง ไม่เกิน 4 กรัมต่อวัน ซึ่งเป็นขนาดที่ไม่ค่อยใช้แล้ว **ห้ามใช้ในเด็กและวัยรุ่นอายุต่ำกว่า 18 ปีที่มีไข้จากไวรัส** ขนาดที่แน่นอนต้องดูฉลากผลิตภัณฑ์หรือตามที่แพทย์สั่ง",
+      "en": "Cardiovascular prevention: 75–100 mg once daily, taken long term, straight after food with water; do not chew or crush enteric-coated tablets. Pain and fever in adults: 300–600 mg every 4–6 hours, no more than 4 g a day — a dose now rarely used. **Not for children or adolescents under 18 with a viral fever.** Follow the product label or your doctor's instructions for the exact dose."
+    },
+    "sideEffects": {
+      "th": "ระคายกระเพาะ แสบท้อง คลื่นไส้ และเลือดออกง่าย เช่น ช้ำง่าย เลือดกำเดา หรือเลือดออกนานกว่าปกติเมื่อมีบาดแผล การศึกษาในผู้เริ่มใช้แอสไพรินขนาดต่ำ 199,079 คนในสหราชอาณาจักร ติดตามนาน 5.4 ปี พบเลือดออกทางเดินอาหารส่วนล่าง 1.68 ต่อ 1,000 คน-ปี (95% CI 1.60–1.75) ซึ่งมากกว่าทางเดินอาหารส่วนบนที่ 0.97 ต่อ 1,000 คน-ปี (95% CI 0.91–1.02) แต่กรณีส่วนบนรุนแรงกว่าและต้องนอนโรงพยาบาลมากกว่า",
+      "en": "Stomach irritation, heartburn, nausea, and easy bleeding — bruising, nosebleeds, or wounds bleeding longer than usual. A UK study of 199,079 new low-dose aspirin users followed for a median 5.4 years found lower gastrointestinal bleeding at 1.68 per 1,000 person-years (95% CI 1.60–1.75), more than upper gastrointestinal bleeding at 0.97 per 1,000 person-years (95% CI 0.91–1.02) — though the upper events were more severe and more often needed hospital admission."
+    },
+    "warnings": {
+      "th": "**ห้ามให้เด็กและวัยรุ่นที่มีไข้จากไวรัส โดยเฉพาะไข้หวัดใหญ่และอีสุกอีใส** เพราะเสี่ยงต่อกลุ่มอาการราย (Reye's syndrome) ซึ่งทำให้สมองบวมและตับวาย การเฝ้าระวังในสหรัฐฯ ปี 2524–2540 พบผู้ป่วยอายุต่ำกว่า 18 ปี 1,207 ราย อัตราเสียชีวิตรวม 31% หลังเริ่มเตือนเรื่องซาลิไซเลตในปี 2523 จำนวนผู้ป่วยลดจากจุดสูงสุด 555 รายในปีนั้น เหลือไม่เกิน 36 รายต่อปีตั้งแต่ปี 2530 เป็นต้นมา จึงเป็นเหตุผลที่ยาแก้ไข้สำหรับเด็กในไทยใช้พาราเซตามอลหรือไอบูโพรเฟนแทน นอกจากนี้ควรระวังในผู้ที่มีแผลในกระเพาะ โรคเลือดออกง่าย โรคหืดที่กำเริบจากแอสไพริน และควรหยุดยาก่อนผ่าตัดหรือถอนฟันตามที่แพทย์สั่ง",
+      "en": "**Do not give it to children or adolescents with a viral fever, above all influenza and chickenpox**, because of Reye's syndrome — brain swelling with liver failure. US surveillance from 1981 to 1997 recorded 1,207 cases under 18, with an overall case fatality of 31%. After the salicylate warnings began in 1980, cases fell from a peak of 555 that year to no more than 36 a year from 1987 onwards. This is why children's fever medicines in Thailand use paracetamol or ibuprofen instead. Take care, too, in anyone with peptic ulcer, a bleeding disorder, or aspirin-exacerbated asthma, and stop it before surgery or dental extraction as your doctor directs."
+    },
+    "summary": {
+      "th": "ยาเก่าแก่ที่สุดตัวหนึ่งที่ยังใช้อยู่ทุกวันนี้ แต่เปลี่ยนบทบาทจากยาแก้ปวดมาเป็นยาต้านเกล็ดเลือดขนาดต่ำ จุดที่ต้องรู้ให้แม่นมีสองข้อ: ห้ามใช้ในเด็กที่มีไข้จากไวรัส และถ้ากินไอบูโพรเฟนก่อนแอสไพรินในแต่ละวัน ไอบูโพรเฟนจะไปขวางฤทธิ์ต้านเกล็ดเลือดของแอสไพรินทั้งหมด",
+      "en": "One of the oldest drugs still in daily use, but its role has shifted from painkiller to low-dose antiplatelet. Two things matter most: never give it to a child with a viral fever, and if ibuprofen is taken before aspirin each day, it blocks aspirin's antiplatelet effect entirely."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "เติมหมู่อะซิทิลที่ซีรีน 530 ของเอนไซม์ COX-1 อย่างถาวร เกล็ดเลือดจึงสร้างเอนไซม์ใหม่ไม่ได้ตลอดอายุ 7–10 วัน",
+          "en": "It permanently acetylates serine 530 of COX-1, and platelets cannot replace the enzyme for their 7–10 day lifespan."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ในผู้ที่เคยเป็นโรคหลอดเลือดมาแล้ว ลดเหตุการณ์รุนแรงจาก 8.2% เหลือ 6.7% ต่อปี ส่วนในคนทั่วไปประโยชน์เล็กกว่ามาก",
+          "en": "In established vascular disease it cuts serious events from 8.2% to 6.7% a year; in people without it the benefit is far smaller."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "เพิ่มเลือดออกรุนแรงจาก 0.07% เป็น 0.10% ต่อปี และห้ามใช้เด็ดขาดในเด็กที่มีไข้จากไวรัส",
+          "en": "It raises major bleeding from 0.07% to 0.10% a year, and is absolutely contraindicated in children with a viral fever."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ไอบูโพรเฟนที่กินก่อนแอสไพรินขวางฤทธิ์ต้านเกล็ดเลือดจนหมด พาราเซตามอลไม่ขวาง",
+          "en": "Ibuprofen taken before aspirin blocks the antiplatelet effect completely; paracetamol does not."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่เคยหัวใจขาดเลือดหรืออัมพาตมาแล้ว ไม่เหมาะกับเด็ก และไม่ควรเริ่มกินเองเพื่อป้องกัน",
+          "en": "People who have already had a heart attack or stroke. Not for children, and not to be started on one's own for prevention."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Loll PJ, Picot D, Garavito RM (1995). The structural basis of aspirin activity inferred from the crystal structure of inactivated prostaglandin H2 synthase. Nat Struct Biol.",
+        "url": "https://doi.org/10.1038/nsb0895-637"
+      },
+      {
+        "cite": "Shimokawa T, Smith WL (1992). Prostaglandin endoperoxide synthase. The aspirin acetylation region. J Biol Chem.",
+        "url": "https://doi.org/10.1016/s0021-9258(19)49852-9"
+      },
+      {
+        "cite": "Antithrombotic Trialists' (ATT) Collaboration (2009). Aspirin in the primary and secondary prevention of vascular disease: collaborative meta-analysis of individual participant data from randomised trials. Lancet.",
+        "url": "https://doi.org/10.1016/S0140-6736%2809%2960503-1"
+      },
+      {
+        "cite": "Zheng SL, Roddick AJ (2019). Association of aspirin use for primary prevention with cardiovascular events and bleeding events: a systematic review and meta-analysis. JAMA. [มี correction: JAMA 2019;321(22):2245]",
+        "url": "https://doi.org/10.1001/jama.2018.20578"
+      },
+      {
+        "cite": "Belay ED, et al. (1999). Reye's syndrome in the United States from 1981 through 1997. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJM199905063401801"
+      },
+      {
+        "cite": "Cea Soriano L, et al. (2019). Incidence of upper and lower gastrointestinal bleeding in new users of low-dose aspirin. Clin Gastroenterol Hepatol.",
+        "url": "https://doi.org/10.1016/j.cgh.2018.05.061"
+      },
+      {
+        "cite": "Catella-Lawson F, et al. (2001). Cyclooxygenase inhibitors and the antiplatelet effects of aspirin. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa003199"
+      },
+      {
+        "cite": "Capone ML, et al. (2005). Pharmacodynamic interaction of naproxen with low-dose aspirin in healthy subjects. J Am Coll Cardiol.",
+        "url": "https://doi.org/10.1016/j.jacc.2005.01.045"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "การวิเคราะห์อภิมานจากข้อมูลผู้ป่วยรายบุคคลของ Antithrombotic Trialists' Collaboration แยกผลออกเป็นสองกลุ่มอย่างชัดเจน ในผู้ที่เคยเป็นโรคหลอดเลือดมาแล้ว (16 การทดลอง 17,000 คน) แอสไพรินลดเหตุการณ์หลอดเลือดรุนแรงจาก 8.2% เหลือ 6.7% ต่อปี (p<0.0001) ลดอัมพาตรวมจาก 2.54% เหลือ 2.08% ต่อปี (p=0.002) และลดเหตุการณ์หลอดเลือดหัวใจจาก 5.3% เหลือ 4.3% ต่อปี (p<0.0001) ส่วนในผู้ที่ยังไม่เคยเป็น (6 การทดลอง 95,000 คน) ประโยชน์เล็กกว่ามาก คือลดเหตุการณ์หลอดเลือดรุนแรงลง 12% จาก 0.57% เหลือ 0.51% ต่อปี มาจากการลดหัวใจขาดเลือดชนิดไม่เสียชีวิตเป็นหลัก ขณะที่อัตราตายจากหลอดเลือดไม่ต่างกัน (0.19% เทียบ 0.19%) คะแนนเต็มนี้จึงหมายถึงการใช้ในผู้ที่เคยเป็นโรคมาแล้ว ไม่ใช่การกินป้องกันเองในคนทั่วไป",
+      "en": "The Antithrombotic Trialists' Collaboration individual-participant meta-analysis separates the two settings sharply. In people with established vascular disease (16 trials, 17,000 people), aspirin cut serious vascular events from 8.2% to 6.7% a year (p<0.0001), total stroke from 2.54% to 2.08% (p=0.002) and coronary events from 5.3% to 4.3% (p<0.0001). In people without it (6 trials, 95,000 people) the benefit was far smaller: a 12% reduction in serious vascular events, 0.57% to 0.51% a year, driven mainly by non-fatal myocardial infarction, while vascular mortality did not differ (0.19% versus 0.19%). This full score therefore refers to secondary prevention, not to taking it on one's own initiative.",
+      "source": "https://doi.org/10.1016/S0140-6736(09)60503-1"
+    },
+    "safety": {
+      "score": 3,
+      "th": "คะแนนกลาง ๆ เพราะประโยชน์กับความเสี่ยงเดินมาด้วยกันเสมอ ข้อมูลจาก ATT พบว่าในผู้ที่ยังไม่เคยเป็นโรค แอสไพรินเพิ่มเลือดออกรุนแรงในทางเดินอาหารและนอกกะโหลกจาก 0.07% เป็น 0.10% ต่อปี (p<0.0001) และปัจจัยเสี่ยงของโรคหัวใจก็เป็นปัจจัยเสี่ยงของเลือดออกด้วย หมายความว่าคนที่จะได้ประโยชน์มากที่สุดก็คือคนที่เสี่ยงเลือดออกมากที่สุดเช่นกัน ส่วนการวิเคราะห์อภิมาน 13 การทดลอง ผู้เข้าร่วม 164,225 คน สรุปไปในทางเดียวกันว่าการใช้ในคนที่ยังไม่เป็นโรคลดเหตุการณ์หัวใจและหลอดเลือดได้จริงแต่เพิ่มเลือดออกรุนแรงด้วย (**งานชิ้นนี้มี correction ปี 2562 เพราะลืมใส่การทดลอง 2 เรื่องในการวิเคราะห์ผลลัพธ์หลัก ตัวเลขที่แน่นอนจึงต้องอ่านฉบับแก้ไข**) ส่วนในเด็กที่มีไข้จากไวรัสถือว่าห้ามใช้ ไม่ใช่แค่ระวัง",
+      "en": "A middling score, because benefit and risk always travel together. The ATT data show that in people without established disease, aspirin raised major gastrointestinal and extracranial bleeds from 0.07% to 0.10% a year (p<0.0001), and the risk factors for coronary disease were also risk factors for bleeding — meaning those who stand to gain most are also those most likely to bleed. A meta-analysis of 13 trials and 164,225 participants reached the same conclusion for primary prevention: fewer cardiovascular events, more major bleeding (**this paper carries a 2019 correction, because two trials were omitted from the primary outcome analysis, so the exact figures must be read in the corrected version**). In children with a viral fever it is contraindicated, not merely cautioned.",
+      "source": "https://doi.org/10.1016/S0140-6736(09)60503-1"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาที่สำคัญที่สุดของแอสไพรินไม่ใช่เรื่องระดับยาในเลือด แต่เป็นการแย่งที่กันบนเอนไซม์ COX-1 ในเกล็ดเลือด ยาที่ไปนั่งทับตำแหน่งนั้นก่อนจะกันไม่ให้แอสไพรินเข้าไปเติมหมู่อะซิทิล ผลคือฤทธิ์ป้องกันหัวใจหายไปโดยที่ผู้ป่วยไม่รู้ตัวเลย เพราะไม่มีอาการอะไรบอก",
+      "en": "Aspirin's most important interaction is not about blood levels but about competition for the COX-1 site inside platelets. A drug that occupies that site first keeps aspirin from acetylating it, and the cardioprotective effect disappears with nothing to signal it, because there are no symptoms.",
+      "list": [
+        {
+          "with": {
+            "th": "ไอบูโพรเฟน",
+            "en": "Ibuprofen"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ถ้ากินไอบูโพรเฟนก่อนแอสไพรินในแต่ละวัน ฤทธิ์ต้านเกล็ดเลือดของแอสไพรินจะถูกขวางจนหมด ถ้าจำเป็นต้องใช้ทั้งคู่ ให้กินแอสไพรินก่อนอย่างน้อย 2 ชั่วโมง",
+            "en": "Taking ibuprofen before aspirin each day blocks aspirin's antiplatelet effect completely. If both are needed, take aspirin at least two hours first."
+          },
+          "evidence": {
+            "th": "การทดลองในอาสาสมัคร พบว่าการให้ไอบูโพรเฟน 400 มก. ก่อนแอสไพริน 81 มก. ขวางการยับยั้ง thromboxane B2 และการเกาะกลุ่มของเกล็ดเลือด ขณะที่การให้แอสไพรินก่อน 2 ชั่วโมงไม่ถูกขวาง การให้ไอบูโพรเฟนหลายครั้งต่อวันก็ขวางเช่นกัน",
+            "en": "In a volunteer trial, ibuprofen 400 mg given before aspirin 81 mg blocked the inhibition of thromboxane B2 and of platelet aggregation, while giving aspirin two hours first did not. Multiple daily ibuprofen doses also blocked it."
+          }
+        },
+        {
+          "with": {
+            "th": "นาพรอกเซน",
+            "en": "Naproxen"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "รบกวนฤทธิ์ต้านเกล็ดเลือดของแอสไพรินเช่นเดียวกับไอบูโพรเฟน และการเว้นระยะ 2 ชั่วโมงอาจไม่พอ",
+            "en": "It interferes with aspirin's antiplatelet effect as ibuprofen does, and a two-hour gap may not be enough."
+          },
+          "evidence": {
+            "th": "ในอาสาสมัครสุขภาพดี การบ่มเกล็ดเลือดกับนาพรอกเซนก่อนเติมแอสไพรินลดการยับยั้ง thromboxane B2 แบบถาวรลง และการฟื้นตัวของ COX-1 ที่เร็วผิดปกติสนับสนุนว่ามีปฏิกิริยาทางเภสัชพลศาสตร์จริง",
+            "en": "In healthy volunteers, incubating platelets with naproxen before adding aspirin reduced aspirin's irreversible inhibition of thromboxane B2, and the unusually rapid recovery of COX-1 activity supported a real pharmacodynamic interaction."
+          }
+        },
+        {
+          "with": {
+            "th": "เมตามิโซล (ไดไพโรน)",
+            "en": "Metamizole (dipyrone)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ขวางฤทธิ์ต้านเกล็ดเลือดของแอสไพรินเหมือนกัน แต่ป้องกันได้ด้วยการกินแอสไพรินก่อน ยานี้ถูกเพิกถอนทะเบียนในไทยแล้ว จึงสำคัญเฉพาะกับผู้ที่ได้ยามาจากต่างประเทศ",
+            "en": "It blocks aspirin's antiplatelet effect too, but taking aspirin first prevents it. The drug's registration has been revoked in Thailand, so this matters mainly for people who obtained it abroad."
+          },
+          "evidence": {
+            "th": "ในอาสาสมัครสุขภาพดี 12 คน การกินแอสไพริน 100 มก. ต่อวันก่อนเมตามิโซล 750 มก. ต่อวัน ป้องกันการถูกขวางได้ และการทดลองแบบไขว้ในอาสาสมัคร 4 คนยืนยันว่าการขวางนี้ย้อนกลับได้",
+            "en": "In 12 healthy volunteers, taking aspirin 100 mg daily before metamizole 750 mg daily prevented the blockade, and a crossover study in four volunteers confirmed the inhibition is reversible."
+          }
+        },
+        {
+          "with": {
+            "th": "พาราเซตามอล",
+            "en": "Paracetamol"
+          },
+          "level": "ok",
+          "plain": {
+            "th": "ไม่รบกวนฤทธิ์ต้านเกล็ดเลือดของแอสไพริน จึงเป็นยาแก้ปวดลดไข้ที่เหมาะที่สุดสำหรับผู้ที่กินแอสไพรินขนาดต่ำอยู่",
+            "en": "It does not interfere with aspirin's antiplatelet effect, making it the best painkiller and antipyretic for anyone on low-dose aspirin."
+          },
+          "evidence": {
+            "th": "ในการทดลองเดียวกัน การให้พาราเซตามอล 1,000 มก. ไม่ว่าก่อนหรือหลังแอสไพริน ไม่กระทบการยับยั้ง thromboxane B2 และการเกาะกลุ่มของเกล็ดเลือด",
+            "en": "In the same trial, paracetamol 1,000 mg given either before or after aspirin did not affect the inhibition of thromboxane B2 or platelet aggregation."
+          }
+        },
+        {
+          "with": {
+            "th": "ไดโคลฟีแนคและเซเลโคซิบ",
+            "en": "Diclofenac and celecoxib"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ไม่พบว่าขวางฤทธิ์ต้านเกล็ดเลือดของแอสไพริน แต่ยังเพิ่มความเสี่ยงเลือดออกทางเดินอาหารเมื่อใช้ร่วมกัน",
+            "en": "Neither blocks aspirin's antiplatelet effect, but using them together still raises the risk of gastrointestinal bleeding."
+          },
+          "evidence": {
+            "th": "ในการทดลองเดียวกัน ไดโคลฟีแนคชนิดออกฤทธิ์เนิ่นและยายับยั้ง COX-2 ไม่กระทบเภสัชพลศาสตร์ของแอสไพริน",
+            "en": "In the same trial, delayed-release diclofenac and a COX-2 inhibitor did not affect aspirin's pharmacodynamics."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาต้านการแข็งตัวของเลือด",
+            "en": "Anticoagulants"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกับวาร์ฟารินหรือยาต้านการแข็งตัวกลุ่มใหม่เพิ่มความเสี่ยงเลือดออกอย่างชัดเจน ต้องให้แพทย์ชั่งน้ำหนักเป็นราย ๆ ไป",
+            "en": "Combined with warfarin or a direct oral anticoagulant it clearly raises bleeding risk, and a doctor must weigh it case by case."
+          },
+          "evidence": {
+            "th": "เป็นผลรวมของกลไกสองอย่างที่กดการห้ามเลือดคนละขั้นตอน ไม่ใช่ปฏิกิริยาทางระดับยา",
+            "en": "This is the additive effect of two mechanisms acting at different steps of haemostasis, not a blood-level interaction."
+          }
+        }
+      ],
+      "note": {
+        "th": "ถ้าจำเป็นต้องกิน NSAID ร่วมกับแอสไพรินขนาดต่ำ ให้ปรึกษาเภสัชกรเรื่องลำดับและเวลาที่กิน เพราะลำดับสำคัญกว่าขนาดยา",
+        "en": "If an NSAID must be taken alongside low-dose aspirin, ask a pharmacist about the order and timing — the order matters more than the dose."
+      },
+      "source": "https://doi.org/10.1056/NEJMoa003199"
+    },
+    "price": {
+      "range": {
+        "th": "ประมาณ 1–3 บาทต่อเม็ด ชนิด 81 มก. จัดเป็นยาที่ถูกที่สุดกลุ่มหนึ่ง",
+        "en": "About 1–3 baht per 81 mg tablet, among the cheapest medicines available"
+      },
+      "level": 1
+    }
+  },
+  {
     "id": "amoxicillin",
     "name": {
       "th": "อะม็อกซิซิลลิน",
@@ -4007,6 +4262,215 @@
         "en": "0.15–0.45 USD/capsule"
       },
       "level": 2
+    }
+  },
+  {
+    "id": "metamizole",
+    "name": {
+      "th": "เมตามิโซล (ไดไพโรน)",
+      "en": "Metamizole (dipyrone)"
+    },
+    "category": "other-analgesics",
+    "status": "draft",
+    "brandNames": [
+      "Novalgin",
+      "Nolotil",
+      "Baralgin",
+      "Dipirona"
+    ],
+    "synonyms": [
+      "ไดไพโรน",
+      "Dipyrone",
+      "Metamizole",
+      "โนวาลจิน",
+      "ยาแก้ปวดที่ถูกเพิกถอน"
+    ],
+    "properties": {
+      "th": "ยาแก้ปวดลดไข้ที่แรงมาก แต่มีลักษณะแปลกคือไม่มีฤทธิ์ต้านการอักเสบและระคายกระเพาะน้อย ต่างจาก NSAID ทั่วไป จึงเชื่อกันว่ากลไกไม่เหมือนกัน **ยานี้ถูกเพิกถอนทะเบียนตำรับยาในประเทศไทยแล้ว** ตามคำสั่งกระทรวงสาธารณสุขที่ 442/2550 ลงวันที่ 16 พฤษภาคม 2550 ซึ่งเพิกถอนตำรับยาสำหรับมนุษย์ที่มีไดไพโรนเป็นส่วนประกอบทั้งหมด 183 ตำรับ ข้อมูลหน้านี้จึงมีไว้เพื่อการศึกษาและเพื่อให้รู้จักยาที่อาจพบในต่างประเทศ ไม่ใช่คำแนะนำให้ใช้",
+      "en": "A very strong analgesic and antipyretic with an unusual profile: no anti-inflammatory effect and little stomach irritation, unlike ordinary NSAIDs, which suggests a different mechanism. **Its drug registration has been revoked in Thailand** under Ministry of Public Health order 442/2550 of 16 May 2007, which revoked all 183 registered human products containing dipyrone. This page is therefore educational — so the drug can be recognised if met abroad — and is not a recommendation to use it."
+    },
+    "indications": {
+      "th": "ในประเทศที่ยังใช้อยู่ เช่น สเปน เยอรมนี บราซิล และเม็กซิโก ใช้แก้ปวดหลังผ่าตัด ปวดนิ่วในไต ปวดจากมะเร็ง และลดไข้สูงที่ยาอื่นเอาไม่อยู่ **ในประเทศไทยไม่มีข้อบ่งใช้ เพราะถูกเพิกถอนทะเบียนแล้ว** ผู้ที่ได้ยานี้มาจากต่างประเทศควรปรึกษาแพทย์หรือเภสัชกรก่อนใช้",
+      "en": "In countries that still use it — Spain, Germany, Brazil, Mexico — it treats postoperative pain, renal colic, cancer pain, and high fever that other drugs cannot control. **In Thailand it has no indication, because its registration has been revoked.** Anyone who obtained it abroad should speak to a doctor or pharmacist before taking it."
+    },
+    "dosage": {
+      "th": "หน้านี้ไม่ให้ขนาดยาสำหรับนำไปใช้ เพราะยาถูกเพิกถอนทะเบียนในไทยแล้ว และความเสี่ยงหลักคือการกดไขกระดูกซึ่งไม่ขึ้นกับขนาดยาและคาดเดาไม่ได้ ขนาดที่ใช้ในงานวิจัยคือชนิดกิน 500–1,000 มก. ต่อครั้ง และฉีดเข้ากล้าม 2,000 มก. ซึ่งบันทึกไว้เพื่ออ้างอิงงานวิจัยเท่านั้น ผู้ที่มียานี้อยู่ควรปรึกษาแพทย์",
+      "en": "This page does not give a dose to follow, because the drug's registration has been revoked in Thailand and its main risk — bone-marrow suppression — is unpredictable and not dose-related. Doses used in research were 500–1,000 mg orally and 2,000 mg intramuscularly, recorded here only to make the studies readable. Anyone holding the drug should speak to a doctor."
+    },
+    "sideEffects": {
+      "th": "อาการที่พบบ่อยและไม่รุนแรงคือปากแห้งและง่วงซึม โดยเฉพาะเมื่อให้ทางหลอดเลือดดำ และปวดบริเวณที่ฉีด ส่วนอาการทั่วไปในระยะสั้นนั้นงานวิจัยพบว่าไม่ต่างจากยาหลอก พาราเซตามอล หรือ NSAID และพบน้อยกว่ายากลุ่มโอปิออยด์ (RR 0.79; 95% CI 0.79–0.96) ปัญหาอยู่ที่อาการรุนแรงซึ่งพบน้อยมากจนการทดลองขนาดเล็กจับไม่ได้",
+      "en": "The common, mild effects are dry mouth and drowsiness — particularly with intravenous use — and injection-site pain. For short-term use the trials found ordinary adverse events no different from placebo, paracetamol or NSAIDs, and fewer than with opioids (RR 0.79; 95% CI 0.79–0.96). The problem lies with the severe effects, too rare for small trials to detect."
+    },
+    "warnings": {
+      "th": "**เหตุผลที่ยานี้ถูกเพิกถอนในไทยคืออาการข้างเคียงร้ายแรงทางเลือด** ได้แก่ ภาวะเม็ดเลือดขาวชนิดนิวโทรฟิลต่ำรุนแรง (agranulocytosis) ภาวะไขกระดูกฝ่อ (aplastic anemia) การกดไขกระดูก และภาวะช็อกจากการแพ้ (anaphylactic shock) อาการเหล่านี้คาดเดาไม่ได้ ไม่ขึ้นกับขนาดยา และถึงแก่ชีวิตได้ การทบทวนรายงานในสวีเดนประเมินว่าอุบัติการณ์ของ agranulocytosis อยู่ที่อย่างน้อย 1 ต่อ 1,439 ใบสั่งยา (95% CI 1:850 ถึง 1:4,684) ซึ่งสูงกว่าที่เคยประเมินกันไว้มาก และ 92% ของผู้ป่วยเกิดอาการภายใน 2 เดือนแรกของการใช้ยา หากใช้ยานี้แล้วมีไข้ เจ็บคอ หรือแผลในปากที่ไม่หาย ต้องหยุดยาและไปพบแพทย์เพื่อตรวจเลือดทันที",
+      "en": "**The reason Thailand revoked this drug is its severe blood reactions**: agranulocytosis, aplastic anaemia, bone-marrow suppression and anaphylactic shock. They are unpredictable, not dose-related, and can be fatal. A Swedish review of reports estimated the incidence of agranulocytosis at at least 1 per 1,439 prescriptions (95% CI 1:850 to 1:4,684) — far higher than earlier estimates — and 92% of the blood dyscrasias appeared within the first two months of treatment. Anyone taking it who develops fever, a sore throat, or mouth ulcers that will not heal must stop and get a blood count at once."
+    },
+    "summary": {
+      "th": "ยาแก้ปวดลดไข้ที่ได้ผลดีมากและราคาถูก แต่ถูกเพิกถอนทะเบียนในประเทศไทยตั้งแต่ปี 2550 เพราะอาจทำให้ไขกระดูกหยุดสร้างเม็ดเลือดขาวแบบคาดเดาไม่ได้จนเสียชีวิต หลายประเทศยังใช้อยู่ หน้านี้จึงมีไว้ให้รู้จักยาตัวนี้ ไม่ใช่เพื่อแนะนำให้ใช้",
+      "en": "A cheap and very effective painkiller and antipyretic, but its registration was revoked in Thailand in 2007 because it can unpredictably shut down white-cell production in the bone marrow, sometimes fatally. Many countries still use it, so this page exists to make it recognisable, not to recommend it."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "สารที่ร่างกายเปลี่ยนจากตัวยาไม่ได้จับที่ตำแหน่งออกฤทธิ์ของ COX ตรง ๆ แต่ไปดึงอนุมูลอิสระที่เอนไซม์ต้องใช้เริ่มปฏิกิริยา จึงไม่มีฤทธิ์ต้านการอักเสบ",
+          "en": "Its active metabolites do not bind the COX active site directly but sequester the radicals the enzyme needs to start working — which is why it has no anti-inflammatory effect."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ขนาด 500 มก. ครั้งเดียวบรรเทาปวดหลังผ่าตัดได้อย่างน้อยครึ่งหนึ่งในกว่า 70% ของผู้ป่วย NNT 2.4",
+          "en": "A single 500 mg dose gives at least half pain relief after surgery in over 70% of patients, NNT 2.4."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ถูกเพิกถอนทะเบียนในไทยปี 2550 เพราะอาจทำให้เม็ดเลือดขาวต่ำรุนแรงและไขกระดูกฝ่อจนเสียชีวิต",
+          "en": "Revoked in Thailand in 2007 because it can cause fatal agranulocytosis and aplastic anaemia."
+        },
+        "score": 1
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ลบล้างฤทธิ์ต้านเกล็ดเลือดของแอสไพริน และเร่งการทำลายยาที่ผ่านเอนไซม์ CYP2B6",
+          "en": "It nullifies aspirin's antiplatelet effect and speeds the clearance of CYP2B6 substrates."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ไม่มีข้อบ่งใช้ในประเทศไทย หน้านี้มีไว้เพื่อการศึกษาและเพื่อให้รู้จักยาที่อาจพบในต่างประเทศ",
+          "en": "No indication in Thailand; this page is educational, so the drug can be recognised if met abroad."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Pierre SC, et al. (2007). Inhibition of cyclooxygenases by dipyrone. Br J Pharmacol.",
+        "url": "https://doi.org/10.1038/sj.bjp.0707239"
+      },
+      {
+        "cite": "Crunfli F, Vilela FC, Giusti-Paiva A (2015). Cannabinoid CB1 receptors mediate the effects of dipyrone. Clin Exp Pharmacol Physiol.",
+        "url": "https://doi.org/10.1111/1440-1681.12347"
+      },
+      {
+        "cite": "Hearn L, Derry S, Moore RA (2016). Single dose dipyrone (metamizole) for acute postoperative pain in adults. Cochrane Database Syst Rev.",
+        "url": "https://doi.org/10.1002/14651858.CD011421.pub2"
+      },
+      {
+        "cite": "Edwards JE, et al. (2002). Single dose dipyrone for acute renal colic pain. Cochrane Database Syst Rev.",
+        "url": "https://doi.org/10.1002/14651858.CD003867"
+      },
+      {
+        "cite": "Hedenmalm K, Spigset O (2002). Agranulocytosis and other blood dyscrasias associated with dipyrone (metamizole). Eur J Clin Pharmacol.",
+        "url": "https://doi.org/10.1007/s00228-002-0465-2"
+      },
+      {
+        "cite": "Kötter T, et al. (2015). Metamizole-associated adverse events: a systematic review and meta-analysis. PLoS One.",
+        "url": "https://doi.org/10.1371/journal.pone.0122918"
+      },
+      {
+        "cite": "Polzin A, et al. (2015). Prevention of dipyrone (metamizole) induced inhibition of aspirin antiplatelet effects. Thromb Haemost.",
+        "url": "https://doi.org/10.1160/TH14-11-0922"
+      },
+      {
+        "cite": "Qin WJ, et al. (2012). Rapid clinical induction of bupropion hydroxylation by metamizole in healthy Chinese men. Br J Clin Pharmacol.",
+        "url": "https://doi.org/10.1111/j.1365-2125.2012.04304.x"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "การทบทวนของ Cochrane รวม 8 การทดลอง ผู้เข้าร่วม 809 คน พบว่าผู้ที่ได้ยาชนิดกินขนาด 500 มก. ครั้งเดียวหลังผ่าตัด มากกว่า 70% บรรเทาปวดได้อย่างน้อยครึ่งหนึ่งในช่วง 4–6 ชั่วโมง เทียบกับ 30% ในกลุ่มยาหลอก คิดเป็น NNT 2.4 (95% CI 1.8–3.1) ซึ่งถือว่าดีมากสำหรับยาแก้ปวดครั้งเดียว และผู้ที่ต้องใช้ยาแก้ปวดเสริมมีเพียง 7% เทียบกับ 34% ในกลุ่มยาหลอก ส่วนในอาการปวดนิ่วในไต การทบทวน 11 การทดลอง ผู้ป่วย 1,053 คน พบว่าได้ผลใกล้เคียงยาแก้ปวดตัวอื่น แต่การฉีดเข้ากล้ามได้ผลน้อยกว่าไดโคลฟีแนค 75 มก. และการฉีดเข้าหลอดเลือดดำได้ผลดีกว่าการฉีดเข้ากล้าม",
+      "en": "A Cochrane review of 8 trials and 809 participants found that over 70% of people given a single oral 500 mg dose after surgery achieved at least half pain relief over four to six hours, against about 30% on placebo — an NNT of 2.4 (95% CI 1.8–3.1), which is very good for a single analgesic dose — and only 7% needed rescue medication against 34% on placebo. For renal colic, a review of 11 trials and 1,053 patients found efficacy similar to other analgesics, though intramuscular dipyrone was less effective than diclofenac 75 mg, and intravenous dosing worked better than intramuscular.",
+      "source": "https://doi.org/10.1002/14651858.CD011421.pub2"
+    },
+    "safety": {
+      "score": 1,
+      "th": "คะแนนต่ำที่สุดเพราะเป็นยาที่ถูกเพิกถอนทะเบียนในไทยด้วยเหตุผลด้านความปลอดภัยโดยตรง ประเด็นสำคัญคือข้อมูลสองชุดดูเหมือนขัดกันแต่ไม่ได้ขัดกันจริง การวิเคราะห์อภิมาน 79 การทดลอง ผู้ป่วยเกือบ 4,000 คน ที่ใช้ยาระยะสั้นไม่เกิน 2 สัปดาห์ในโรงพยาบาล สรุปว่าปลอดภัยพอ ๆ กับยาแก้ปวดที่ใช้กันทั่วไป และไม่พบ agranulocytosis หรือการเสียชีวิตเลยสักราย แต่นั่นเป็นเพราะเหตุการณ์นี้พบน้อยเกินกว่าที่การทดลองขนาดนี้จะจับได้ ขณะที่ข้อมูลจากการเฝ้าระวังรายงานจริงในสวีเดนประเมินอุบัติการณ์ไว้ที่อย่างน้อย 1 ต่อ 1,439 ใบสั่งยา บทเรียนคือการทดลองที่ไม่พบเหตุการณ์ ไม่เท่ากับการพิสูจน์ว่าไม่มีเหตุการณ์",
+      "en": "The lowest score, because this is a drug Thailand revoked for safety reasons directly. The key point is that two bodies of evidence look contradictory but are not. A meta-analysis of 79 trials and almost 4,000 patients using the drug short-term, under two weeks, in hospital concluded it is about as safe as other widely used analgesics, with no agranulocytosis and no deaths reported at all — but that is because the event is too rare for trials of that size to catch. Swedish spontaneous-reporting surveillance, meanwhile, estimated the incidence at at least 1 per 1,439 prescriptions. The lesson is that trials finding no events are not proof that there are none.",
+      "source": "https://doi.org/10.1007/s00228-002-0465-2"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาที่มีหลักฐานชัดที่สุดคือการขวางฤทธิ์ต้านเกล็ดเลือดของแอสไพริน ซึ่งอันตรายเป็นพิเศษเพราะผู้ป่วยโรคหัวใจที่กินแอสไพรินอยู่จะเสียการป้องกันไปโดยไม่มีอาการเตือน",
+      "en": "The best-evidenced interaction is the blockade of aspirin's antiplatelet effect, which is especially dangerous because a heart patient on aspirin loses that protection with no warning symptom.",
+      "list": [
+        {
+          "with": {
+            "th": "แอสไพริน",
+            "en": "Aspirin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลบล้างฤทธิ์ต้านเกล็ดเลือดของแอสไพรินในผู้ป่วยโรคหลอดเลือดหัวใจ ถ้าเลี่ยงไม่ได้จริง ๆ ต้องกินแอสไพรินก่อน",
+            "en": "It nullifies aspirin's antiplatelet effect in patients with coronary artery disease. If it truly cannot be avoided, aspirin must be taken first."
+          },
+          "evidence": {
+            "th": "ในผู้ป่วยโรคหลอดเลือดหัวใจ 36 คนที่ได้ทั้งสองตัว การเติมแอสไพรินในหลอดทดลองไม่สามารถแก้การถูกขวางได้หมด แต่ในอาสาสมัครสุขภาพดี 12 คน การกินแอสไพริน 100 มก. ต่อวันก่อนเมตามิโซล 750 มก. ต่อวัน ป้องกันการถูกขวางได้ และการทดลองแบบไขว้ยืนยันว่าผลนี้ย้อนกลับได้",
+            "en": "In 36 coronary patients taking both, adding aspirin in vitro did not fully overcome the blockade; but in 12 healthy volunteers, aspirin 100 mg daily taken before metamizole 750 mg daily prevented it, and a crossover study confirmed the effect is reversible."
+          }
+        },
+        {
+          "with": {
+            "th": "บูโพรพิออนและยาที่ผ่าน CYP2B6",
+            "en": "Bupropion and other CYP2B6 substrates"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เมตามิโซลเร่งการทำลายยาที่ผ่านเอนไซม์ CYP2B6 ทำให้ระดับยาเหล่านั้นลดลงภายในไม่กี่วัน",
+            "en": "Metamizole speeds the breakdown of drugs cleared by CYP2B6, lowering their levels within a few days."
+          },
+          "evidence": {
+            "th": "ในอาสาสมัครชายสุขภาพดี 16 คน การกินเมตามิโซล 1,500 มก. ต่อวันเพียง 4 วัน ลดพื้นที่ใต้กราฟของบูโพรพิออนลงเหลือ 0.695 เท่า และลดระดับยาสูงสุดเหลือ 0.400 เท่า โดยเกิดขึ้นในทุกกลุ่มพันธุกรรมของ CYP2B6",
+            "en": "In 16 healthy men, just four days of metamizole 1,500 mg daily cut bupropion's area under the curve to 0.695 of baseline and its peak level to 0.400, in every CYP2B6 genotype group."
+          }
+        },
+        {
+          "with": {
+            "th": "ยาที่กดไขกระดูก",
+            "en": "Other bone-marrow suppressants"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "การใช้ร่วมกับยาเคมีบำบัดหรือยาอื่นที่กดไขกระดูกเพิ่มความเสี่ยงเม็ดเลือดขาวต่ำรุนแรง",
+            "en": "Using it with chemotherapy or other marrow-suppressing drugs raises the risk of severe neutropenia."
+          },
+          "evidence": {
+            "th": "เป็นผลรวมของกลไกที่กดการสร้างเม็ดเลือดเหมือนกัน ไม่ใช่ปฏิกิริยาทางระดับยา",
+            "en": "This is the additive effect of two drugs suppressing blood-cell production, not a blood-level interaction."
+          }
+        }
+      ],
+      "note": {
+        "th": "ในไทยยานี้ถูกเพิกถอนทะเบียนแล้ว ปฏิกิริยาเหล่านี้จึงสำคัญเฉพาะกับผู้ที่ได้ยามาจากต่างประเทศหรือกำลังรักษาตัวในต่างประเทศ",
+        "en": "The drug's registration has been revoked in Thailand, so these interactions matter mainly for people who obtained it abroad or are being treated abroad."
+      },
+      "source": "https://doi.org/10.1160/TH14-11-0922"
+    },
+    "price": {
+      "range": {
+        "th": "ไม่มีขายในไทยเพราะถูกเพิกถอนทะเบียนตำรับยาแล้ว",
+        "en": "Not sold in Thailand, its drug registration having been revoked"
+      },
+      "level": 0
     }
   },
   {
