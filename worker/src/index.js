@@ -118,7 +118,7 @@ async function claudeAnswer(env, send, content, lang) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const stream = client.messages.stream({
     model: env.MODEL || "claude-haiku-5-5",
-    max_tokens: 1500,
+    max_tokens: 1000,
     output_config: { effort: "low" },
     system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content }]
