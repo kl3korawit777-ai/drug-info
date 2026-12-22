@@ -296,18 +296,27 @@
     var reviewed = d.status === "reviewed";
     foot.appendChild(el("span", "card-status " + (reviewed ? "is-reviewed" : "is-draft"),
       I18N.t(reviewed ? "statusReviewed" : "statusDraft")));
-    foot.appendChild(compareButton(d.id));
+    if (window.CompareStore.canCompare(d)) foot.appendChild(compareButton(d));
     card.appendChild(foot);
 
     return card;
   }
 
-  function compareButton(id) {
+  function compareButton(d) {
+    var id = d.id;
     var on = window.CompareStore.has(id);
     var btn = el("button", "card-compare" + (on ? " on" : ""), I18N.t(on ? "inCompare" : "addCompare"));
     btn.type = "button";
     btn.setAttribute("aria-pressed", on ? "true" : "false");
     btn.addEventListener("click", function () {
+      // A drug from another category starts a new comparison.
+      var picked = window.CompareStore.clean(drugs);
+      var first = picked.length && drugs.find(function (x) { return x.id === picked[0]; });
+      if (first && window.CompareStore.groupOf(first) !== window.CompareStore.groupOf(d)) {
+        window.CompareStore.set([id]);
+        render();
+        return;
+      }
       if (!window.CompareStore.toggle(id)) {
         btn.classList.add("shake");
         setTimeout(function () { btn.classList.remove("shake"); }, 400);
@@ -330,13 +339,16 @@
   function renderTray() {
     if (!trayEl) return;
     var lang = I18N.getLang();
-    var ids = window.CompareStore.get();
+    var ids = window.CompareStore.clean(drugs);
+    var first = ids.length && drugs.find(function (x) { return x.id === ids[0]; });
     var names = ids.map(function (id) {
       var d = drugs.find(function (x) { return x.id === id; });
       return d ? d.name[lang] || d.name.th : null;
     }).filter(Boolean);
     trayEl.hidden = names.length === 0;
-    trayNames.textContent = names.join(", ");
+    var grp = first && window.CompareStore.GROUPS[window.CompareStore.groupOf(first)];
+    var label = grp ? grp.name[lang] || grp.name.th : first ? getCategoryName(first.category) : "";
+    trayNames.textContent = (label ? "(" + label + ") " : "") + names.join(", ");
   }
 
   if (trayClear) {

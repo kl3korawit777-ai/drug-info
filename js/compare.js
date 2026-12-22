@@ -1,9 +1,14 @@
-// Compare page: pick up to 3 drugs and show them side by side.
+// Compare page: pick a category, then up to 3 of its drugs, side by side.
+// Vaccines are left out. Pain relievers are one group (see CompareStore.GROUPS),
+// and a group with a single drug has no tab.
 (function () {
   "use strict";
 
-  var drugs = [];
+  var drugs = [];      // comparable drugs only (no vaccines)
+  var cats = [];       // comparison groups with at least 2 drugs
+  var activeCat = null;
   var hint = "";
+  var catsEl = document.getElementById("compare-cats");
   var pickerEl = document.getElementById("compare-picker");
   var hintEl = document.getElementById("compare-hint");
   var tableEl = document.getElementById("compare-table");
@@ -24,6 +29,7 @@
     var ids = new URLSearchParams(window.location.search).get("ids");
     if (!ids) return;
     var known = drugs.map(function (d) { return d.id; });
+    // ids from another category than the first are dropped by clean() below
     window.CompareStore.set(ids.split(",").filter(function (id) { return known.indexOf(id) !== -1; }));
   }
 
@@ -58,10 +64,31 @@
     return td;
   }
 
+  function renderCats() {
+    var lang = I18N.getLang();
+    catsEl.innerHTML = "";
+    cats.forEach(function (c) {
+      var on = c.id === activeCat;
+      var b = el("button", "compare-cat" + (on ? " on" : ""), pick(c.name, lang));
+      b.appendChild(el("span", "compare-cat-n", "(" + c.count + ")"));
+      b.type = "button";
+      if (c.color) b.style.setProperty("--cat", c.color);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.addEventListener("click", function () {
+        if (c.id === activeCat) return;
+        activeCat = c.id;
+        window.CompareStore.clear();
+        hint = "";
+        render();
+      });
+      catsEl.appendChild(b);
+    });
+  }
+
   function renderPicker(ids) {
     var lang = I18N.getLang();
     pickerEl.innerHTML = "";
-    drugs.forEach(function (d) {
+    drugs.filter(function (d) { return window.CompareStore.groupOf(d) === activeCat; }).forEach(function (d) {
       var on = ids.indexOf(d.id) !== -1;
       var b = el("button", "compare-chip" + (on ? " on" : ""), (on ? "✓ " : "+ ") + pick(d.name, lang));
       b.type = "button";
@@ -121,7 +148,10 @@
   }
 
   function render() {
-    var ids = window.CompareStore.get();
+    var ids = window.CompareStore.clean(drugs).filter(function (id) {
+      return drugs.some(function (d) { return d.id === id && window.CompareStore.groupOf(d) === activeCat; });
+    });
+    renderCats();
     renderPicker(ids);
     hintEl.textContent = hint;
     renderTable(ids);
@@ -130,14 +160,32 @@
 
   I18N.onChange(render);
 
-  fetch("data/drugs.json")
-    .then(function (res) {
-      if (!res.ok) throw new Error("Failed to load data/drugs.json");
+  function load(url) {
+    return fetch(url).then(function (res) {
+      if (!res.ok) throw new Error("Failed to load " + url);
       return res.json();
-    })
-    .then(function (list) {
-      drugs = list;
+    });
+  }
+
+  Promise.all([load("data/drugs.json"), load("data/categories.json")])
+    .then(function (r) {
+      drugs = r[0].filter(window.CompareStore.canCompare);
+      var G = window.CompareStore.GROUPS, seen = {};
+      cats = [];
+      r[1].forEach(function (c) {
+        var gid = window.CompareStore.groupOf({ category: c.id });
+        if (seen[gid]) return;
+        seen[gid] = true;
+        var n = drugs.filter(function (d) { return window.CompareStore.groupOf(d) === gid; }).length;
+        cats.push({ id: gid, name: G[gid] ? G[gid].name : c.name, color: c.color, count: n });
+      });
+      cats = cats.filter(function (c) { return c.count >= 2; });
       readURL();
+      var ids = window.CompareStore.clean(drugs);
+      var first = ids.length && drugs.find(function (d) { return d.id === ids[0]; });
+      var fg = first && window.CompareStore.groupOf(first);
+      activeCat = fg && cats.some(function (c) { return c.id === fg; }) ? fg : (cats[0] && cats[0].id);
+      if (!first || fg !== activeCat) window.CompareStore.clear();
       render();
     })
     .catch(function (err) {
