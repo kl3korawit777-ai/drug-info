@@ -112,5 +112,186 @@
       "Zithro",
       "AZM"
     ]
+  },
+  {
+    "id": "amoxicillin-clavulanate",
+    "th": "อะม็อกซิซิลลิน/คลาวูลาเนต",
+    "en": "Amoxicillin/Clavulanate",
+    "brands": [
+      "Augmentin",
+      "Curam",
+      "Klavox",
+      "Amoksiklav",
+      "Bactoclav"
+    ],
+    "synonyms": [
+      "ออกเมนติน",
+      "โคอะม็อกซิคลาฟ",
+      "Co-amoxiclav",
+      "Amoxiclav",
+      "AMC"
+    ]
+  },
+  {
+    "id": "dicloxacillin",
+    "th": "ไดคลอกซาซิลลิน",
+    "en": "Dicloxacillin",
+    "brands": [
+      "Diclocil",
+      "Dicloxin",
+      "Staphcil",
+      "Dycill"
+    ],
+    "synonyms": [
+      "ไดคล็อกซาซิลลิน",
+      "ยาฆ่าเชื้อแผลหนอง",
+      "Dicloxacillin sodium",
+      "Anti-staphylococcal penicillin"
+    ]
+  },
+  {
+    "id": "cephalexin",
+    "th": "เซฟาเล็กซิน",
+    "en": "Cephalexin",
+    "brands": [
+      "Keflex",
+      "Ceporex",
+      "Cefalin",
+      "Sporidex",
+      "Ospexin"
+    ],
+    "synonyms": [
+      "เซฟาเลกซิน",
+      "เคฟเล็กซ์",
+      "Cefalexin",
+      "Keflex",
+      "ยาแคปซูลเขียว-ขาว"
+    ]
+  },
+  {
+    "id": "ceftriaxone",
+    "th": "เซฟไตรอะโซน",
+    "en": "Ceftriaxone",
+    "brands": [
+      "Rocephin",
+      "Cefaxone",
+      "Triaxone",
+      "Zefxon",
+      "Ceftrex"
+    ],
+    "synonyms": [
+      "เซฟไตรแอกโซน",
+      "โรเซฟิน",
+      "Ceftriaxone sodium",
+      "ยาฉีดแก้อักเสบ"
+    ]
+  },
+  {
+    "id": "clarithromycin",
+    "th": "คลาริโทรมัยซิน",
+    "en": "Clarithromycin",
+    "brands": [
+      "Klacid",
+      "Biaxin",
+      "Clarith",
+      "Claribid",
+      "Fromilid"
+    ],
+    "synonyms": [
+      "คลาริโธรมัยซิน",
+      "คลาซิด",
+      "Clarithromycin",
+      "ยาฆ่าเชื้อกระเพาะ"
+    ]
+  },
+  {
+    "id": "norfloxacin",
+    "th": "นอร์ฟลอกซาซิน",
+    "en": "Norfloxacin",
+    "brands": [
+      "Noroxin",
+      "Lexinor",
+      "Norflox",
+      "Uroflox"
+    ],
+    "synonyms": [
+      "นอร์ฟล็อกซาซิน",
+      "Norfloxacin",
+      "ยาแก้กระเพาะปัสสาวะอักเสบ"
+    ]
+  },
+  {
+    "id": "ciprofloxacin",
+    "th": "ซิโปรฟลอกซาซิน",
+    "en": "Ciprofloxacin",
+    "brands": [
+      "Cipro",
+      "Ciproxin",
+      "Ciprobay",
+      "Cifloxin",
+      "Ciprolet"
+    ],
+    "synonyms": [
+      "ไซโปรฟลอกซาซิน",
+      "ซิโปร",
+      "Ciprofloxacin hydrochloride",
+      "Cipro"
+    ]
+  },
+  {
+    "id": "levofloxacin",
+    "th": "ลีโวฟลอกซาซิน",
+    "en": "Levofloxacin",
+    "brands": [
+      "Cravit",
+      "Levaquin",
+      "Tavanic",
+      "Levoxin",
+      "Lebact"
+    ],
+    "synonyms": [
+      "เลโวฟลอกซาซิน",
+      "คราวิท",
+      "Levofloxacin hemihydrate",
+      "Respiratory quinolone"
+    ]
+  },
+  {
+    "id": "doxycycline",
+    "th": "ด็อกซีไซคลิน",
+    "en": "Doxycycline",
+    "brands": [
+      "Vibramycin",
+      "Doxymycin",
+      "Doxyhexal",
+      "Doxin",
+      "Unidox"
+    ],
+    "synonyms": [
+      "ดอกซีไซคลิน",
+      "ไวบรามัยซิน",
+      "Doxycycline hyclate",
+      "Doxycycline monohydrate",
+      "ยาแก้สิว"
+    ]
+  },
+  {
+    "id": "clindamycin",
+    "th": "คลินดามัยซิน",
+    "en": "Clindamycin",
+    "brands": [
+      "Dalacin C",
+      "Cleocin",
+      "Clindac",
+      "Clinda",
+      "Zindaclin"
+    ],
+    "synonyms": [
+      "คลินดามายซิน",
+      "ดาลาซิน",
+      "Clindamycin hydrochloride",
+      "Clindamycin phosphate",
+      "ยาแก้สิวชนิดทา"
+    ]
   }
 ]

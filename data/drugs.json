@@ -1378,13 +1378,13 @@
       "th": "ห้ามใช้ในผู้ที่เคยแพ้ยากลุ่ม β-lactam อย่างรุนแรง ไม่ควรใช้ในผู้ป่วยโรคโมโนนิวคลีโอซิส เพราะเกิดผื่นได้บ่อย อาจทำให้ท้องเสียรุนแรงจากเชื้อ Clostridioides difficile ได้แม้หยุดยาไปแล้วกว่า 2 เดือน ผู้ที่เคยถูกบันทึกว่าแพ้เพนิซิลลินส่วนใหญ่ไม่ได้แพ้จริง แต่การทดสอบต้องทำโดยแพทย์เท่านั้น ห้ามลองเอง",
       "en": "Do not use in anyone with a history of severe β-lactam allergy, and avoid it in infectious mononucleosis, where rash is common. It can cause severe Clostridioides difficile diarrhoea even more than two months after the last dose. Most people labelled penicillin-allergic are not truly allergic, but only a doctor may test this — never self-test."
     },
-    "properties": {
-      "th": "อะม็อกซิซิลลินทำลายการสร้างผนังเซลล์ของแบคทีเรีย โดยจับกับเอนไซม์ penicillin-binding protein (PBP) ที่ทำหน้าที่เชื่อมสาย peptidoglycan เข้าด้วยกัน งานในเชื้อ Escherichia coli พบว่ายากลุ่ม β-lactam ไม่ได้แค่หยุดเอนไซม์ แต่ทำให้เซลล์สร้างผนังใหม่แล้วย่อยทิ้งวนไปเรื่อย ๆ จนวัตถุดิบหมดและเซลล์ตาย (งานนี้ทดลองกับ mecillinam, cephalexin และ cefsulodin ไม่ได้ทดลองกับอะม็อกซิซิลลินโดยตรง) เชื้อดื้อยาได้ด้วยเอนไซม์ β-lactamase ที่ตัดวงแหวน β-lactam จึงมีสูตรผสม clavulanic acid เพื่อยับยั้งเอนไซม์นั้น ค่าครึ่งชีวิตราว 1 ชั่วโมง จึงต้องกินวันละหลายครั้ง",
-      "en": "Amoxicillin wrecks bacterial cell-wall construction by binding penicillin-binding proteins (PBPs), the enzymes that cross-link peptidoglycan strands. Work in Escherichia coli showed β-lactams do more than stall the enzyme: the cell keeps building wall material and degrading it in a futile cycle until its precursors run out and it dies (that study used mecillinam, cephalexin and cefsulodin, not amoxicillin itself). Bacteria resist it with β-lactamase enzymes that cut the β-lactam ring, which is why clavulanic acid is added to some products. Its half-life is about one hour, so it has to be taken several times a day."
-    },
     "summary": {
       "th": "ยาปฏิชีวนะตัวแรกที่แพทย์มักเลือกสำหรับการติดเชื้อแบคทีเรียที่พบบ่อย ได้ผลดี ราคาถูก และปลอดภัยพอจะใช้ในเด็กและหญิงตั้งครรภ์ จุดที่ต้องระวังที่สุดคือการแพ้ยา ไม่ใช่พิษต่ออวัยวะ องค์การอนามัยโลกจัดอยู่กลุ่ม Access ซึ่งเป็นกลุ่มที่ควรใช้เป็นตัวแรก",
       "en": "The antibiotic doctors usually reach for first in common bacterial infections — effective, cheap, and safe enough for children and pregnancy. The main thing to watch is allergy rather than organ toxicity. The WHO places it in the Access group, the group meant to be used first."
+    },
+    "properties": {
+      "th": "อะม็อกซิซิลลินทำลายการสร้างผนังเซลล์ของแบคทีเรีย โดยจับกับเอนไซม์ penicillin-binding protein (PBP) ที่ทำหน้าที่เชื่อมสาย peptidoglycan เข้าด้วยกัน งานในเชื้อ Escherichia coli พบว่ายากลุ่ม β-lactam ไม่ได้แค่หยุดเอนไซม์ แต่ทำให้เซลล์สร้างผนังใหม่แล้วย่อยทิ้งวนไปเรื่อย ๆ จนวัตถุดิบหมดและเซลล์ตาย (งานนี้ทดลองกับ mecillinam, cephalexin และ cefsulodin ไม่ได้ทดลองกับอะม็อกซิซิลลินโดยตรง) เชื้อดื้อยาได้ด้วยเอนไซม์ β-lactamase ที่ตัดวงแหวน β-lactam จึงมีสูตรผสม clavulanic acid เพื่อยับยั้งเอนไซม์นั้น ค่าครึ่งชีวิตราว 1 ชั่วโมง จึงต้องกินวันละหลายครั้ง",
+      "en": "Amoxicillin wrecks bacterial cell-wall construction by binding penicillin-binding proteins (PBPs), the enzymes that cross-link peptidoglycan strands. Work in Escherichia coli showed β-lactams do more than stall the enzyme: the cell keeps building wall material and degrading it in a futile cycle until its precursors run out and it dies (that study used mecillinam, cephalexin and cefsulodin, not amoxicillin itself). Bacteria resist it with β-lactamase enzymes that cut the β-lactam ring, which is why clavulanic acid is added to some products. Its half-life is about one hour, so it has to be taken several times a day."
     },
     "summaryTable": [
       {
@@ -1394,7 +1394,7 @@
         },
         "text": {
           "th": "จับกับ penicillin-binding protein ทำให้แบคทีเรียสร้างผนังเซลล์ไม่สำเร็จและตาย ฆ่าเฉพาะเชื้อที่กำลังแบ่งตัว",
-          "en": "Binds penicillin-binding proteins so bacteria fail to build their cell wall and die; it kills only bacteria that are dividing."
+          "en": "Binds penicillin-binding proteins so bacteria cannot finish their cell wall and die. It kills only dividing cells."
         }
       },
       {
@@ -1402,22 +1402,22 @@
           "th": "ประสิทธิภาพ",
           "en": "Efficacy"
         },
+        "score": 4,
         "text": {
           "th": "ดีกว่ายาหลอกชัดเจนในปอดอักเสบเด็ก และไม่ด้อยกว่ายาปฏิชีวนะอื่นในภาพรวม เป็นตัวเลือกแรกของ WHO",
-          "en": "Clearly better than placebo in childhood pneumonia and no worse than other antibiotics overall; a WHO first choice."
-        },
-        "score": 4
+          "en": "Clearly better than placebo in childhood pneumonia and no worse than other antibiotics overall. A WHO first-line choice."
+        }
       },
       {
         "label": {
           "th": "ความปลอดภัย",
           "en": "Safety"
         },
+        "score": 4,
         "text": {
           "th": "ปลอดภัยสำหรับคนส่วนใหญ่รวมถึงเด็กและหญิงตั้งครรภ์ ความเสี่ยงหลักคือการแพ้ยา ไม่ใช่พิษต่ออวัยวะ",
-          "en": "Safe for most people, including children and pregnancy; the main risk is allergy, not organ toxicity."
-        },
-        "score": 4
+          "en": "Safe for most people including children and pregnancy. The main risk is allergy, not organ toxicity."
+        }
       },
       {
         "label": {
@@ -1436,7 +1436,7 @@
         },
         "text": {
           "th": "ปอดอักเสบชุมชนไม่รุนแรงทั้งเด็กและผู้ใหญ่ คออักเสบจากสเตรปโตคอคคัส และหญิงตั้งครรภ์ที่จำเป็นต้องใช้ยาปฏิชีวนะ",
-          "en": "Non-severe community-acquired pneumonia in children and adults, strep throat, and pregnant women who need an antibiotic."
+          "en": "Non-severe community-acquired pneumonia in children and adults, streptococcal pharyngitis, and pregnancy when an antibiotic is needed."
         }
       }
     ],
@@ -1518,7 +1518,7 @@
           "level": "warn",
           "plain": {
             "th": "มีรายงานว่าค่า INR สูงขึ้น ทำให้เลือดออกง่ายกว่าปกติ ฉลากยาแนะนำให้ติดตามค่า INR ระหว่างใช้ยาปฏิชีวนะ",
-            "en": "INR rises have been reported, making bleeding more likely. The label advises monitoring INR while on the antibiotic."
+            "en": "Raised INR has been reported, which makes bleeding more likely. The label advises monitoring INR while the antibiotic is being taken."
           },
           "evidence": {
             "th": "ฉลากยาสหรัฐฯ (รายงานหลังออกสู่ตลาด)",
@@ -1533,7 +1533,7 @@
           "level": "warn",
           "plain": {
             "th": "อะม็อกซิซิลลินลดการขับเมโทเทรกเซตออกทางไต ทำให้ยาค้างในร่างกายนานขึ้น มีรายงานพิษรุนแรง 1 รายในผู้ที่ใช้เมโทเทรกเซตขนาดสูง",
-            "en": "Amoxicillin slows the kidneys' clearance of methotrexate, so it stays in the body longer. One case of severe toxicity was reported with high-dose methotrexate."
+            "en": "Amoxicillin slows the kidneys' clearance of methotrexate, so it lingers in the body. One case of severe toxicity was reported in a patient on high-dose methotrexate."
           },
           "evidence": {
             "th": "รายงานผู้ป่วยรายเดียว (อ่านเฉพาะบทคัดย่อ)",
@@ -1548,7 +1548,7 @@
           "level": "warn",
           "plain": {
             "th": "ใช้ร่วมกันแล้วเกิดผื่นบ่อยขึ้นกว่าใช้ยาตัวใดตัวหนึ่งเดี่ยว ๆ ไม่ใช่การแพ้ยารุนแรงเสมอไป แต่ควรแจ้งแพทย์เมื่อมีผื่น",
-            "en": "Rash is more common when the two are taken together than with either alone. It is not always a serious allergy, but tell a doctor if a rash appears."
+            "en": "Rash happens more often with the two together than with either alone. It is not necessarily a severe allergy, but any rash should be reported to a doctor."
           },
           "evidence": {
             "th": "ฉลากยาสหรัฐฯ",
@@ -1563,7 +1563,7 @@
           "level": "warn",
           "plain": {
             "th": "ทำให้ระดับอะม็อกซิซิลลินในเลือดสูงขึ้นและอยู่นานขึ้น บางครั้งแพทย์ใช้ผลนี้โดยตั้งใจ",
-            "en": "Raises amoxicillin blood levels and makes them last longer; doctors sometimes use this on purpose."
+            "en": "It pushes amoxicillin levels higher and makes them last longer. Doctors sometimes use this deliberately."
           },
           "evidence": {
             "th": "ฉลากยาสหรัฐฯ",
@@ -1578,7 +1578,7 @@
           "level": "ok",
           "plain": {
             "th": "ฉลากยาเตือนว่าอาจลดผลยาคุม แต่การทบทวน 29 การศึกษาไม่พบหลักฐานว่ายาปฏิชีวนะที่ไม่ใช่กลุ่ม rifamycin ลดผลยาคุมจริง",
-            "en": "The label warns it may reduce contraceptive effect, but a review of 29 studies found no evidence that non-rifamycin antibiotics actually do."
+            "en": "The label warns it may reduce contraceptive effect, but a review of 29 studies found no evidence that non-rifamycin antibiotics actually do so."
           },
           "evidence": {
             "th": "การทบทวนอย่างเป็นระบบ (อ่านเฉพาะบทคัดย่อ)",
@@ -1588,7 +1588,7 @@
       ],
       "note": {
         "th": "ข้อมูลส่วนหนึ่งมาจากฉลากยาของสหรัฐฯ ไม่ใช่เอกสารกำกับยาของไทย และบางรายการมาจากรายงานผู้ป่วยรายเดียว ซึ่งเป็นหลักฐานระดับต่ำ",
-        "en": "Part of this comes from the US label, not the Thai package insert, and some items rest on a single case report, which is low-level evidence."
+        "en": "Part of this comes from the US label rather than the Thai package insert, and some entries rest on a single case report, which is low-grade evidence."
       },
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8dba39df-5df8-31aa-e053-2a95a90adae1"
     },
@@ -1638,13 +1638,13 @@
       "th": "ควรหลีกเลี่ยงในผู้ที่มีช่วง QT ยาวหรือหัวใจเต้นผิดจังหวะ ผู้ที่มีโพแทสเซียมหรือแมกนีเซียมในเลือดต่ำ ผู้ที่เคยตับอักเสบจากยานี้ และผู้ป่วย myasthenia gravis ในทารกแรกเกิดสัมพันธ์กับภาวะกระเพาะส่วนปลายตีบ ทำให้ท้องเสียรุนแรงจากเชื้อ Clostridioides difficile ได้แม้หยุดยาไปแล้วกว่า 2 เดือน",
       "en": "Avoid it in long QT or arrhythmia, in low blood potassium or magnesium, in anyone who has had hepatitis from this drug, and in myasthenia gravis. In newborns it is linked to pyloric stenosis. It can cause severe Clostridioides difficile diarrhoea even more than two months after the last dose."
     },
-    "properties": {
-      "th": "อะซิโทรมัยซินรบกวนการสร้างโปรตีนของแบคทีเรีย โดยจับกับ 23S rRNA ของไรโบโซมหน่วยย่อย 50S ตรงอุโมงค์ที่สายเพปไทด์ใหม่ใช้ออกจากไรโบโซม ความเข้าใจเดิมคือยากลุ่มนี้อุดอุโมงค์และหยุดการสร้างโปรตีนทุกชนิด แต่หลักฐานใหม่ชี้ว่ายับยั้งแบบเลือก ขึ้นกับลำดับกรดอะมิโนของโปรตีนที่กำลังถูกสร้าง ผลหลักคือยับยั้งการเจริญของเชื้อมากกว่าฆ่าโดยตรง เชื้อดื้อยาที่สำคัญเกิดจากเอนไซม์ Erm ที่เติมหมู่เมทิลที่ตำแหน่ง A2058 ทำให้ยาจับไม่ได้",
-      "en": "Azithromycin disrupts bacterial protein synthesis by binding the 23S rRNA of the 50S ribosomal subunit, inside the tunnel a new peptide chain travels through on its way out. The old picture was that macrolides plug the tunnel and stop all protein synthesis; newer evidence shows the inhibition is selective, depending on the amino-acid sequence being made. The main effect is to stop bacteria growing rather than to kill them outright. The important resistance mechanism is the Erm enzyme, which methylates position A2058 so the drug can no longer bind."
-    },
     "summary": {
       "th": "ยาปฏิชีวนะที่กินเป็นคอร์สสั้นได้เพราะค้างในเนื้อเยื่อนาน สะดวกและได้ผลในหลายการติดเชื้อ แต่ไม่ใช่ตัวเลือกแรกในคนทั่วไป เพราะเชื้อในเอเชียดื้อยากลุ่มนี้สูงมาก และมีสัญญาณความเสี่ยงต่อหัวใจที่ยังสรุปไม่ลงตัว องค์การอนามัยโลกจัดอยู่กลุ่ม Watch ซึ่งควรใช้อย่างจำกัด",
       "en": "An antibiotic that can be given as a short course because it lingers in tissue — convenient and effective across several infections, but not a first choice for most people: resistance in Asia is very high and a cardiac safety signal remains unresolved. The WHO places it in the Watch group, meant for restricted use."
+    },
+    "properties": {
+      "th": "อะซิโทรมัยซินรบกวนการสร้างโปรตีนของแบคทีเรีย โดยจับกับ 23S rRNA ของไรโบโซมหน่วยย่อย 50S ตรงอุโมงค์ที่สายเพปไทด์ใหม่ใช้ออกจากไรโบโซม ความเข้าใจเดิมคือยากลุ่มนี้อุดอุโมงค์และหยุดการสร้างโปรตีนทุกชนิด แต่หลักฐานใหม่ชี้ว่ายับยั้งแบบเลือก ขึ้นกับลำดับกรดอะมิโนของโปรตีนที่กำลังถูกสร้าง ผลหลักคือยับยั้งการเจริญของเชื้อมากกว่าฆ่าโดยตรง เชื้อดื้อยาที่สำคัญเกิดจากเอนไซม์ Erm ที่เติมหมู่เมทิลที่ตำแหน่ง A2058 ทำให้ยาจับไม่ได้",
+      "en": "Azithromycin disrupts bacterial protein synthesis by binding the 23S rRNA of the 50S ribosomal subunit, inside the tunnel a new peptide chain travels through on its way out. The old picture was that macrolides plug the tunnel and stop all protein synthesis; newer evidence shows the inhibition is selective, depending on the amino-acid sequence being made. The main effect is to stop bacteria growing rather than to kill them outright. The important resistance mechanism is the Erm enzyme, which methylates position A2058 so the drug can no longer bind."
     },
     "summaryTable": [
       {
@@ -1654,7 +1654,7 @@
         },
         "text": {
           "th": "จับ 23S rRNA ของไรโบโซม 50S ขัดขวางการสร้างโปรตีนแบบเลือกตามลำดับกรดอะมิโน ยับยั้งการเจริญเป็นหลัก",
-          "en": "Binds the 23S rRNA of the 50S ribosome and selectively blocks protein synthesis depending on the amino-acid sequence; mainly stops growth."
+          "en": "Binds the 23S rRNA of the 50S ribosome and blocks protein synthesis selectively by sequence. It mainly stops growth."
         }
       },
       {
@@ -1662,22 +1662,22 @@
           "th": "ประสิทธิภาพ",
           "en": "Efficacy"
         },
+        "score": 3,
         "text": {
           "th": "ไม่ต่างจากยาปฏิชีวนะอื่นในทางเดินหายใจส่วนล่าง แต่เชื้อในเอเชียดื้อยากลุ่มนี้สูงมาก ทำให้ผลจริงในไทยอาจด้อยกว่าในงานวิจัยตะวันตก",
-          "en": "No different from other antibiotics in lower respiratory infection, but resistance in Asia is very high, so real-world results in Thailand may fall short of Western trials."
-        },
-        "score": 3
+          "en": "No different from other antibiotics in lower respiratory infection, but macrolide resistance in Asia is very high, so real-world results in Thailand may be worse than Western trials suggest."
+        }
       },
       {
         "label": {
           "th": "ความปลอดภัย",
           "en": "Safety"
         },
+        "score": 3,
         "text": {
           "th": "ปลอดภัยในคนทั่วไป แต่มีสัญญาณความเสี่ยงต่อหัวใจที่ยังขัดแย้งกัน และทุกงานเป็นงานสังเกต ต้องระวังในโรคหัวใจ",
-          "en": "Safe in the general population, but the cardiac risk signal is conflicting and entirely observational; take care in heart disease."
-        },
-        "score": 3
+          "en": "Safe for most people, but the cardiac signal is conflicting and entirely observational. Caution in heart disease."
+        }
       },
       {
         "label": {
@@ -1696,7 +1696,7 @@
         },
         "text": {
           "th": "ผู้ที่แพ้เพนิซิลลินจริง การติดเชื้อที่สงสัยเชื้อ atypical ในพื้นที่ที่ดื้อยาต่ำ และผู้ป่วย COPD ที่กำเริบบ่อยภายใต้การดูแลของผู้เชี่ยวชาญ",
-          "en": "People with a genuine penicillin allergy, suspected atypical infections where resistance is low, and COPD patients with frequent flare-ups under specialist care."
+          "en": "People with genuine penicillin allergy, suspected atypical infection where resistance is low, and frequent COPD exacerbations under specialist care."
         }
       }
     ],
@@ -1798,7 +1798,7 @@
           "level": "warn",
           "plain": {
             "th": "ใช้ร่วมกันเพิ่มเหตุการณ์ทางหัวใจอย่างมีนัยสำคัญ (OR 1.40; 1.04–1.87) ขณะที่อะซิโทรมัยซินเดี่ยวไม่เพิ่ม นี่คือปฏิกิริยาที่ต้องระวังที่สุดของยาตัวนี้",
-            "en": "Taken together they significantly raise cardiac events (OR 1.40; 1.04–1.87), while azithromycin alone does not. This is the interaction to watch most with this drug."
+            "en": "Together they significantly raise cardiac events (OR 1.40; 1.04–1.87), whereas azithromycin alone did not. This is the interaction to watch most closely."
           },
           "evidence": {
             "th": "งานสังเกตขนาดใหญ่",
@@ -1813,7 +1813,7 @@
           "level": "warn",
           "plain": {
             "th": "ผู้ที่กินวาร์ฟารินคงที่แล้วได้อะซิโทรมัยซิน มีค่า INR เกินเป้าหมาย 31% เทียบกับ 5% ในกลุ่มควบคุม แต่มีผู้ใช้ยานี้เพียง 32 คน ตัวเลขจึงยังไม่แน่นอน",
-            "en": "People on stable warfarin who were given azithromycin had an INR above target 31% of the time versus 5% in controls, but only 32 took the drug, so the figure is uncertain."
+            "en": "Among patients stable on warfarin, 31% went above their INR target after azithromycin versus 5% of controls — but only 32 people took this drug, so the estimate is uncertain."
           },
           "evidence": {
             "th": "งานสังเกต กลุ่มตัวอย่างเล็ก",
@@ -1828,7 +1828,7 @@
           "level": "warn",
           "plain": {
             "th": "เพิ่มโอกาสเข้าโรงพยาบาลจากพิษดิจอกซิน (OR 3.7; 1.1–12.5) แต่ยังต่ำกว่า clarithromycin ที่ OR 14.8 มาก",
-            "en": "Raises the chance of hospital admission for digoxin toxicity (OR 3.7; 1.1–12.5), though far less than clarithromycin at OR 14.8."
+            "en": "It raises hospitalisation for digoxin toxicity (OR 3.7; 1.1–12.5), though far less than clarithromycin at OR 14.8."
           },
           "evidence": {
             "th": "งานสังเกตระดับประชากร (อ่านเฉพาะบทคัดย่อ)",
@@ -1843,7 +1843,7 @@
           "level": "warn",
           "plain": {
             "th": "ทำให้ระดับอะซิโทรมัยซินในเลือดสูงขึ้นราว 2 เท่า ฉลากยาแนะนำให้เฝ้าระวังผลข้างเคียง",
-            "en": "Roughly doubles azithromycin blood levels; the label advises watching for side effects."
+            "en": "It roughly doubles azithromycin blood levels; the label advises watching for side effects."
           },
           "evidence": {
             "th": "ฉลากยาสหรัฐฯ",
@@ -1858,7 +1858,7 @@
           "level": "warn",
           "plain": {
             "th": "ลดระดับสูงสุดของยาในเลือด ฉลากยาแนะนำให้เว้นระยะห่างจากยาลดกรด",
-            "en": "Lower the peak blood level of the drug; the label advises spacing it apart from antacids."
+            "en": "They lower the peak blood level; the label advises separating the doses."
           },
           "evidence": {
             "th": "ฉลากยาสหรัฐฯ",
@@ -1868,7 +1868,7 @@
       ],
       "note": {
         "th": "ปฏิกิริยาส่วนใหญ่ของยานี้มาจากงานสังเกตและฉลากยาสหรัฐฯ ไม่ใช่การทดลองแบบสุ่ม จึงบอกความสัมพันธ์ได้ แต่ยืนยันเหตุและผลไม่ได้",
-        "en": "Most of these interactions come from observational studies and the US label rather than randomised trials, so they show association but cannot confirm cause and effect."
+        "en": "Most of these come from observational studies and the US label rather than randomised trials, so they show association rather than cause."
       },
       "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db52b91e-79f7-4cc1-9564-f2eee8e31c45"
     },
@@ -1878,6 +1878,2135 @@
         "en": "0.45–1.20 USD/tab"
       },
       "level": 3
+    }
+  },
+  {
+    "id": "amoxicillin-clavulanate",
+    "name": {
+      "th": "อะม็อกซิซิลลิน/คลาวูลาเนต",
+      "en": "Amoxicillin/Clavulanate"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Augmentin",
+      "Curam",
+      "Klavox",
+      "Amoksiklav",
+      "Bactoclav"
+    ],
+    "synonyms": [
+      "ออกเมนติน",
+      "โคอะม็อกซิคลาฟ",
+      "Co-amoxiclav",
+      "Amoxiclav",
+      "AMC"
+    ],
+    "indications": {
+      "th": "อะม็อกซิซิลลินผสมกับคลาวูลานิกแอซิด ใช้เมื่อสงสัยว่าเชื้อสร้างเอนไซม์ β-lactamase ซึ่งทำให้อะม็อกซิซิลลินเดี่ยวใช้ไม่ได้ผล เช่น หูชั้นกลางอักเสบที่ไม่ตอบสนองต่อยาตัวแรก ไซนัสอักเสบจากแบคทีเรีย แผลสัตว์กัด และการติดเชื้อทางเดินหายใจที่ซับซ้อน",
+      "en": "Amoxicillin combined with clavulanic acid, used when the bacteria are suspected of producing β-lactamase, which makes amoxicillin alone fail — middle-ear infection that did not respond to first-line treatment, bacterial sinusitis, animal bites, and complicated respiratory infections."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: สูตรที่พบบ่อยคือ 625 มก. ทุก 8 ชั่วโมง หรือ 1 กรัม ทุก 12 ชั่วโมง ขนาดในเด็กคำนวณตามน้ำหนักตัวโดยยึดส่วนที่เป็นอะม็อกซิซิลลิน ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ควรกินพร้อมอาหารเพื่อลดอาการท้องเสียและคลื่นไส้ ห้ามเอาเม็ดยาความแรงต่างกันมาแทนกันเพราะสัดส่วนคลาวูลาเนตไม่เท่ากัน",
+      "en": "Adults: commonly 625 mg every 8 hours or 1 g every 12 hours. Paediatric doses are calculated by body weight using the amoxicillin component — follow the product label or ask a pharmacist. Take it with food to reduce diarrhoea and nausea. Never substitute one tablet strength for another, because the clavulanate proportion differs."
+    },
+    "sideEffects": {
+      "th": "ท้องเสียพบบ่อยกว่าอะม็อกซิซิลลินเดี่ยวอย่างชัดเจน ในการทดลองเทียบยาหลอก สูตรผสมเพิ่มอาการท้องเสียราว 3 เท่า (OR 3.30; 95% CI 2.23–4.87) นอกจากนี้ยังมีคลื่นไส้ และเชื้อราในช่องคลอด",
+      "en": "Diarrhoea is clearly more common than with amoxicillin alone — in placebo-controlled trials the combination roughly tripled it (OR 3.30; 95% CI 2.23–4.87). Nausea and vaginal thrush also occur."
+    },
+    "warnings": {
+      "th": "ความเสี่ยงที่ต่างจากอะม็อกซิซิลลินเดี่ยวมากที่สุดคือตับอักเสบจากยา ในฐานข้อมูลผู้ป่วยตับอักเสบจากยา 1,038 ราย สูตรผสมนี้เป็นสาเหตุถึง 11% ของทั้งหมด และ 24% ของกรณีที่เกิดจากยาต้านจุลชีพ ผู้ที่เกิดมักอายุมากกว่า (เฉลี่ย 60 ปี เทียบกับ 48 ปี) และเป็นผู้ชายมากกว่าผู้หญิง (62% เทียบกับ 39%) อาการเริ่มโดยเฉลี่ย 31 วันหลังเริ่มยา ซึ่งอาจเป็นหลังหยุดยาไปแล้ว ห้ามใช้ในผู้ที่เคยมีตับอักเสบหรือดีซ่านจากยานี้",
+      "en": "The risk that most distinguishes it from plain amoxicillin is drug-induced liver injury. In a cohort of 1,038 drug-induced liver injury cases, this combination accounted for 11% of all cases and 24% of those caused by antimicrobials. Those affected were older (mean 60 versus 48 years) and more often men than women (62% versus 39%), and symptoms began on average 31 days after starting — which can be after the course has finished. It must not be used in anyone who has had hepatitis or jaundice from it before."
+    },
+    "summary": {
+      "th": "อะม็อกซิซิลลินที่ติดอาวุธให้สู้เชื้อดื้อยาได้ แลกมากับท้องเสียที่มากขึ้นราว 3 เท่า และความเสี่ยงตับอักเสบที่สูงกว่ายาต้านจุลชีพตัวอื่นอย่างชัดเจน จึงไม่ควรใช้แทนอะม็อกซิซิลลินเดี่ยวโดยไม่มีเหตุผล",
+      "en": "Amoxicillin armed to fight resistant bacteria — at the cost of roughly three times the diarrhoea and a liver-injury risk clearly higher than other antimicrobials. It should not replace plain amoxicillin without a reason."
+    },
+    "properties": {
+      "th": "คลาวูลานิกแอซิดเองแทบไม่มีฤทธิ์ฆ่าเชื้อ แต่ทำหน้าที่เป็นเหยื่อล่อ เข้าไปจับกับเอนไซม์ β-lactamase ของแบคทีเรียอย่างถาวร เอนไซม์นั้นจึงไม่เหลือไปตัดวงแหวน β-lactam ของอะม็อกซิซิลลิน ผลคืออะม็อกซิซิลลินกลับมาจับ penicillin-binding protein และทำลายผนังเซลล์ได้ตามปกติในเชื้อที่เคยดื้อยา",
+      "en": "Clavulanic acid has almost no antibacterial action of its own. It works as a decoy, binding bacterial β-lactamase irreversibly so the enzyme is not left free to cut amoxicillin's β-lactam ring. Amoxicillin can then bind penicillin-binding proteins and destroy the cell wall as normal, in bacteria that had been resistant."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "คลาวูลาเนตจับเอนไซม์ β-lactamase ของเชื้อไว้ อะม็อกซิซิลลินจึงรอดไปทำลายผนังเซลล์ได้",
+          "en": "Clavulanate traps the bacteria's β-lactamase so amoxicillin survives to destroy the cell wall."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ได้ผลในหูชั้นกลางอักเสบในเด็กเล็ก และครอบคลุมเชื้อที่อะม็อกซิซิลลินเดี่ยวเอาไม่อยู่",
+          "en": "Effective in otitis media in young children and covers organisms plain amoxicillin cannot."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ท้องเสียมากกว่าอะม็อกซิซิลลินเดี่ยวราว 3 เท่า และเป็นสาเหตุหลักของตับอักเสบจากยาต้านจุลชีพ",
+          "en": "About three times the diarrhoea of plain amoxicillin, and a leading cause of antimicrobial liver injury."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "วาร์ฟารินไม่น่ากังวลตามการทดลองแบบสุ่ม ที่ต้องระวังคือไมโคฟีโนเลตและการใช้ยาหลายตัวร่วมกัน",
+          "en": "Warfarin looks safe in a randomised trial; watch mycophenolate and polypharmacy."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่ไม่ตอบสนองต่ออะม็อกซิซิลลินเดี่ยว แผลสัตว์กัด และไซนัสอักเสบจากแบคทีเรีย ไม่ควรใช้เป็นตัวแรกโดยไม่มีเหตุผล",
+          "en": "People who did not respond to plain amoxicillin, animal bites and bacterial sinusitis. Not a first choice without a reason."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Hoberman A, et al. (2011). Treatment of acute otitis media in children under 2 years of age. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa0912254"
+      },
+      {
+        "cite": "Wald ER, et al. (2009). Effectiveness of amoxicillin/clavulanate potassium in the treatment of acute bacterial sinusitis in children. Pediatrics.",
+        "url": "https://doi.org/10.1542/peds.2008-2902"
+      },
+      {
+        "cite": "deLemos AS, et al. (2016). Amoxicillin-clavulanate-induced liver injury. Dig Dis Sci.",
+        "url": "https://doi.org/10.1007/s10620-016-4121-6"
+      },
+      {
+        "cite": "Ferrer P, et al. (2016). Systematic review and meta-analysis: macrolides- and amoxicillin/clavulanate-induced acute liver injury. Basic Clin Pharmacol Toxicol.",
+        "url": "https://doi.org/10.1111/bcpt.12550"
+      },
+      {
+        "cite": "Zhang Q, et al. (2011). Amoxicillin/clavulanic acid-warfarin drug interaction: a randomised controlled trial. Br J Clin Pharmacol.",
+        "url": "https://doi.org/10.1111/j.1365-2125.2010.03824.x"
+      },
+      {
+        "cite": "Abdel-Aziz MI, et al. (2016). Warfarin-drug interactions: an emphasis on influence of polypharmacy and high doses of amoxicillin/clavulanate. J Clin Pharmacol.",
+        "url": "https://doi.org/10.1002/jcph.583"
+      },
+      {
+        "cite": "Ratna P, et al. (2011). Pharmacokinetic drug interaction of mycophenolate with co-amoxiclav in renal transplant patients. Transplantation.",
+        "url": "https://doi.org/10.1097/TP.0b013e31820a6a79"
+      },
+      {
+        "cite": "Gillies M, et al. (2014). Common harms from amoxicillin: a systematic review and meta-analysis. CMAJ.",
+        "url": "https://doi.org/10.1503/cmaj.140848"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในเด็กอายุต่ำกว่า 2 ปีที่เป็นหูชั้นกลางอักเสบเฉียบพลัน อาการหายเร็วกว่ายาหลอก โดยที่วันที่ 7 หายแล้ว 80% เทียบกับ 74% ในกลุ่มยาหลอก และการหายแบบคงที่ที่วันที่ 7 อยู่ที่ 67% ในกลุ่มที่ได้ยา ส่วนในไซนัสอักเสบจากแบคทีเรียในเด็ก งานวิจัยคัดกรองเด็ก 2,135 คนแต่พบเข้าเกณฑ์เพียง 139 คน (6.5%) และสุ่มได้ 56 คน กลุ่มตัวอย่างเล็กจนสรุปได้จำกัด",
+      "en": "In children under 2 with acute otitis media, symptoms resolved faster than with placebo: by day 7, 80% had resolved versus 74% on placebo, and sustained resolution by day 7 reached 67% on the drug. In paediatric bacterial sinusitis, a trial screened 2,135 children but found only 139 (6.5%) eligible and randomised 56 — too small a sample for firm conclusions.",
+      "source": "https://doi.org/10.1056/NEJMoa0912254"
+    },
+    "safety": {
+      "score": 3,
+      "th": "ท้องเสียมากกว่าอะม็อกซิซิลลินเดี่ยวราว 3 เท่า และเป็นสาเหตุอันดับต้นของตับอักเสบจากยาในกลุ่มยาต้านจุลชีพ คิดเป็น 24% ของกรณีที่เกิดจากยาต้านจุลชีพทั้งหมด ความเสี่ยงสูงขึ้นในผู้สูงอายุและผู้ชาย และอาการตับอาจเริ่มราว 1 เดือนหลังเริ่มยา",
+      "en": "Diarrhoea runs about three times higher than with amoxicillin alone, and it is a leading cause of antimicrobial drug-induced liver injury, accounting for 24% of antimicrobial cases. Risk rises with older age and in men, and liver symptoms may begin about a month after starting.",
+      "source": "https://doi.org/10.1007/s10620-016-4121-6"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาใกล้เคียงกับอะม็อกซิซิลลินเดี่ยว แต่มีข้อมูลเรื่องวาร์ฟารินที่ชัดเจนกว่าและให้ผลน่าสบายใจ",
+      "en": "The interactions mirror plain amoxicillin's, but the warfarin data here are clearer and reassuring.",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "ok",
+          "plain": {
+            "th": "การทดลองแบบสุ่มมีกลุ่มควบคุมพบว่าไม่เปลี่ยนการแข็งตัวของเลือดในผู้ที่กินวาร์ฟารินคงที่และไม่มีการติดเชื้อ ค่า INR สูงขึ้นเฉลี่ย 0.22 เทียบกับ 0.24 ในกลุ่มยาหลอก (P=0.94)",
+            "en": "A randomised controlled trial found no change in anticoagulation in patients stable on warfarin and without infection: mean maximum INR rise was 0.22 versus 0.24 on placebo (P=0.94)."
+          },
+          "evidence": {
+            "th": "การทดลองแบบสุ่ม",
+            "en": "Randomised trial"
+          }
+        },
+        {
+          "with": {
+            "th": "การใช้ยาหลายตัวร่วมกัน",
+            "en": "Polypharmacy"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในผู้ป่วยในที่ใช้ยาหลายตัวพร้อมกัน พบว่าการได้สูตรผสมนี้ขนาดสูงสัมพันธ์กับค่า INR ที่เปลี่ยนไป ต่างจากผลในคนที่ใช้ยาน้อยตัว",
+            "en": "In hospitalised patients on many drugs at once, high doses of this combination were associated with shifts in INR, unlike the result in people on few drugs."
+          },
+          "evidence": {
+            "th": "งานสังเกตภาคตัดขวาง",
+            "en": "Cross-sectional observational"
+          }
+        },
+        {
+          "with": {
+            "th": "ไมโคฟีโนเลต (Mycophenolate)",
+            "en": "Mycophenolate"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "มีรายงานว่าระดับไมโคฟีโนเลตในผู้ปลูกถ่ายไตเปลี่ยนไปเมื่อใช้ร่วมกัน ซึ่งสำคัญเพราะยานี้กันการปฏิเสธอวัยวะ",
+            "en": "Mycophenolate levels in kidney-transplant patients have been reported to change when the two are combined, which matters because that drug prevents organ rejection."
+          },
+          "evidence": {
+            "th": "งานเภสัชจลนศาสตร์ขนาดเล็ก",
+            "en": "Small pharmacokinetic study"
+          }
+        },
+        {
+          "with": {
+            "th": "อัลโลพูรินอล (Allopurinol)",
+            "en": "Allopurinol"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เกิดผื่นบ่อยขึ้นเช่นเดียวกับอะม็อกซิซิลลินเดี่ยว",
+            "en": "Rash is more frequent, as with plain amoxicillin."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลวาร์ฟารินมาจากการทดลองในคนที่ไม่มีการติดเชื้อ ซึ่งต่างจากสถานการณ์จริงที่คนไข้มักมีไข้ การติดเชื้อเองก็ทำให้ INR เปลี่ยนได้",
+        "en": "The warfarin data come from people without an infection, unlike real use where patients are usually febrile; infection itself can shift INR."
+      },
+      "source": "https://doi.org/10.1111/j.1365-2125.2010.03824.x"
+    },
+    "price": {
+      "range": {
+        "th": "8–20 บาท/เม็ด",
+        "en": "0.24–0.60 USD/tab"
+      },
+      "level": 2
+    }
+  },
+  {
+    "id": "dicloxacillin",
+    "name": {
+      "th": "ไดคลอกซาซิลลิน",
+      "en": "Dicloxacillin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Diclocil",
+      "Dicloxin",
+      "Staphcil",
+      "Dycill"
+    ],
+    "synonyms": [
+      "ไดคล็อกซาซิลลิน",
+      "ยาฆ่าเชื้อแผลหนอง",
+      "Dicloxacillin sodium",
+      "Anti-staphylococcal penicillin"
+    ],
+    "indications": {
+      "th": "เพนิซิลลินที่ทนต่อเอนไซม์ penicillinase ใช้เจาะจงกับเชื้อ Staphylococcus aureus ชนิดที่ยังไม่ดื้อ methicillin (MSSA) เช่น ฝี แผลติดเชื้อ ผิวหนังอักเสบเป็นหนอง และการติดเชื้อที่กระดูก ไม่ครอบคลุมเชื้อ MRSA",
+      "en": "A penicillinase-resistant penicillin aimed specifically at methicillin-susceptible Staphylococcus aureus (MSSA) — boils, infected wounds, pus-forming skin infection and bone infection. It does not cover MRSA."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 250–500 มก. ทุก 6 ชั่วโมง ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ควรกินตอนท้องว่าง คืออย่างน้อย 1 ชั่วโมงก่อนอาหารหรือ 2 ชั่วโมงหลังอาหาร เพราะอาหารลดการดูดซึม",
+      "en": "Adults: usually 250–500 mg every 6 hours. Paediatric doses are by body weight — follow the label or ask a pharmacist. Take it on an empty stomach, at least an hour before or two hours after food, because food reduces absorption."
+    },
+    "sideEffects": {
+      "th": "คลื่นไส้ ปวดท้องและท้องเสียพบได้บ่อย เมื่อให้ทางหลอดเลือดดำพบหลอดเลือดดำอักเสบบ่อยกว่าคลอกซาซิลลิน ซึ่งเป็นยาในกลุ่มเดียวกัน",
+      "en": "Nausea, stomach pain and diarrhoea are common. Given intravenously it causes infusion phlebitis more often than cloxacillin, its close relative."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในผู้ที่เคยแพ้เพนิซิลลินอย่างรุนแรง มีรายงานไตบาดเจ็บเฉียบพลันเมื่อใช้เป็นยาป้องกันในผู้ป่วยผ่าตัดเปลี่ยนข้อสะโพก โดยเฉพาะเมื่อใช้ร่วมกับยากลุ่ม aminoglycoside เรื่องที่ต้องระวังมากเป็นพิเศษคือยานี้เหนี่ยวนำเอนไซม์ตับหลายตัว ทำให้ยาอื่นที่กินอยู่ออกฤทธิ์น้อยลง",
+      "en": "It must not be used by anyone with severe penicillin allergy. Acute kidney injury has been reported when it is used as surgical prophylaxis in hip replacement, especially alongside an aminoglycoside. The point needing most care is that it induces several liver enzymes, weakening other drugs the person is already taking."
+    },
+    "summary": {
+      "th": "เพนิซิลลินเฉพาะทางสำหรับเชื้อสแตฟฯ ที่ยังไม่ดื้อ ใช้ได้ผลดีในแผลติดเชื้อและฝี จุดที่คนมักมองข้ามคือยานี้เร่งการทำลายยาอื่นในตับอย่างมีนัยสำคัญ ซึ่งเป็นเรื่องใหญ่ในผู้ที่กินยาวาร์ฟารินหรือยาประจำตัวหลายชนิด",
+      "en": "A specialised penicillin for non-resistant staph, effective in infected wounds and abscesses. What people overlook is that it markedly speeds the liver's breakdown of other drugs — a serious matter for anyone on warfarin or several regular medicines."
+    },
+    "properties": {
+      "th": "ไดคลอกซาซิลลินออกฤทธิ์แบบเดียวกับเพนิซิลลินตัวอื่น คือจับ penicillin-binding protein แล้วขัดขวางการเชื่อมสาย peptidoglycan ของผนังเซลล์ ความพิเศษอยู่ที่โครงสร้างข้างเคียงที่ใหญ่และเกะกะ ทำให้เอนไซม์ penicillinase ของเชื้อสแตฟฯ เข้าถึงวงแหวน β-lactam ไม่ได้ ยาจึงยังทำงานได้ในเชื้อที่ทำลายเพนิซิลลินธรรมดาไปแล้ว",
+      "en": "Dicloxacillin works like other penicillins, binding penicillin-binding proteins and blocking the cross-linking of peptidoglycan in the cell wall. What sets it apart is a bulky side chain that keeps staphylococcal penicillinase away from the β-lactam ring, so the drug still works against organisms that have already destroyed ordinary penicillin."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "เป็นเพนิซิลลินที่มีโครงสร้างข้างเคียงใหญ่ กันเอนไซม์ penicillinase ของเชื้อสแตฟฯ ไม่ให้ทำลายตัวยา",
+          "en": "A penicillin with a bulky side chain that keeps staphylococcal penicillinase from destroying it."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ได้ผลดีกับเชื้อสแตฟฯ ที่ยังไม่ดื้อ methicillin อัตราตายไม่ต่างจาก cephalotin ในการติดเชื้อในกระแสเลือด",
+          "en": "Effective against methicillin-susceptible staph; mortality no different from cephalotin in bloodstream infection."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "หลอดเลือดดำอักเสบเมื่อให้ทางหลอดเลือด และมีรายงานไตบาดเจ็บเมื่อใช้ป้องกันหลังผ่าตัดข้อสะโพก",
+          "en": "Phlebitis when given intravenously, and reported kidney injury as hip-surgery prophylaxis."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "เหนี่ยวนำ CYP2C19, CYP2C9 และ CYP3A4 ทำให้ยาอื่นออกฤทธิ์น้อยลง สำคัญมากกับวาร์ฟารินและโอเมพราโซล",
+          "en": "Induces CYP2C19, CYP2C9 and CYP3A4, weakening other drugs — crucial for warfarin and omeprazole."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "การติดเชื้อสแตฟฯ ที่ผิวหนังและเนื้อเยื่ออ่อน ไม่เหมาะกับผู้ที่กินยาประจำหลายชนิดที่อาศัยเอนไซม์ตับ",
+          "en": "Staph infections of skin and soft tissue. Less suitable for people on several regular drugs that rely on liver enzymes."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Stevens DL, et al. (2000). Randomized comparison of linezolid versus oxacillin-dicloxacillin for treatment of complicated skin and soft tissue infections. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.44.12.3408-3413.2000"
+      },
+      {
+        "cite": "Quiñonez-Flores A, et al. (2024). Cephalotin versus dicloxacillin for the treatment of methicillin-susceptible Staphylococcus aureus bacteraemia. Antibiotics.",
+        "url": "https://doi.org/10.3390/antibiotics13020176"
+      },
+      {
+        "cite": "Lanbeck P, et al. (2003). Dicloxacillin: a higher risk than cloxacillin for infusion phlebitis. Scand J Infect Dis.",
+        "url": "https://doi.org/10.1080/00365540310010994"
+      },
+      {
+        "cite": "Johansson S, et al. (2016). A retrospective study of acute kidney injury in hip arthroplasty patients receiving gentamicin and dicloxacillin. Acta Orthop.",
+        "url": "https://doi.org/10.1080/17453674.2016.1231008"
+      },
+      {
+        "cite": "Stage TB, et al. (2018). Dicloxacillin induces CYP2C19, CYP2C9 and CYP3A4 in vivo and in vitro. Br J Clin Pharmacol.",
+        "url": "https://doi.org/10.1111/bcp.13467"
+      },
+      {
+        "cite": "Hellfritzsch M, et al. (2020). Ischemic stroke and systemic embolism in warfarin users with atrial fibrillation treated with dicloxacillin or flucloxacillin. Clin Pharmacol Ther.",
+        "url": "https://doi.org/10.1002/cpt.1662"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในผู้ป่วยติดเชื้อที่ผิวหนังและเนื้อเยื่ออ่อนแบบซับซ้อน 826 คน สูตร oxacillin-dicloxacillin ถูกใช้เป็นตัวเปรียบเทียบมาตรฐานกับ linezolid ในการติดเชื้อ MSSA ในกระแสเลือด งานย้อนหลังในผู้ป่วย 202 คนพบว่าอัตราตายในโรงพยาบาลไม่ต่างจาก cephalotin (20% เทียบกับ 21%, p=0.43) เช่นเดียวกับอัตราตายที่ 30 วันและ 90 วัน",
+      "en": "In 826 patients with complicated skin and soft-tissue infection, an oxacillin-dicloxacillin regimen served as the standard comparator against linezolid. For MSSA bloodstream infection, a retrospective study of 202 patients found in-hospital mortality no different from cephalotin (20% versus 21%, p=0.43), and the same for 30-day and 90-day mortality.",
+      "source": "https://doi.org/10.3390/antibiotics13020176"
+    },
+    "safety": {
+      "score": 3,
+      "th": "เมื่อให้ทางหลอดเลือดดำ พบหลอดเลือดดำอักเสบบ่อยกว่าคลอกซาซิลลินในงานศึกษาผู้ป่วย 39 คนที่ใส่สายน้ำเกลือ 111 เส้น ส่วนไตบาดเจ็บเฉียบพลันพบมากขึ้นเมื่อใช้เป็นยาป้องกันการติดเชื้อหลังผ่าตัดเปลี่ยนข้อสะโพก โรงพยาบาลที่ศึกษาจึงปรับสูตรยาป้องกันใหม่",
+      "en": "Given intravenously it causes phlebitis more often than cloxacillin, in a study of 39 patients with 111 peripheral catheters. Acute kidney injury rose when it was used as prophylaxis after hip replacement, prompting the hospital studied to revise its protocol.",
+      "source": "https://doi.org/10.1080/17453674.2016.1231008"
+    },
+    "interactions": {
+      "th": "นี่คือจุดที่ไดคลอกซาซิลลินต่างจากเพนิซิลลินตัวอื่นมากที่สุด ยานี้เหนี่ยวนำเอนไซม์ CYP2C19, CYP2C9 และ CYP3A4 ในร่างกายจริง ทำให้ยาที่อาศัยเอนไซม์เหล่านี้ถูกทำลายเร็วขึ้นและออกฤทธิ์น้อยลง",
+      "en": "This is where dicloxacillin differs most from other penicillins: it induces CYP2C19, CYP2C9 and CYP3A4 in the body, so drugs that depend on those enzymes are broken down faster and work less well.",
+      "list": [
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เร่งการทำลายวาร์ฟาริน ทำให้เลือดแข็งตัวง่ายขึ้นกว่าที่ควร การศึกษาจากทะเบียนประชากรเดนมาร์กราว 50,000 ครั้งของการใช้ยาคู่กัน ศึกษาผลต่อการเกิดสโตรกจากลิ่มเลือดและลิ่มเลือดอุดตันในผู้ป่วยหัวใจเต้นผิดจังหวะ",
+            "en": "It speeds warfarin's breakdown, letting blood clot more readily than intended. A Danish population-register study of around 50,000 episodes of combined use examined the effect on ischaemic stroke and systemic embolism in atrial fibrillation."
+          },
+          "evidence": {
+            "th": "งานสังเกตระดับประชากร",
+            "en": "Population-based observational"
+          }
+        },
+        {
+          "with": {
+            "th": "โอเมพราโซล (Omeprazole)",
+            "en": "Omeprazole"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "หลังใช้ไดคลอกซาซิลลิน 10 วัน ปริมาณโอเมพราโซลในเลือดลดเหลือราว 1 ใน 3 (GMR 0.33; 95% CI 0.24–0.45) ยาลดกรดจึงอาจคุมอาการไม่อยู่",
+            "en": "After 10 days of dicloxacillin, omeprazole exposure fell to about a third (GMR 0.33; 95% CI 0.24–0.45), so acid control may slip."
+          },
+          "evidence": {
+            "th": "การทดลองในคน",
+            "en": "Human trial"
+          }
+        },
+        {
+          "with": {
+            "th": "ไมดาโซแลม (Midazolam)",
+            "en": "Midazolam"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ปริมาณยาในเลือดลดลงราวครึ่งหนึ่ง (GMR 0.54; 0.41–0.72) สะท้อนว่า CYP3A4 ถูกเหนี่ยวนำ ซึ่งกระทบยาอีกหลายชนิดที่ใช้เอนไซม์เดียวกัน",
+            "en": "Exposure roughly halved (GMR 0.54; 0.41–0.72), showing CYP3A4 induction — which affects many other drugs using the same enzyme."
+          },
+          "evidence": {
+            "th": "การทดลองในคน",
+            "en": "Human trial"
+          }
+        },
+        {
+          "with": {
+            "th": "โทลบูทาไมด์ (Tolbutamide)",
+            "en": "Tolbutamide"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ปริมาณยาในเลือดลดลงราว 27% (GMR 0.73; 0.65–0.81) ซึ่งอาจทำให้คุมน้ำตาลได้แย่ลงในผู้ป่วยเบาหวาน",
+            "en": "Exposure fell about 27% (GMR 0.73; 0.65–0.81), which may worsen blood-sugar control in diabetes."
+          },
+          "evidence": {
+            "th": "การทดลองในคน",
+            "en": "Human trial"
+          }
+        }
+      ],
+      "note": {
+        "th": "ผลการเหนี่ยวนำเอนไซม์วัดในอาสาสมัครหลังใช้ยา 10 วัน ผลในคอร์สสั้นกว่านั้นอาจน้อยกว่า แต่ยังไม่มีข้อมูลชัดเจน",
+        "en": "The enzyme induction was measured in volunteers after 10 days; shorter courses may induce less, but the data are not clear."
+      },
+      "source": "https://doi.org/10.1111/bcp.13467"
+    },
+    "price": {
+      "range": {
+        "th": "3–8 บาท/แคปซูล",
+        "en": "0.09–0.24 USD/capsule"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "cephalexin",
+    "name": {
+      "th": "เซฟาเล็กซิน",
+      "en": "Cephalexin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Keflex",
+      "Ceporex",
+      "Cefalin",
+      "Sporidex",
+      "Ospexin"
+    ],
+    "synonyms": [
+      "เซฟาเลกซิน",
+      "เคฟเล็กซ์",
+      "Cefalexin",
+      "Keflex",
+      "ยาแคปซูลเขียว-ขาว"
+    ],
+    "indications": {
+      "th": "เซฟาโลสปอรินรุ่นที่ 1 ใช้รักษาการติดเชื้อที่ผิวหนังและเนื้อเยื่ออ่อน เช่น เซลลูไลติสและฝี รวมถึงคออักเสบจากสเตรปโตคอคคัส การติดเชื้อทางเดินปัสสาวะ และการติดเชื้อที่กระดูก ครอบคลุมเชื้อแกรมบวกเป็นหลัก",
+      "en": "A first-generation cephalosporin for skin and soft-tissue infections such as cellulitis and abscess, as well as streptococcal pharyngitis, urinary tract infection and bone infection. Its coverage is mainly Gram-positive."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 250–500 มก. ทุก 6 ชั่วโมง หรือ 500 มก. ทุก 12 ชั่วโมงในการติดเชื้อไม่รุนแรง ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ผู้ที่ไตเสื่อมต้องปรับขนาดยา กินพร้อมหรือไม่พร้อมอาหารก็ได้",
+      "en": "Adults: usually 250–500 mg every 6 hours, or 500 mg every 12 hours in milder infections. Paediatric doses are by body weight — follow the label or ask a pharmacist. The dose must be adjusted in kidney impairment. It can be taken with or without food."
+    },
+    "sideEffects": {
+      "th": "ท้องเสีย คลื่นไส้ และอาหารไม่ย่อยพบได้บ่อย ผื่นแพ้พบได้ เชื้อราในช่องคลอดพบได้เช่นเดียวกับยาปฏิชีวนะชนิดอื่น",
+      "en": "Diarrhoea, nausea and indigestion are common; rash occurs, and vaginal thrush as with other antibiotics."
+    },
+    "warnings": {
+      "th": "ประเด็นสำคัญที่สุดคือการใช้ในผู้ที่มีประวัติแพ้เพนิซิลลิน เซฟาเล็กซินมีโครงสร้างข้างเคียงเหมือนกับอะม็อกซิซิลลิน ความเสี่ยงแพ้ข้ามกลุ่มจึงสูงกว่าเซฟาโลสปอรินตัวอื่นชัดเจน ไม่ใช่ตัวเลือกที่ปลอดภัยโดยอัตโนมัติสำหรับคนที่แพ้เพนิซิลลิน การตัดสินใจต้องมาจากแพทย์",
+      "en": "The key issue is use in people with a penicillin-allergy history. Cephalexin shares an identical side chain with amoxicillin, so cross-reactivity is clearly higher than for other cephalosporins. It is not automatically a safe substitute in penicillin allergy — that decision belongs to a doctor."
+    },
+    "summary": {
+      "th": "ยาหลักสำหรับการติดเชื้อผิวหนังจากเชื้อแกรมบวก ราคาถูก กินง่าย และได้ผลเทียบเท่าคลินดามัยซินในแผลติดเชื้อไม่ซับซ้อน ข้อควรรู้ที่สำคัญคือคนที่แพ้เพนิซิลลินไม่ควรเปลี่ยนมาใช้ตัวนี้เองโดยคิดว่าปลอดภัยกว่า",
+      "en": "A mainstay for Gram-positive skin infection — cheap, easy to take, and as effective as clindamycin in uncomplicated infected wounds. The thing to know is that people with penicillin allergy should not switch to it on their own assuming it is safer."
+    },
+    "properties": {
+      "th": "เซฟาเล็กซินเป็นยากลุ่ม β-lactam เช่นเดียวกับเพนิซิลลิน ออกฤทธิ์โดยจับกับ penicillin-binding protein และขัดขวางขั้นตอนสุดท้ายของการสร้างผนังเซลล์แบคทีเรีย วงแหวนของเซฟาโลสปอรินทนต่อเอนไซม์ penicillinase ได้ดีกว่าเพนิซิลลินธรรมดา แต่โครงสร้างข้างเคียงตำแหน่ง R1 ของเซฟาเล็กซินเหมือนกับอะม็อกซิซิลลิน ซึ่งเป็นสาเหตุที่ระบบภูมิคุ้มกันของคนที่แพ้เพนิซิลลินอาจจำผิดและแพ้ข้ามกัน",
+      "en": "Cephalexin is a β-lactam like the penicillins, binding penicillin-binding proteins and blocking the last step of bacterial cell-wall construction. The cephalosporin ring resists penicillinase better than ordinary penicillin, but cephalexin's R1 side chain is identical to amoxicillin's — which is why the immune system of a penicillin-allergic person may mistake one for the other."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับ penicillin-binding protein เหมือนเพนิซิลลิน แต่วงแหวนทนเอนไซม์ penicillinase ได้ดีกว่า",
+          "en": "Binds penicillin-binding proteins like penicillin, but its ring resists penicillinase better."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "เดี่ยว ๆ ก็พอสำหรับเซลลูไลติสที่ไม่มีหนอง และได้ผลพอกับคลินดามัยซินในแผลติดเชื้อไม่ซับซ้อน",
+          "en": "Enough on its own for non-purulent cellulitis, and as good as clindamycin in uncomplicated infected wounds."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ปลอดภัยดีโดยทั่วไป แต่ผู้ที่แพ้เพนิซิลลินมีโอกาสแพ้ข้ามสูงกว่าเซฟาโลสปอรินตัวอื่นมาก",
+          "en": "Generally well tolerated, but cross-reactivity in penicillin allergy is much higher than for other cephalosporins."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "น้อยมาก ที่มีคือโพรเบเนซิดเพิ่มระดับยา และเมทฟอร์มินแย่งช่องขับที่ไต",
+          "en": "Very few: probenecid raises its level, and metformin competes for the same kidney transporter."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "การติดเชื้อผิวหนังและเนื้อเยื่ออ่อนจากเชื้อแกรมบวก ไม่เหมาะกับผู้ที่เคยแพ้เพนิซิลลินรุนแรงโดยไม่ปรึกษาแพทย์",
+          "en": "Gram-positive skin and soft-tissue infection. Not for anyone with severe past penicillin allergy without medical advice."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Moran GJ, et al. (2017). Effect of cephalexin plus trimethoprim-sulfamethoxazole vs cephalexin alone on clinical cure of uncomplicated cellulitis: a randomized clinical trial. JAMA.",
+        "url": "https://doi.org/10.1001/jama.2017.5653"
+      },
+      {
+        "cite": "Chen AE, et al. (2011). Randomized controlled trial of cephalexin versus clindamycin for uncomplicated pediatric skin infections. Pediatrics.",
+        "url": "https://doi.org/10.1542/peds.2010-2053"
+      },
+      {
+        "cite": "Pichichero ME, Casey JR. (2007). Safe use of selected cephalosporins in penicillin-allergic patients: a meta-analysis. Otolaryngol Head Neck Surg.",
+        "url": "https://doi.org/10.1016/j.otohns.2006.10.007"
+      },
+      {
+        "cite": "Picard M, et al. (2019). Cross-reactivity to cephalosporins and carbapenems in penicillin-allergic patients: two systematic reviews and meta-analyses. J Allergy Clin Immunol Pract.",
+        "url": "https://doi.org/10.1016/j.jaip.2019.05.038"
+      },
+      {
+        "cite": "Jayasagar G, et al. (2002). Effect of cephalexin on the pharmacokinetics of metformin in healthy human volunteers. Drug Metabol Drug Interact.",
+        "url": "https://doi.org/10.1515/dmdi.2002.19.1.41"
+      },
+      {
+        "cite": "Everts RJ, et al. (2021). Probenecid effects on cephalexin pharmacokinetics and pharmacodynamics in healthy volunteers. J Infect.",
+        "url": "https://doi.org/10.1016/j.jinf.2021.05.037"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในผู้ป่วยเซลลูไลติสที่ไม่มีหนอง 500 คน การเพิ่ม trimethoprim-sulfamethoxazole เข้าไปกับเซฟาเล็กซินไม่ได้ช่วยให้หายดีขึ้นอย่างมีนัยสำคัญ โดยหายทางคลินิก 83.5% ในกลุ่มที่ได้ยาสองตัว แปลว่าเซฟาเล็กซินเดี่ยวเพียงพอแล้วในผู้ป่วยกลุ่มนี้ ในแผลติดเชื้อไม่ซับซ้อนในเด็ก 200 คน ซึ่ง 69% เพาะเชื้อได้ MRSA เซฟาเล็กซินกับคลินดามัยซินให้ผลใกล้เคียงกัน (ดีขึ้น 94% เทียบกับ 97% ที่ 48–72 ชั่วโมง, P=.50) และทุกคนหายภายใน 7 วัน",
+      "en": "In 500 patients with non-purulent cellulitis, adding trimethoprim-sulfamethoxazole to cephalexin did not significantly improve cure — 83.5% clinical cure in the two-drug group — meaning cephalexin alone sufficed. In 200 children with uncomplicated infected wounds, 69% of whom grew MRSA, cephalexin and clindamycin performed similarly (94% versus 97% improved at 48–72 hours, P=.50), and all had resolved by day 7.",
+      "source": "https://doi.org/10.1001/jama.2017.5653"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ปลอดภัยดีสำหรับคนทั่วไป ประเด็นเดียวที่ต้องระวังเป็นพิเศษคือการแพ้ข้ามกลุ่มกับเพนิซิลลิน ในผู้ที่มีประวัติแพ้เพนิซิลลิน พบปฏิกิริยาแพ้ต่อเซฟาเล็กซินมากกว่าคนทั่วไปอย่างมีนัยสำคัญ (OR 5.8; 95% CI 3.6–9.2) ขณะที่เซฟาโลสปอรินรุ่นที่ 2 ไม่พบความเสี่ยงเพิ่ม (OR 1.1) งานทบทวน 21 การศึกษาในผู้แพ้เพนิซิลลิน 1,269 คนอธิบายสาเหตุได้ชัด: ความเสี่ยงขึ้นกับความเหมือนของโครงสร้างข้างเคียง โดยกลุ่มที่โครงสร้างเหมือนกันทุกประการมีการแพ้ข้าม 16.45% เทียบกับ 5.60% ในกลุ่มที่เหมือนบางส่วน",
+      "en": "Well tolerated by most people. The one issue needing care is cross-reactivity with penicillin: in people with a penicillin-allergy history, allergic reactions to cephalexin were significantly more common (OR 5.8; 95% CI 3.6–9.2), while second-generation cephalosporins showed no increase (OR 1.1). A review of 21 studies in 1,269 penicillin-allergic patients explains why: risk tracks side-chain similarity, with 16.45% cross-reactivity for aminocephalosporins sharing an identical side chain versus 5.60% for those with intermediate similarity.",
+      "source": "https://doi.org/10.1016/j.jaip.2019.05.038"
+    },
+    "interactions": {
+      "th": "เซฟาเล็กซินมีปฏิกิริยากับยาอื่นน้อย ส่วนใหญ่เกี่ยวกับการแย่งช่องขับยาที่ไต ไม่ใช่เอนไซม์ตับ",
+      "en": "Cephalexin interacts little, and mostly through competition for kidney transporters rather than liver enzymes.",
+      "list": [
+        {
+          "with": {
+            "th": "โพรเบเนซิด (Probenecid)",
+            "en": "Probenecid"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เพิ่มปริมาณเซฟาเล็กซินในเลือด 1.73 เท่า ระดับสูงสุด 1.37 เท่า และค่าครึ่งชีวิต 1.33 เท่า ผลนี้อาจใช้ประโยชน์ได้ในการรักษา แต่ก็เพิ่มโอกาสผลข้างเคียงด้วย",
+            "en": "It raises cephalexin exposure 1.73-fold, peak level 1.37-fold and half-life 1.33-fold. The effect can be used deliberately, but it also raises the chance of side effects."
+          },
+          "evidence": {
+            "th": "การทดลองในคน",
+            "en": "Human trial"
+          }
+        },
+        {
+          "with": {
+            "th": "เมทฟอร์มิน (Metformin)",
+            "en": "Metformin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในอาสาสมัคร 12 คน เซฟาเล็กซินครั้งเดียวเปลี่ยนเภสัชจลนศาสตร์ของเมทฟอร์มิน เนื่องจากแย่งช่องขับยาที่ไตเดียวกัน ผลทางคลินิกในการใช้จริงยังไม่ชัด",
+            "en": "In 12 volunteers, a single dose of cephalexin altered metformin pharmacokinetics through competition for the same kidney transporter. What this means in practice is not clear."
+          },
+          "evidence": {
+            "th": "การทดลองไขว้กลุ่มเล็ก",
+            "en": "Small crossover trial"
+          }
+        },
+        {
+          "with": {
+            "th": "เพนิซิลลิน (ประวัติแพ้)",
+            "en": "Penicillin (allergy history)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ไม่ใช่ปฏิกิริยาระหว่างยาโดยตรง แต่เป็นข้อควรระวังสำคัญ ผู้ที่เคยแพ้เพนิซิลลินมีโอกาสแพ้เซฟาเล็กซินสูงกว่าคนทั่วไปราว 6 เท่า เพราะโครงสร้างข้างเคียงเหมือนกัน",
+            "en": "Not a drug interaction as such, but an important caution: people with past penicillin allergy are about six times more likely to react to cephalexin, because the side chains are identical."
+          },
+          "evidence": {
+            "th": "การทบทวนอย่างเป็นระบบ",
+            "en": "Systematic review"
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลเรื่องเมทฟอร์มินมาจากอาสาสมัครสุขภาพดีเพียง 12 คนที่ได้ยาครั้งเดียว ยังสรุปถึงผู้ป่วยเบาหวานที่ใช้ยาต่อเนื่องไม่ได้",
+        "en": "The metformin data come from just 12 healthy volunteers given a single dose, and cannot be extended to people with diabetes on continuous treatment."
+      },
+      "source": "https://doi.org/10.1016/j.jinf.2021.05.037"
+    },
+    "price": {
+      "range": {
+        "th": "3–8 บาท/แคปซูล",
+        "en": "0.09–0.24 USD/capsule"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "ceftriaxone",
+    "name": {
+      "th": "เซฟไตรอะโซน",
+      "en": "Ceftriaxone"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Rocephin",
+      "Cefaxone",
+      "Triaxone",
+      "Zefxon",
+      "Ceftrex"
+    ],
+    "synonyms": [
+      "เซฟไตรแอกโซน",
+      "โรเซฟิน",
+      "Ceftriaxone sodium",
+      "ยาฉีดแก้อักเสบ"
+    ],
+    "indications": {
+      "th": "เซฟาโลสปอรินรุ่นที่ 3 ชนิดฉีด ใช้ในการติดเชื้อรุนแรง เช่น เยื่อหุ้มสมองอักเสบ ปอดอักเสบที่ต้องนอนโรงพยาบาล การติดเชื้อในกระแสเลือด การติดเชื้อทางเดินปัสสาวะที่ซับซ้อน และเป็นยาหลักสำหรับหนองในแท้ ฉีดวันละครั้งได้เพราะอยู่ในร่างกายนาน",
+      "en": "An injectable third-generation cephalosporin for serious infection — meningitis, pneumonia requiring admission, bloodstream infection, complicated urinary tract infection — and the mainstay for gonorrhoea. Once-daily dosing is possible because it lasts long in the body."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 1–2 กรัม ฉีดเข้าหลอดเลือดดำหรือกล้ามเนื้อวันละครั้ง ในเยื่อหุ้มสมองอักเสบใช้ขนาดสูงกว่าและแบ่งให้ทุก 12 ชั่วโมง หนองในแท้ใช้ฉีดเข้ากล้ามครั้งเดียว ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องให้แพทย์หรือเภสัชกรคำนวณ ยานี้เป็นยาฉีดเท่านั้น ไม่มีรูปแบบกิน",
+      "en": "Adults: usually 1–2 g intravenously or intramuscularly once daily; meningitis uses higher doses split every 12 hours, and gonorrhoea a single intramuscular dose. Paediatric doses are by body weight and must be worked out by a doctor or pharmacist. This drug is injection-only — there is no oral form."
+    },
+    "sideEffects": {
+      "th": "ในเด็ก ผลข้างเคียงที่พบบ่อยที่สุดคือระบบทางเดินอาหาร (37.4% ของรายงาน) รองลงมาคือระบบตับและทางเดินน้ำดี (24.6%) ตะกอนในถุงน้ำดีที่เรียกว่า biliary pseudolithiasis พบได้ถึง 1 ใน 5 ของเด็กที่ได้ยา แต่เกือบทั้งหมดหายได้เองเมื่อหยุดยา ปวดบริเวณที่ฉีดพบได้บ่อย",
+      "en": "In children the commonest adverse effects are gastrointestinal (37.4% of reports), then hepatobiliary (24.6%). Gallbladder sludge — biliary pseudolithiasis — affects as many as one in five treated children, though almost all of it reverses after stopping. Injection-site pain is common."
+    },
+    "warnings": {
+      "th": "ห้ามใช้ในทารกแรกเกิดที่ต้องได้รับสารน้ำที่มีแคลเซียมทางหลอดเลือดดำ เพราะเซฟไตรอะโซนกับแคลเซียมตกตะกอนในปอดและไตจนมีรายงานการเสียชีวิต และห้ามใช้ในทารกแรกเกิดที่มีภาวะตัวเหลืองรุนแรง เพราะยาแย่งที่จับอัลบูมินกับบิลิรูบิน ในเด็กที่เป็นโรคโลหิตจางชนิดเม็ดเลือดแดงรูปเคียว มีรายงานภาวะเม็ดเลือดแดงแตกจากภูมิคุ้มกันซึ่งทำให้เสียชีวิต 11 ราย",
+      "en": "It must not be used in newborns who need intravenous calcium-containing fluids, because ceftriaxone and calcium precipitate in the lungs and kidneys, with reported deaths; and not in newborns with severe jaundice, because the drug displaces bilirubin from albumin. In children with sickle cell disease, immune haemolytic anaemia has been reported and caused 11 deaths."
+    },
+    "summary": {
+      "th": "ยาฉีดที่เป็นเสาหลักของการติดเชื้อรุนแรงในโรงพยาบาล ฉีดวันละครั้งก็พอ และยังได้ผลเกือบสมบูรณ์กับหนองในแท้ ข้อจำกัดสำคัญอยู่ที่ทารกแรกเกิด ซึ่งมีข้อห้ามใช้ชัดเจนสองข้อ",
+      "en": "The injectable backbone of serious hospital infection — once a day is enough, and it still clears gonorrhoea almost completely. Its important limits are in newborns, where two clear contraindications apply."
+    },
+    "properties": {
+      "th": "เซฟไตรอะโซนเป็น β-lactam รุ่นที่ 3 ที่ออกแบบให้ทนต่อเอนไซม์ β-lactamase ของเชื้อแกรมลบได้ดีกว่ารุ่นก่อน จึงครอบคลุมเชื้อแกรมลบกว้างขึ้น ออกฤทธิ์โดยจับ penicillin-binding protein และหยุดการเชื่อมสาย peptidoglycan เช่นเดียวกับยากลุ่มเดียวกัน จุดเด่นทางเภสัชจลนศาสตร์คือจับกับโปรตีนในเลือดสูงมากและขับออกช้า ค่าครึ่งชีวิตราว 8 ชั่วโมงในผู้ใหญ่ จึงฉีดวันละครั้งได้ และซึมผ่านเข้าน้ำไขสันหลังได้ดีพอจะรักษาเยื่อหุ้มสมองอักเสบ",
+      "en": "Ceftriaxone is a third-generation β-lactam built to resist Gram-negative β-lactamases better than earlier ones, which widens its Gram-negative coverage. It binds penicillin-binding proteins and halts peptidoglycan cross-linking like the rest of its class. Pharmacokinetically it is distinctive: very highly protein-bound and slowly cleared, with a half-life of about 8 hours in adults, so once-daily dosing works — and it penetrates cerebrospinal fluid well enough to treat meningitis."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "β-lactam รุ่นที่ 3 ทนเอนไซม์ของเชื้อแกรมลบได้ดี ขับออกช้าจึงฉีดวันละครั้ง และเข้าน้ำไขสันหลังได้",
+          "en": "A third-generation β-lactam resistant to Gram-negative enzymes, slowly cleared so once-daily, and it reaches the CSF."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "กำจัดเชื้อหนองในแท้ได้ 98% และเป็นยาหลักของการติดเชื้อรุนแรงที่ต้องนอนโรงพยาบาล",
+          "en": "Clears gonorrhoea in 98% and anchors treatment of serious infections needing admission."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "ตะกอนในถุงน้ำดีพบได้ 1 ใน 5 ของเด็ก และมีข้อห้ามใช้ชัดเจนในทารกแรกเกิดสองกรณี",
+          "en": "Gallbladder sludge affects one in five children, and there are two clear newborn contraindications."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ห้ามให้พร้อมสารน้ำที่มีแคลเซียมในทารกแรกเกิด และมีสัญญาณเรื่องหัวใจเมื่อใช้ร่วมกับแลนโซพราโซล",
+          "en": "Never with calcium-containing fluids in newborns, and a cardiac signal alongside lansoprazole."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ป่วยติดเชื้อรุนแรงที่ต้องฉีดยา และหนองในแท้ ไม่เหมาะกับทารกแรกเกิดที่ตัวเหลืองหรือต้องได้แคลเซียม",
+          "en": "Patients with serious infection needing injection, and gonorrhoea. Not for jaundiced newborns or those needing calcium."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Ross JDC, et al. (2019). Gentamicin compared with ceftriaxone for the treatment of gonorrhoea (G-TOG): a randomised non-inferiority trial. Lancet.",
+        "url": "https://doi.org/10.1016/S0140-6736(18)32817-4"
+      },
+      {
+        "cite": "Dahyot-Fizelier C, et al. (2024). Ceftriaxone to prevent early ventilator-associated pneumonia in patients with acute brain injury. Lancet Respir Med.",
+        "url": "https://doi.org/10.1016/S2213-2600(23)00471-X"
+      },
+      {
+        "cite": "Zeng L, et al. (2020). Safety of ceftriaxone in paediatrics: a systematic review. Arch Dis Child.",
+        "url": "https://doi.org/10.1136/archdischild-2019-317950"
+      },
+      {
+        "cite": "Cuzzolin L, et al. (2021). Ceftriaxone-associated biliary pseudolithiasis in children: do we know enough? Fundam Clin Pharmacol.",
+        "url": "https://doi.org/10.1111/fcp.12577"
+      },
+      {
+        "cite": "Steadman E, et al. (2010). Evaluation of a potential clinical interaction between ceftriaxone and calcium. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.01111-09"
+      },
+      {
+        "cite": "Mitsuboshi S, et al. (2024). Concomitant use of lansoprazole and ceftriaxone is associated with an increased risk of ventricular arrhythmias and cardiac arrest. J Infect.",
+        "url": "https://doi.org/10.1016/j.jinf.2024.106202"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "ในหนองในแท้ การทดลองสุ่มผู้ป่วย 720 คนเทียบกับ gentamicin พบว่าเซฟไตรอะโซนกำจัดเชื้อได้ 98% (299 จาก 306 คน) ที่ 2 สัปดาห์หลังรักษา ซึ่งเป็นเหตุผลที่ยังเป็นยาหลักของโรคนี้ ส่วนการใช้ป้องกันปอดอักเสบจากเครื่องช่วยหายใจในผู้ป่วยบาดเจ็บสมอง การทดลองสุ่มผู้ป่วย 345 คนให้ผลที่ต้องอ่านฉบับเต็มเพื่อสรุป",
+      "en": "For gonorrhoea, a randomised trial in 720 patients against gentamicin found ceftriaxone cleared the infection in 98% (299 of 306) at two weeks — the reason it remains the mainstay. For preventing ventilator-associated pneumonia after brain injury, a randomised trial of 345 patients requires the full text to interpret.",
+      "source": "https://doi.org/10.1016/S0140-6736(18)32817-4"
+    },
+    "safety": {
+      "score": 3,
+      "th": "การทบทวนอย่างเป็นระบบในเด็กรวม 112 การศึกษา ผู้ป่วยเด็ก 5,717 คน พบรายงานผลข้างเคียง 1,136 ครั้ง ส่วนใหญ่เป็นระบบทางเดินอาหาร ผลข้างเคียงรุนแรงที่ทำให้ต้องหยุดยาพบใน 86 คน สาเหตุหลักสองอันดับแรกคือภาวะเม็ดเลือดแดงแตกจากภูมิคุ้มกัน (34.9%) และตะกอนในถุงน้ำดี (26.7%) ภาวะเม็ดเลือดแดงแตกหลังให้ยาทางหลอดเลือดดำทำให้เด็กเสียชีวิต 11 ราย ซึ่งทุกรายเป็นโรคเม็ดเลือดแดงรูปเคียว ส่วนตะกอนในถุงน้ำดีเกือบทั้งหมดหายได้เอง แต่พบบ่อยถึง 20.7%",
+      "en": "A systematic review in children covering 112 studies and 5,717 patients found 1,136 adverse drug reactions, mostly gastrointestinal. Serious reactions forcing discontinuation occurred in 86 children, the two leading causes being immune haemolytic anaemia (34.9%) and biliary pseudolithiasis (26.7%). Haemolytic anaemia after intravenous ceftriaxone killed 11 children, all of whom had sickle cell disease. Biliary sludge is almost always reversible but common, at 20.7%.",
+      "source": "https://doi.org/10.1136/archdischild-2019-317950"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาที่สำคัญที่สุดของเซฟไตรอะโซนไม่ใช่เรื่องเอนไซม์ตับ แต่เป็นการตกตะกอนทางเคมีกับแคลเซียม ซึ่งเป็นเรื่องของการบริหารยาโดยตรง",
+      "en": "Ceftriaxone's most important interaction is not about liver enzymes but a chemical precipitation with calcium — a matter of how the drug is given.",
+      "list": [
+        {
+          "with": {
+            "th": "สารน้ำที่มีแคลเซียมทางหลอดเลือดดำ",
+            "en": "Intravenous calcium-containing solutions"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในทารกแรกเกิดถือเป็นข้อห้ามใช้ เพราะเกิดตะกอนเซฟไตรอะโซน-แคลเซียมในปอดและไตจนมีรายงานการเสียชีวิต ในผู้ที่อายุเกิน 28 วัน ให้เว้นระยะและล้างสายให้สะอาดระหว่างยาสองชนิด",
+            "en": "In newborns this is a contraindication: ceftriaxone-calcium precipitates in the lungs and kidneys, with reported deaths. Beyond 28 days of age the two may be given sequentially if the line is thoroughly flushed between them."
+          },
+          "evidence": {
+            "th": "ฉลากยาและรายงานหลังออกสู่ตลาด",
+            "en": "Label and post-marketing reports"
+          }
+        },
+        {
+          "with": {
+            "th": "แลนโซพราโซล (Lansoprazole)",
+            "en": "Lansoprazole"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ฐานข้อมูลโรงพยาบาลญี่ปุ่นขนาดใหญ่พบว่าการใช้ร่วมกันสัมพันธ์กับหัวใจเต้นผิดจังหวะชนิดรุนแรงและหัวใจหยุดเต้นมากขึ้น (HR 2.92; 95% CI 1.99–4.29 สำหรับชนิดกิน และ HR 4.57; 1.24–16.80 สำหรับชนิดฉีด) เทียบกับการใช้ sulbactam/ampicillin ร่วมกับแลนโซพราโซล",
+            "en": "A large Japanese hospital database found combined use associated with more ventricular arrhythmia and cardiac arrest (HR 2.92; 95% CI 1.99–4.29 for oral and HR 4.57; 1.24–16.80 for intravenous lansoprazole) compared with sulbactam/ampicillin plus lansoprazole."
+          },
+          "evidence": {
+            "th": "งานสังเกตจากฐานข้อมูล",
+            "en": "Database observational study"
+          }
+        },
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "เช่นเดียวกับยาปฏิชีวนะหลายตัว อาจทำให้ค่า INR สูงขึ้น ควรติดตามระหว่างใช้",
+            "en": "Like many antibiotics it may raise INR; monitoring during treatment is advised."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลแลนโซพราโซลเป็นงานสังเกตชิ้นเดียวจากฐานข้อมูลในญี่ปุ่น ยังไม่มีการยืนยันจากงานอื่น จึงควรอ่านเป็นสัญญาณที่ต้องติดตาม ไม่ใช่ข้อสรุป",
+        "en": "The lansoprazole finding is a single observational study from one Japanese database and has not been confirmed elsewhere, so read it as a signal to watch rather than a conclusion."
+      },
+      "source": "https://doi.org/10.1016/j.jinf.2024.106202"
+    },
+    "price": {
+      "range": {
+        "th": "40–120 บาท/ขวด",
+        "en": "1.20–3.60 USD/vial"
+      },
+      "level": 3
+    }
+  },
+  {
+    "id": "clarithromycin",
+    "name": {
+      "th": "คลาริโทรมัยซิน",
+      "en": "Clarithromycin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Klacid",
+      "Biaxin",
+      "Clarith",
+      "Claribid",
+      "Fromilid"
+    ],
+    "synonyms": [
+      "คลาริโธรมัยซิน",
+      "คลาซิด",
+      "Clarithromycin",
+      "ยาฆ่าเชื้อกระเพาะ"
+    ],
+    "indications": {
+      "th": "แมคโครไลด์ที่ใช้ในการติดเชื้อทางเดินหายใจ การติดเชื้อที่ผิวหนัง และที่สำคัญที่สุดคือเป็นส่วนหนึ่งของสูตรกำจัดเชื้อ Helicobacter pylori ในโรคกระเพาะอาหาร",
+      "en": "A macrolide for respiratory and skin infections and, most importantly, a component of regimens to eradicate Helicobacter pylori in gastric disease."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 250–500 มก. ทุก 12 ชั่วโมง ในสูตรกำจัดเชื้อ H. pylori ใช้ 500 มก. วันละ 2 ครั้งร่วมกับยาอื่น ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องดูฉลากผลิตภัณฑ์หรือให้เภสัชกรคำนวณให้ ผู้ที่ไตเสื่อมรุนแรงต้องปรับขนาดยา",
+      "en": "Adults: usually 250–500 mg every 12 hours; in H. pylori regimens, 500 mg twice daily alongside other drugs. Paediatric doses are by body weight — follow the label or ask a pharmacist. The dose must be reduced in severe kidney impairment."
+    },
+    "sideEffects": {
+      "th": "รสขมหรือรสโลหะในปากเป็นอาการเฉพาะตัวที่พบบ่อยและกวนใจผู้ป่วยมาก นอกจากนี้มีคลื่นไส้ ปวดท้อง ท้องเสีย และปวดศีรษะ",
+      "en": "A bitter or metallic taste is a characteristic and frequently troublesome effect. Nausea, stomach pain, diarrhoea and headache also occur."
+    },
+    "warnings": {
+      "th": "คลาริโทรมัยซินยับยั้งเอนไซม์ CYP3A4 อย่างแรง ซึ่งเป็นสาเหตุของปฏิกิริยาระหว่างยาที่อันตรายที่สุดของยาตัวนี้ ก่อนใช้ควรทบทวนยาประจำตัวทุกตัวกับเภสัชกร โดยเฉพาะยาลดไขมันกลุ่มสแตติน ยาต้านการแข็งตัวของเลือดรุ่นใหม่ และยาความดันกลุ่ม calcium-channel blocker ควรระวังในผู้ที่มีช่วง QT ยาว",
+      "en": "Clarithromycin strongly inhibits CYP3A4, the source of its most dangerous interactions. Every regular medicine should be reviewed with a pharmacist before use — especially statins, direct oral anticoagulants and calcium-channel blockers. Caution is needed in anyone with a long QT interval."
+    },
+    "summary": {
+      "th": "แมคโครไลด์ที่แรงกว่าและมีที่ใช้เฉพาะกว่าอะซิโทรมัยซิน โดยเฉพาะในการกำจัดเชื้อ H. pylori ราคาจ่ายคือปฏิกิริยาระหว่างยาที่มากกว่าเพื่อนในกลุ่ม เพราะยับยั้งเอนไซม์ CYP3A4 อย่างแรง ส่วนข้อกังวลเรื่องหัวใจที่เคยเป็นข่าว งานขนาดใหญ่ล่าสุดไม่พบความเสี่ยงเพิ่ม",
+      "en": "A stronger, more specialised macrolide than azithromycin, above all for eradicating H. pylori. The price is more drug interactions than its relatives, because it strongly inhibits CYP3A4. As for the cardiac worry that once made headlines, the largest recent studies find no increased risk."
+    },
+    "properties": {
+      "th": "คลาริโทรมัยซินจับกับ 23S rRNA ของไรโบโซมหน่วยย่อย 50S ที่อุโมงค์ทางออกของสายเพปไทด์ เช่นเดียวกับแมคโครไลด์ตัวอื่น จึงรบกวนการสร้างโปรตีนของแบคทีเรีย สิ่งที่แยกยานี้ออกจากอะซิโทรมัยซินไม่ใช่กลไกฆ่าเชื้อ แต่เป็นการที่ตัวยาเองยับยั้งเอนไซม์ CYP3A4 ของคนอย่างแรง ทำให้ยาอื่นที่อาศัยเอนไซม์นี้คั่งในร่างกายจนเกิดพิษได้ นอกจากนี้ยังมีฤทธิ์ปรับภูมิคุ้มกันที่กำลังถูกศึกษาในโรคปอดอักเสบ",
+      "en": "Clarithromycin binds the 23S rRNA of the 50S ribosomal subunit at the peptide exit tunnel, like other macrolides, disrupting bacterial protein synthesis. What separates it from azithromycin is not how it kills bacteria but that the drug itself strongly inhibits human CYP3A4, letting other drugs that depend on that enzyme accumulate to toxic levels. It also has immune-modulating effects now being studied in pneumonia."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับไรโบโซม 50S หยุดการสร้างโปรตีนของเชื้อ และยับยั้งเอนไซม์ CYP3A4 ของคนอย่างแรงไปด้วย",
+          "en": "Binds the 50S ribosome to stop bacterial protein synthesis — and strongly inhibits human CYP3A4 as well."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "เป็นส่วนสำคัญของสูตรกำจัดเชื้อ H. pylori แต่สูตรดั้งเดิมเริ่มแพ้สูตรใหม่เพราะเชื้อดื้อยามากขึ้น",
+          "en": "Central to H. pylori eradication, though the original regimen is losing ground to newer ones as resistance rises."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "งานขนาดใหญ่กว่า 8 ล้านคนไม่พบว่าเพิ่มอัตราตายระยะยาว ข้อกังวลเรื่องหัวใจไม่ได้รับการยืนยัน",
+          "en": "Studies covering over 8 million people found no rise in long-term mortality; the cardiac concern was not confirmed."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "มากที่สุดในกลุ่มแมคโครไลด์ ที่ต้องระวัง: สแตติน ยาต้านการแข็งตัวของเลือดรุ่นใหม่ และยาความดัน CCB",
+          "en": "The most of any macrolide. Watch: statins, direct oral anticoagulants and calcium-channel blockers."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่ต้องกำจัดเชื้อ H. pylori และการติดเชื้อทางเดินหายใจบางกรณี ไม่เหมาะกับผู้ที่กินยาประจำหลายชนิด",
+          "en": "People needing H. pylori eradication and some respiratory infections. Less suitable for anyone on several regular drugs."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Giamarellos-Bourboulis EJ, et al. (2024). Clarithromycin for early anti-inflammatory responses in community-acquired pneumonia (ACCESS): a randomised controlled trial. Lancet Respir Med.",
+        "url": "https://doi.org/10.1016/S2213-2600(23)00412-5"
+      },
+      {
+        "cite": "Medel-Jara P, et al. (2026). Comparison between optimized bismuth quadruple therapy and standard clarithromycin triple therapy for Helicobacter pylori. Lancet Reg Health Am.",
+        "url": "https://doi.org/10.1016/j.lana.2025.101312"
+      },
+      {
+        "cite": "You X, et al. (2019). Clarithromycin use and the risk of mortality and cardiovascular events: a systematic review and meta-analysis. PLoS One.",
+        "url": "https://doi.org/10.1371/journal.pone.0226637"
+      },
+      {
+        "cite": "Berni E, et al. (2017). Risk of cardiovascular events, arrhythmia and all-cause mortality associated with clarithromycin versus alternative antibiotics. BMJ Open.",
+        "url": "https://doi.org/10.1136/bmjopen-2016-013398"
+      },
+      {
+        "cite": "Gandhi S, et al. (2013). Calcium-channel blocker-clarithromycin drug interactions and acute kidney injury. JAMA.",
+        "url": "https://doi.org/10.1001/jama.2013.282426"
+      },
+      {
+        "cite": "Hill K, et al. (2020). Risk of hospitalization with hemorrhage among older adults taking clarithromycin vs azithromycin and direct oral anticoagulants. JAMA Intern Med.",
+        "url": "https://doi.org/10.1001/jamainternmed.2020.1835"
+      },
+      {
+        "cite": "Hougaard Christensen MM, et al. (2020). Interaction potential between clarithromycin and individual statins: a systematic review. Basic Clin Pharmacol Toxicol.",
+        "url": "https://doi.org/10.1111/bcpt.13343"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในโรคกระเพาะจากเชื้อ H. pylori การทดลองสุ่มผู้ป่วย 127 คนพบว่าสูตร bismuth quadruple แบบปรับปรุงกำจัดเชื้อได้ดีกว่าสูตรสามตัวมาตรฐานที่มีคลาริโทรมัยซินอย่างมีนัยสำคัญ (95% เทียบกับสูตรมาตรฐาน) สะท้อนว่าเชื้อดื้อยากลุ่มนี้มากขึ้นจนสูตรดั้งเดิมเริ่มใช้ไม่ได้ผลในหลายพื้นที่ ส่วนในปอดอักเสบชุมชน การทดลองสุ่มผู้ป่วย 278 คน (ACCESS) ศึกษาการเพิ่มคลาริโทรมัยซินเข้ากับการรักษามาตรฐานเพื่อลดการอักเสบในระยะแรก",
+      "en": "In H. pylori gastric disease, a randomised trial of 127 patients found an optimised bismuth quadruple regimen eradicated the organism significantly better than standard clarithromycin-based triple therapy (95% versus standard) — a sign that resistance has risen enough for the original regimen to be failing in many regions. In community-acquired pneumonia, a 278-patient randomised trial (ACCESS) tested adding clarithromycin to standard care for early anti-inflammatory effect.",
+      "source": "https://doi.org/10.1016/j.lana.2025.101312"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ความกังวลเรื่องหัวใจไม่ได้รับการยืนยันจากงานขนาดใหญ่ การวิเคราะห์อภิมานรวม 13 การศึกษา ผู้เข้าร่วมกว่า 8.35 ล้านคน พบว่าการใช้คลาริโทรมัยซินไม่สัมพันธ์กับอัตราตายระยะยาวที่เพิ่มขึ้น (RR 1.09; 95% CI 0.91–1.32) ทั้งในผู้ที่มีและไม่มีโรคหัวใจร่วม และงานในสหราชอาณาจักรจากการรักษาการติดเชื้อทางเดินหายใจกว่า 1.39 ล้านครั้ง ไม่พบความต่างของเหตุการณ์ทางหัวใจเทียบกับยาปฏิชีวนะตัวอื่น (OR 1.00; 0.82–1.22 ในทางเดินหายใจส่วนล่าง)",
+      "en": "The cardiac concern has not held up in large studies. A meta-analysis of 13 studies and over 8.35 million people found clarithromycin use was not associated with increased long-term all-cause mortality (RR 1.09; 95% CI 0.91–1.32), in people with or without cardiovascular disease. A UK study of more than 1.39 million respiratory-infection treatments found no difference in cardiovascular events against other antibiotics (OR 1.00; 0.82–1.22 in lower respiratory infection).",
+      "source": "https://doi.org/10.1371/journal.pone.0226637"
+    },
+    "interactions": {
+      "th": "นี่คือจุดอ่อนที่สุดของคลาริโทรมัยซิน ยานี้ยับยั้ง CYP3A4 อย่างแรง ยาหลายชนิดจึงคั่งในร่างกายจนเป็นอันตราย ต่างจากอะซิโทรมัยซินซึ่งไม่ยับยั้งเอนไซม์นี้",
+      "en": "This is clarithromycin's weakest point. It strongly inhibits CYP3A4, so many drugs build up to dangerous levels — unlike azithromycin, which does not inhibit the enzyme.",
+      "list": [
+        {
+          "with": {
+            "th": "ยาลดความดันกลุ่ม calcium-channel blocker",
+            "en": "Calcium-channel blockers"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในผู้สูงอายุที่กินยากลุ่มนี้ คนที่ได้คลาริโทรมัยซินเข้าโรงพยาบาลด้วยไตบาดเจ็บเฉียบพลันมากกว่าคนที่ได้อะซิโทรมัยซินราว 2 เท่า ถ้าจำเป็นต้องใช้แมคโครไลด์ อะซิโทรมัยซินปลอดภัยกว่าในกรณีนี้",
+            "en": "Among older adults on these drugs, those given clarithromycin were hospitalised with acute kidney injury about twice as often as those given azithromycin. If a macrolide is needed, azithromycin is the safer choice here."
+          },
+          "evidence": {
+            "th": "งานสังเกตระดับประชากร",
+            "en": "Population-based observational"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาต้านการแข็งตัวของเลือดรุ่นใหม่ (DOAC)",
+            "en": "Direct oral anticoagulants (DOACs)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในผู้สูงอายุ 24,943 คนที่กิน DOAC การได้คลาริโทรมัยซินสัมพันธ์กับการเข้าโรงพยาบาลจากเลือดออกรุนแรงมากกว่าการได้อะซิโทรมัยซิน (0.77% เทียบกับกลุ่มอะซิโทรมัยซิน)",
+            "en": "Among 24,943 older adults taking a DOAC, clarithromycin was associated with more hospital admissions for major haemorrhage than azithromycin (0.77% versus the azithromycin group)."
+          },
+          "evidence": {
+            "th": "งานสังเกตระดับประชากร",
+            "en": "Population-based observational"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาลดไขมันกลุ่มสแตติน",
+            "en": "Statins"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "คลาริโทรมัยซินทำให้ระดับสแตตินบางตัวสูงขึ้นจนเสี่ยงกล้ามเนื้อสลาย ความเสี่ยงต่างกันไปตามชนิดของสแตติน บางตัวต้องหยุดชั่วคราวระหว่างใช้ยาปฏิชีวนะ",
+            "en": "Clarithromycin raises the level of some statins enough to risk muscle breakdown. The risk differs by statin, and some must be paused during the antibiotic course."
+          },
+          "evidence": {
+            "th": "การทบทวนอย่างเป็นระบบ",
+            "en": "Systematic review"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาที่ยืดช่วง QT",
+            "en": "QT-prolonging drugs"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "แม้งานขนาดใหญ่จะไม่พบความเสี่ยงหัวใจโดยรวมเพิ่ม แต่ในผู้ที่มีช่วง QT ยาวอยู่แล้วหรือใช้ยายืด QT ร่วมด้วย ยังควรระวังเป็นรายบุคคล",
+            "en": "Although large studies find no overall rise in cardiac risk, caution is still warranted in anyone with an already long QT or taking other QT-prolonging drugs."
+          },
+          "evidence": {
+            "th": "ฉลากยาและงานสังเกต",
+            "en": "Label and observational data"
+          }
+        }
+      ],
+      "note": {
+        "th": "คลาริโทรมัยซินมีปฏิกิริยากับยาอื่นมากกว่าอะซิโทรมัยซินอย่างชัดเจน ถ้าผู้ป่วยกินยาประจำหลายชนิด การเลือกอะซิโทรมัยซินแทนมักปลอดภัยกว่า",
+        "en": "Clarithromycin interacts considerably more than azithromycin; for a patient on several regular medicines, choosing azithromycin instead is often safer."
+      },
+      "source": "https://doi.org/10.1001/jamainternmed.2020.1835"
+    },
+    "price": {
+      "range": {
+        "th": "12–30 บาท/เม็ด",
+        "en": "0.36–0.90 USD/tab"
+      },
+      "level": 2
+    }
+  },
+  {
+    "id": "norfloxacin",
+    "name": {
+      "th": "นอร์ฟลอกซาซิน",
+      "en": "Norfloxacin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Noroxin",
+      "Lexinor",
+      "Norflox",
+      "Uroflox"
+    ],
+    "synonyms": [
+      "นอร์ฟล็อกซาซิน",
+      "Norfloxacin",
+      "ยาแก้กระเพาะปัสสาวะอักเสบ"
+    ],
+    "indications": {
+      "th": "ฟลูออโรควิโนโลนรุ่นแรกที่เข้มข้นในปัสสาวะสูงแต่ในเลือดต่ำ จึงใช้ได้เฉพาะการติดเชื้อทางเดินปัสสาวะและต่อมลูกหมากอักเสบ อีกการใช้หนึ่งคือป้องกันการติดเชื้อในผู้ป่วยตับแข็งระยะท้าย ปัจจุบันหลายประเทศถอนทะเบียนยานี้แล้วเพราะมีทางเลือกที่ปลอดภัยกว่า",
+      "en": "A first-generation fluoroquinolone that concentrates in urine but poorly in blood, so its use is confined to urinary tract infection and prostatitis. Another use is preventing infection in advanced cirrhosis. Many countries have now withdrawn it because safer options exist."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 400 มก. ทุก 12 ชั่วโมง ส่วนการใช้ป้องกันระยะยาวในผู้ป่วยตับแข็งใช้ขนาดต่ำกว่า ต้องกินตอนท้องว่าง อย่างน้อย 1 ชั่วโมงก่อนอาหารหรือ 2 ชั่วโมงหลังอาหาร ดื่มน้ำมาก ๆ และห้ามกินพร้อมนม ยาลดกรด หรือวิตามินที่มีธาตุเหล็กหรือสังกะสี เพราะจะดูดซึมไม่ได้ ไม่ใช้ในเด็กและวัยรุ่นที่กระดูกยังเจริญไม่เต็มที่",
+      "en": "Adults: usually 400 mg every 12 hours; long-term prophylaxis in cirrhosis uses a lower dose. It must be taken on an empty stomach, at least an hour before or two hours after food, with plenty of water, and never with milk, antacids or iron- or zinc-containing supplements, which block absorption. It is not used in children or adolescents whose bones are still growing."
+    },
+    "sideEffects": {
+      "th": "คลื่นไส้ ปวดศีรษะ และเวียนศีรษะพบได้บ่อย การเฝ้าระวังหลังออกสู่ตลาดในสหราชอาณาจักรเปรียบเทียบนอร์ฟลอกซาซินกับซิโปรฟลอกซาซิน ออฟลอกซาซิน อะซิโทรมัยซิน และเซฟิกซีม พบว่าผลข้างเคียงส่วนใหญ่ไม่รุนแรง",
+      "en": "Nausea, headache and dizziness are common. UK post-marketing surveillance comparing norfloxacin with ciprofloxacin, ofloxacin, azithromycin and cefixime found most adverse effects were not serious."
+    },
+    "warnings": {
+      "th": "ยากลุ่มฟลูออโรควิโนโลนมีคำเตือนกรอบดำขององค์การอาหารและยาสหรัฐฯ เรื่องเอ็นอักเสบและเอ็นขาด เส้นประสาทส่วนปลายเสียหายซึ่งอาจถาวร ผลต่อระบบประสาทส่วนกลาง และการทำให้อาการ myasthenia gravis แย่ลง ปี 2561 มีการเพิ่มคำเตือนเรื่องหลอดเลือดแดงใหญ่โป่งพองและฉีกขาด องค์การอาหารและยาสหรัฐฯ ระบุว่าไม่ควรใช้ยากลุ่มนี้ ในการติดเชื้อทางเดินปัสสาวะแบบไม่ซับซ้อน หลอดลมอักเสบเฉียบพลัน และไซนัสอักเสบเฉียบพลัน หากยังมีทางเลือกอื่น นอร์ฟลอกซาซินถูกถอนออกจากตลาดในหลายประเทศแล้ว หากมีทางเลือกอื่นควรใช้ตัวอื่นแทน",
+      "en": "Fluoroquinolones carry a US FDA boxed warning for tendinitis and tendon rupture, peripheral neuropathy that may be permanent, central nervous system effects, and worsening of myasthenia gravis. A warning about aortic aneurysm and dissection was added in 2018. The FDA states that this class should not be used for uncomplicated urinary tract infection, acute bronchitis or acute sinusitis when other options remain. Norfloxacin has been withdrawn in several countries; where an alternative exists, it should be used instead."
+    },
+    "summary": {
+      "th": "ฟลูออโรควิโนโลนรุ่นเก่าที่เหลือที่ใช้แคบมาก คือการติดเชื้อทางเดินปัสสาวะและการป้องกันการติดเชื้อในตับแข็ง เนื่องจากมีคำเตือนกรอบดำของยาทั้งกลุ่มและมีทางเลือกที่ปลอดภัยกว่า หลายประเทศจึงเลิกใช้แล้ว",
+      "en": "An older fluoroquinolone with a now very narrow role — urinary infection and infection prophylaxis in cirrhosis. Given the class boxed warning and safer alternatives, many countries have stopped using it."
+    },
+    "properties": {
+      "th": "นอร์ฟลอกซาซินยับยั้งเอนไซม์ DNA gyrase และ topoisomerase IV ของแบคทีเรีย ซึ่งทำหน้าที่คลายเกลียวและจัดระเบียบดีเอ็นเอระหว่างการแบ่งตัว เมื่อเอนไซม์ถูกยับยั้ง สายดีเอ็นเอที่ถูกตัดไว้จะเชื่อมกลับไม่ได้ เซลล์จึงตาย สิ่งที่ทำให้ยานี้ต่างจากฟลูออโรควิโนโลนรุ่นหลังคือดูดซึมเข้ากระแสเลือดได้น้อยและถูกขับออกทางปัสสาวะในรูปเดิมมาก จึงเข้มข้นพอฆ่าเชื้อได้เฉพาะในทางเดินปัสสาวะ ไม่พอสำหรับการติดเชื้อในระบบอื่น",
+      "en": "Norfloxacin inhibits bacterial DNA gyrase and topoisomerase IV, the enzymes that unwind and organise DNA during replication. With them blocked, the cut DNA strands cannot be rejoined and the cell dies. What separates it from later fluoroquinolones is poor absorption into the bloodstream and heavy excretion unchanged in urine, so it reaches bacteria-killing concentrations only in the urinary tract, not elsewhere."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยับยั้ง DNA gyrase ของแบคทีเรีย เข้มข้นเฉพาะในปัสสาวะ จึงใช้ได้แค่การติดเชื้อทางเดินปัสสาวะ",
+          "en": "Inhibits bacterial DNA gyrase; concentrates only in urine, so its use is confined to urinary infection."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ลดอัตราตายในตับแข็งระยะท้ายเมื่อวิเคราะห์แบบคิดการปลูกถ่ายร่วมด้วย ส่วนงานด้านทางเดินปัสสาวะมีขนาดเล็ก",
+          "en": "Lowers mortality in advanced cirrhosis in a competing-risk analysis; the urinary studies are small."
+        },
+        "score": 3
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "มีคำเตือนกรอบดำของยาทั้งกลุ่ม เอ็นขาด เส้นประสาทเสียหายถาวร และหลอดเลือดแดงใหญ่ฉีกขาด",
+          "en": "Carries the class boxed warning: tendon rupture, permanent nerve damage and aortic dissection."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "นม ยาลดกรด ธาตุเหล็กและสังกะสีทำให้ยาไม่ดูดซึม และยานี้ทำให้ทีโอฟิลลีนคั่งจนเป็นพิษได้",
+          "en": "Milk, antacids, iron and zinc block absorption; it also lets theophylline build up toward toxicity."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "เหลือที่ใช้น้อยมาก หลายประเทศถอนทะเบียนแล้ว ควรใช้ตัวอื่นถ้ามีทางเลือก",
+          "en": "Very little role left; withdrawn in several countries. Use something else where there is a choice."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Moreau R, et al. (2018). Effects of long-term norfloxacin therapy in patients with advanced cirrhosis. Gastroenterology.",
+        "url": "https://doi.org/10.1053/j.gastro.2018.08.026"
+      },
+      {
+        "cite": "Nicolle LE, et al. (1989). Prospective, randomized, placebo-controlled trial of norfloxacin for the prophylaxis of recurrent urinary tract infection in women. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.33.7.1032"
+      },
+      {
+        "cite": "Corrado ML, et al. (1987). Norfloxacin: review of safety studies. Am J Med.",
+        "url": "https://doi.org/10.1016/0002-9343(87)90614-0"
+      },
+      {
+        "cite": "Wilton LV, et al. (1996). A comparison of ciprofloxacin, norfloxacin, ofloxacin, azithromycin and cefixime examined by observational cohort studies. Br J Clin Pharmacol.",
+        "url": "https://doi.org/10.1046/j.1365-2125.1996.03013.x"
+      },
+      {
+        "cite": "Nix DE, et al. (1990). Inhibition of norfloxacin absorption by antacids. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.34.3.432"
+      },
+      {
+        "cite": "Davis RL, et al. (1989). Effect of norfloxacin on theophylline metabolism. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.33.2.212"
+      },
+      {
+        "cite": "FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics (2018).",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
+      }
+    ],
+    "efficacy": {
+      "score": 3,
+      "th": "ในผู้ป่วยตับแข็งระยะท้าย การทดลองสุ่มพบว่าอัตราตายที่ 6 เดือนไม่ต่างกันอย่างมีนัยสำคัญในการวิเคราะห์หลัก (14.8% เทียบกับ 19.7% ในกลุ่มยาหลอก, P=.21) แต่เมื่อวิเคราะห์โดยคิดการปลูกถ่ายตับเป็นเหตุการณ์แข่งขัน กลุ่มที่ได้ยามีอัตราตายสะสมต่ำกว่าอย่างมีนัยสำคัญ (SHR 0.59; 95% CI 0.35–0.99) ส่วนการป้องกันกระเพาะปัสสาวะอักเสบซ้ำในผู้หญิง มีการทดลองเทียบยาหลอกในผู้เข้าร่วมเพียง 30 คน ซึ่งเล็กเกินกว่าจะสรุปได้หนักแน่น",
+      "en": "In advanced cirrhosis, a randomised trial found 6-month mortality not significantly different in the main analysis (14.8% versus 19.7% on placebo, P=.21), but when liver transplantation was treated as a competing risk, cumulative mortality was significantly lower on the drug (SHR 0.59; 95% CI 0.35–0.99). For preventing recurrent cystitis in women, the placebo-controlled trial enrolled only 30 participants — too few for a firm conclusion.",
+      "source": "https://doi.org/10.1053/j.gastro.2018.08.026"
+    },
+    "safety": {
+      "score": 2,
+      "th": "ตัวยาเองทนได้ดีในการใช้ระยะสั้นตามงานทบทวนความปลอดภัยยุคแรกและการเฝ้าระวังหลังออกสู่ตลาด แต่คะแนนต่ำเพราะคำเตือนกรอบดำของยาทั้งกลุ่ม ซึ่งครอบคลุมเอ็นขาด เส้นประสาทส่วนปลายเสียหายที่อาจถาวร และหลอดเลือดแดงใหญ่ฉีกขาด ความเสี่ยงเหล่านี้แม้พบไม่บ่อยแต่รุนแรงและบางอย่างไม่หายขาด เมื่อเทียบกับประโยชน์ในโรคที่ไม่รุนแรงจึงมักไม่คุ้ม",
+      "en": "The drug itself is well tolerated in short courses, according to early safety reviews and post-marketing surveillance. The low score reflects the class boxed warning: tendon rupture, possibly permanent peripheral nerve damage, and aortic dissection. These are uncommon but severe and sometimes irreversible, so for mild illness the trade-off is usually not worth it.",
+      "source": "https://doi.org/10.1016/0002-9343(87)90614-0"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาสำคัญสองแบบ คือการถูกขัดขวางการดูดซึมโดยแร่ธาตุ และการยับยั้งการทำลายยาอื่นที่ตับ",
+      "en": "Two interactions matter: minerals blocking its absorption, and its blocking of other drugs' breakdown in the liver.",
+      "list": [
+        {
+          "with": {
+            "th": "ยาลดกรดที่มีอะลูมิเนียมหรือแมกนีเซียม",
+            "en": "Aluminium- or magnesium-containing antacids"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลดการดูดซึมนอร์ฟลอกซาซินอย่างมาก ในอาสาสมัคร 12 คน การกินยาลดกรดก่อนยาปฏิชีวนะเพียง 5 นาทีทำให้ยาเข้าสู่ร่างกายได้น้อยลงชัดเจน ต้องเว้นระยะอย่างน้อย 2 ชั่วโมง",
+            "en": "They markedly reduce absorption. In 12 volunteers, taking an antacid just 5 minutes before the antibiotic clearly lowered how much drug entered the body. Separate the doses by at least 2 hours."
+          },
+          "evidence": {
+            "th": "การทดลองไขว้ในคน",
+            "en": "Human crossover trial"
+          }
+        },
+        {
+          "with": {
+            "th": "ทีโอฟิลลีน (Theophylline)",
+            "en": "Theophylline"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในอาสาสมัคร 10 คน นอร์ฟลอกซาซินลดการกำจัดทีโอฟิลลีนและยืดค่าครึ่งชีวิต ทำให้ยาคั่งจนเสี่ยงเกิดพิษ ซึ่งแสดงออกเป็นใจสั่น ชัก หรือหัวใจเต้นผิดจังหวะ",
+            "en": "In 10 volunteers, norfloxacin reduced theophylline clearance and lengthened its half-life, letting it accumulate toward toxicity — palpitations, seizures or arrhythmia."
+          },
+          "evidence": {
+            "th": "การทดลองไขว้ในคน",
+            "en": "Human crossover trial"
+          }
+        },
+        {
+          "with": {
+            "th": "นม ธาตุเหล็ก และสังกะสี",
+            "en": "Milk, iron and zinc"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "แร่ธาตุเหล่านี้จับกับตัวยาในทางเดินอาหารจนดูดซึมไม่ได้ เป็นสาเหตุที่พบบ่อยของการรักษาล้มเหลวโดยไม่รู้ตัว",
+            "en": "These minerals bind the drug in the gut so it cannot be absorbed — a common and unrecognised cause of treatment failure."
+          },
+          "evidence": {
+            "th": "ฉลากยาและงานเภสัชจลนศาสตร์",
+            "en": "Label and pharmacokinetic studies"
+          }
+        }
+      ],
+      "note": {
+        "th": "งานเรื่องทีโอฟิลลีนและยาลดกรดเป็นการทดลองในอาสาสมัครสุขภาพดีกลุ่มเล็ก แต่ผลสอดคล้องกับยาทั้งกลุ่มฟลูออโรควิโนโลน",
+        "en": "The theophylline and antacid studies were in small groups of healthy volunteers, but the findings are consistent across the fluoroquinolone class."
+      },
+      "source": "https://doi.org/10.1128/AAC.34.3.432"
+    },
+    "price": {
+      "range": {
+        "th": "3–8 บาท/เม็ด",
+        "en": "0.09–0.24 USD/tab"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "ciprofloxacin",
+    "name": {
+      "th": "ซิโปรฟลอกซาซิน",
+      "en": "Ciprofloxacin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Cipro",
+      "Ciproxin",
+      "Ciprobay",
+      "Cifloxin",
+      "Ciprolet"
+    ],
+    "synonyms": [
+      "ไซโปรฟลอกซาซิน",
+      "ซิโปร",
+      "Ciprofloxacin hydrochloride",
+      "Cipro"
+    ],
+    "indications": {
+      "th": "ฟลูออโรควิโนโลนที่ครอบคลุมเชื้อแกรมลบกว้าง ใช้ในกรวยไตอักเสบ การติดเชื้อทางเดินปัสสาวะที่ซับซ้อน การติดเชื้อในช่องท้อง ท้องเสียจากแบคทีเรียบางชนิด และไข้ไทฟอยด์ ไม่ใช่ตัวเลือกแรกของการติดเชื้อทางเดินหายใจทั่วไป",
+      "en": "A fluoroquinolone with broad Gram-negative coverage, used in pyelonephritis, complicated urinary tract infection, intra-abdominal infection, some bacterial diarrhoeas and typhoid fever. It is not a first choice for ordinary respiratory infection."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 250–750 มก. ทุก 12 ชั่วโมง ขึ้นกับความรุนแรงและตำแหน่งของการติดเชื้อ ในกรวยไตอักเสบในผู้หญิง การทดลองพบว่า 7 วันไม่ด้อยกว่า 14 วัน ห้ามกินพร้อมนม โยเกิร์ต ยาลดกรด หรือวิตามินที่มีแคลเซียม ธาตุเหล็กหรือสังกะสี ให้เว้นอย่างน้อย 2 ชั่วโมง ไม่ใช้ในเด็กและวัยรุ่นยกเว้นกรณีจำเป็นจริง ๆ ที่แพทย์สั่ง",
+      "en": "Adults: usually 250–750 mg every 12 hours depending on the site and severity. In women with pyelonephritis a trial found 7 days non-inferior to 14. Do not take it with milk, yoghurt, antacids or supplements containing calcium, iron or zinc — separate by at least 2 hours. It is avoided in children and adolescents except where a doctor judges it genuinely necessary."
+    },
+    "sideEffects": {
+      "th": "คลื่นไส้ ท้องเสีย ปวดศีรษะและนอนไม่หลับพบได้บ่อย ที่ต้องสังเกตเป็นพิเศษคืออาการปวดหรือบวมบริเวณเอ็น โดยเฉพาะเอ็นร้อยหวายที่ข้อเท้า และอาการชาหรือแสบร้อนตามปลายมือปลายเท้า หากเกิดขึ้นต้องหยุดยาและพบแพทย์ทันที",
+      "en": "Nausea, diarrhoea, headache and insomnia are common. Watch especially for pain or swelling in a tendon, above all the Achilles tendon at the ankle, and for numbness or burning in the hands and feet — if these appear, stop the drug and see a doctor at once."
+    },
+    "warnings": {
+      "th": "ยากลุ่มฟลูออโรควิโนโลนมีคำเตือนกรอบดำขององค์การอาหารและยาสหรัฐฯ เรื่องเอ็นอักเสบและเอ็นขาด เส้นประสาทส่วนปลายเสียหายซึ่งอาจถาวร ผลต่อระบบประสาทส่วนกลาง และการทำให้อาการ myasthenia gravis แย่ลง ปี 2561 มีการเพิ่มคำเตือนเรื่องหลอดเลือดแดงใหญ่โป่งพองและฉีกขาด องค์การอาหารและยาสหรัฐฯ ระบุว่าไม่ควรใช้ยากลุ่มนี้ ในการติดเชื้อทางเดินปัสสาวะแบบไม่ซับซ้อน หลอดลมอักเสบเฉียบพลัน และไซนัสอักเสบเฉียบพลัน หากยังมีทางเลือกอื่น ความเสี่ยงเอ็นขาดสูงขึ้นในผู้ที่อายุเกิน 60 ปี ผู้ที่ใช้ยาสเตียรอยด์ร่วมด้วย และผู้ที่ได้รับการปลูกถ่ายอวัยวะ",
+      "en": "Fluoroquinolones carry a US FDA boxed warning for tendinitis and tendon rupture, peripheral neuropathy that may be permanent, central nervous system effects, and worsening of myasthenia gravis. A warning about aortic aneurysm and dissection was added in 2018. The FDA states that this class should not be used for uncomplicated urinary tract infection, acute bronchitis or acute sinusitis when other options remain. Tendon-rupture risk is higher in people over 60, those also taking corticosteroids, and organ-transplant recipients."
+    },
+    "summary": {
+      "th": "ยาที่ทรงพลังกับเชื้อแกรมลบ ใช้ 7 วันก็พอในกรวยไตอักเสบ แต่ราคาที่ต้องจ่ายคือความเสี่ยงที่รุนแรงและบางอย่างไม่หายขาด เอ็นขาดเพิ่มขึ้นราว 2.5 เท่า และหลอดเลือดแดงใหญ่ฉีกขาดเพิ่มขึ้นราว 1.7 เท่า จึงควรเก็บไว้ใช้เมื่อจำเป็นจริง",
+      "en": "A powerful drug against Gram-negative organisms — 7 days is enough in pyelonephritis — but the price is severe and sometimes irreversible risk: tendon rupture rises about 2.5-fold and aortic dissection about 1.7-fold. It should be kept for when it is genuinely needed."
+    },
+    "properties": {
+      "th": "ซิโปรฟลอกซาซินยับยั้ง DNA gyrase และ topoisomerase IV ของแบคทีเรีย ทำให้สายดีเอ็นเอที่ถูกตัดระหว่างการคลายเกลียวเชื่อมกลับไม่ได้และเซลล์ตาย ต่างจากนอร์ฟลอกซาซินตรงที่ดูดซึมดีกว่ามากและกระจายเข้าเนื้อเยื่อทั่วร่างกายได้ จึงใช้ได้กับการติดเชื้อนอกทางเดินปัสสาวะ ยาจับกับไอออนโลหะที่มีประจุบวกสองได้แน่น ซึ่งอธิบายว่าทำไมนมและยาลดกรดจึงทำให้ยาหมดฤทธิ์",
+      "en": "Ciprofloxacin inhibits bacterial DNA gyrase and topoisomerase IV, so DNA strands cut during unwinding cannot be rejoined and the cell dies. Unlike norfloxacin it is far better absorbed and distributes into tissues throughout the body, so it can treat infection beyond the urinary tract. The molecule binds divalent metal ions tightly, which explains why milk and antacids render it useless."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยับยั้ง DNA gyrase และ topoisomerase IV ดูดซึมดีและกระจายทั่วร่างกาย ต่างจากนอร์ฟลอกซาซิน",
+          "en": "Inhibits DNA gyrase and topoisomerase IV; well absorbed and distributed body-wide, unlike norfloxacin."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "กรวยไตอักเสบหายได้ 97% ด้วยคอร์ส 7 วัน ซึ่งไม่ด้อยกว่า 14 วัน",
+          "en": "Pyelonephritis cure of 97% with a 7-day course, non-inferior to 14 days."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "เอ็นร้อยหวายขาดเพิ่ม 2.5 เท่า และหลอดเลือดแดงใหญ่ฉีกขาดเพิ่ม 1.7 เท่า บางอย่างไม่หายขาด",
+          "en": "Achilles rupture up 2.5-fold and aortic dissection up 1.7-fold; some effects are irreversible."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ห้ามใช้ร่วมกับไทซานิดีน ระวังทีโอฟิลลีนและสเตียรอยด์ และเว้นระยะจากนมกับยาลดกรด",
+          "en": "Contraindicated with tizanidine; caution with theophylline and steroids; separate from milk and antacids."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "กรวยไตอักเสบและการติดเชื้อแกรมลบที่รุนแรง ไม่ควรใช้กับโรคไม่รุนแรงที่มีทางเลือกอื่น",
+          "en": "Pyelonephritis and serious Gram-negative infection. Not for mild illness where alternatives exist."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Sandberg T, et al. (2012). Ciprofloxacin for 7 days versus 14 days in women with acute pyelonephritis: a randomised, open-label and double-blind, non-inferiority trial. Lancet.",
+        "url": "https://doi.org/10.1016/S0140-6736(12)60608-4"
+      },
+      {
+        "cite": "Dunne MW, et al. (2023). Sulopenem or ciprofloxacin for the treatment of uncomplicated urinary tract infections in women. Clin Infect Dis.",
+        "url": "https://doi.org/10.1093/cid/ciac738"
+      },
+      {
+        "cite": "Pasternak B, et al. (2018). Fluoroquinolone use and risk of aortic aneurysm and dissection: nationwide cohort study. BMJ.",
+        "url": "https://doi.org/10.1136/bmj.k678"
+      },
+      {
+        "cite": "Alves C, et al. (2019). Fluoroquinolones and the risk of tendon injury: a systematic review and meta-analysis. Eur J Clin Pharmacol.",
+        "url": "https://doi.org/10.1007/s00228-019-02713-1"
+      },
+      {
+        "cite": "Granfors MT, et al. (2004). Ciprofloxacin greatly increases concentrations and hypotensive effect of tizanidine. Clin Pharmacol Ther.",
+        "url": "https://doi.org/10.1016/j.clpt.2004.08.018"
+      },
+      {
+        "cite": "Antoniou T, et al. (2011). Ciprofloxacin-induced theophylline toxicity: a population-based study. Eur J Clin Pharmacol.",
+        "url": "https://doi.org/10.1007/s00228-010-0985-0"
+      },
+      {
+        "cite": "FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics (2018).",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในผู้หญิงที่เป็นกรวยไตอักเสบเฉียบพลัน การทดลองสุ่ม 248 คนพบว่าการให้ยา 7 วันไม่ด้อยกว่า 14 วัน โดยหายทางคลินิกระยะสั้น 97% เทียบกับ 96% และประสิทธิผลสะสมระยะยาว 93% เท่ากันทั้งสองกลุ่ม ซึ่งเป็นหลักฐานสำคัญที่ทำให้คอร์สสั้นลงได้ ในการติดเชื้อทางเดินปัสสาวะแบบไม่ซับซ้อน การทดลองเทียบกับ sulopenem พบว่าเมื่อเชื้อยังไวต่อยา ซิโปรฟลอกซาซินได้ผล 78.6% ซึ่งสูงกว่า sulopenem",
+      "en": "In women with acute pyelonephritis, a 248-patient randomised trial found 7 days non-inferior to 14: short-term clinical cure 97% versus 96%, with long-term cumulative efficacy 93% in both arms — key evidence for shortening courses. In uncomplicated urinary tract infection, a trial against sulopenem found that where the organism was still susceptible, ciprofloxacin succeeded in 78.6%, better than sulopenem.",
+      "source": "https://doi.org/10.1016/S0140-6736(12)60608-4"
+    },
+    "safety": {
+      "score": 2,
+      "th": "ความเสี่ยงที่ทำให้ยากลุ่มนี้ถูกจำกัดการใช้มีข้อมูลชัดเจน งานระดับประเทศในสวีเดนพบว่าผู้ใช้ฟลูออโรควิโนโลนเกิดหลอดเลือดแดงใหญ่โป่งพองหรือฉีกขาด 1.2 รายต่อ 1,000 คน-ปี เทียบกับ 0.7 ในผู้ใช้อะม็อกซิซิลลิน (HR 1.66; 95% CI 1.12–2.46) ส่วนการวิเคราะห์อภิมาน 15 การศึกษาพบว่าเพิ่มความเสี่ยงเอ็นร้อยหวายขาด (OR 2.52; 1.81–3.52) เอ็นอักเสบ (OR 3.95; 3.11–5.01) และความผิดปกติของเอ็นโดยรวม (OR 1.98; 1.62–2.43) ความเสี่ยงยังมีนัยสำคัญแม้ในผู้ป่วยอายุน้อย",
+      "en": "The risks behind this class's restriction are well documented. A nationwide Swedish study found aortic aneurysm or dissection in 1.2 cases per 1,000 person-years among fluoroquinolone users versus 0.7 among amoxicillin users (HR 1.66; 95% CI 1.12–2.46). A meta-analysis of 15 studies found increased Achilles tendon rupture (OR 2.52; 1.81–3.52), tendinitis (OR 3.95; 3.11–5.01) and tendon disorders overall (OR 1.98; 1.62–2.43), with risk still significant in younger patients.",
+      "source": "https://doi.org/10.1136/bmj.k678"
+    },
+    "interactions": {
+      "th": "ซิโปรฟลอกซาซินยับยั้งเอนไซม์ CYP1A2 อย่างแรง ทำให้ยาที่อาศัยเอนไซม์นี้คั่งจนเป็นพิษได้ นี่คือปฏิกิริยาที่อันตรายที่สุดของยาตัวนี้",
+      "en": "Ciprofloxacin strongly inhibits CYP1A2, letting drugs that depend on it accumulate to toxic levels. This is its most dangerous interaction.",
+      "list": [
+        {
+          "with": {
+            "th": "ไทซานิดีน (Tizanidine)",
+            "en": "Tizanidine"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ซิโปรฟลอกซาซินเพิ่มปริมาณไทซานิดีนในเลือดถึง 10 เท่า (ช่วง 6–24 เท่า) และระดับสูงสุด 7 เท่า ทำให้ความดันตกและง่วงซึมรุนแรง ถือเป็นข้อห้ามใช้ร่วมกัน",
+            "en": "Ciprofloxacin raised tizanidine exposure 10-fold (range 6- to 24-fold) and its peak level 7-fold, causing severe hypotension and drowsiness. The combination is contraindicated."
+          },
+          "evidence": {
+            "th": "การทดลองไขว้ในคน",
+            "en": "Human crossover trial"
+          }
+        },
+        {
+          "with": {
+            "th": "ทีโอฟิลลีน (Theophylline)",
+            "en": "Theophylline"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "งานระดับประชากรในผู้สูงอายุ 77,251 คนพบว่าหลังได้ซิโปรฟลอกซาซิน ความเสี่ยงเข้าโรงพยาบาลจากพิษทีโอฟิลลีนเพิ่มเกือบ 2 เท่า (OR 1.86; 95% CI 1.18–2.93)",
+            "en": "A population study of 77,251 older adults found nearly double the risk of hospitalisation for theophylline toxicity after ciprofloxacin (OR 1.86; 95% CI 1.18–2.93)."
+          },
+          "evidence": {
+            "th": "งานสังเกตระดับประชากร",
+            "en": "Population-based observational"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาสเตียรอยด์",
+            "en": "Corticosteroids"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันเพิ่มความเสี่ยงเอ็นขาด โดยเฉพาะในผู้สูงอายุ เป็นกลุ่มที่องค์การอาหารและยาสหรัฐฯ ระบุชัดว่าเสี่ยงสูง",
+            "en": "Used together they raise tendon-rupture risk, particularly in older people — a group the FDA names explicitly as high risk."
+          },
+          "evidence": {
+            "th": "คำเตือนกรอบดำ",
+            "en": "Boxed warning"
+          }
+        },
+        {
+          "with": {
+            "th": "นม ยาลดกรด ธาตุเหล็กและสังกะสี",
+            "en": "Milk, antacids, iron and zinc"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "จับกับตัวยาจนดูดซึมไม่ได้ ทำให้การรักษาล้มเหลวโดยที่ผู้ป่วยไม่รู้ตัว ต้องเว้นระยะอย่างน้อย 2 ชั่วโมง",
+            "en": "They bind the drug so it is not absorbed, causing treatment to fail without the patient realising. Separate doses by at least 2 hours."
+          },
+          "evidence": {
+            "th": "ฉลากยาและงานเภสัชจลนศาสตร์",
+            "en": "Label and pharmacokinetic studies"
+          }
+        }
+      ],
+      "note": {
+        "th": "ข้อมูลไทซานิดีนมาจากอาสาสมัครกลุ่มเล็ก แต่ขนาดของผลใหญ่มากจนถือเป็นข้อห้ามใช้ร่วมกันในทางปฏิบัติ",
+        "en": "The tizanidine data come from a small group of volunteers, but the size of the effect is large enough that the combination is treated as contraindicated."
+      },
+      "source": "https://doi.org/10.1016/j.clpt.2004.08.018"
+    },
+    "price": {
+      "range": {
+        "th": "4–12 บาท/เม็ด",
+        "en": "0.12–0.36 USD/tab"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "levofloxacin",
+    "name": {
+      "th": "ลีโวฟลอกซาซิน",
+      "en": "Levofloxacin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Cravit",
+      "Levaquin",
+      "Tavanic",
+      "Levoxin",
+      "Lebact"
+    ],
+    "synonyms": [
+      "เลโวฟลอกซาซิน",
+      "คราวิท",
+      "Levofloxacin hemihydrate",
+      "Respiratory quinolone"
+    ],
+    "indications": {
+      "th": "ฟลูออโรควิโนโลนที่ครอบคลุมเชื้อก่อโรคปอดได้ดีกว่าตัวอื่นในกลุ่ม จึงถูกเรียกว่า respiratory quinolone ใช้ในปอดอักเสบชุมชนที่รุนแรงหรือแพ้ยาตัวอื่น การติดเชื้อทางเดินปัสสาวะที่ซับซ้อน และเป็นยาสำคัญในสูตรรักษาวัณโรคดื้อยา",
+      "en": "The fluoroquinolone with the best coverage of lung pathogens, hence the name respiratory quinolone. It is used in severe community-acquired pneumonia or where other drugs cannot be used, in complicated urinary tract infection, and as a key drug in drug-resistant tuberculosis regimens."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 500 มก. วันละครั้ง หรือ 750 มก. วันละครั้งในการติดเชื้อรุนแรง ข้อดีคือกินวันละครั้งได้ ในการติดเชื้อทางเดินปัสสาวะที่ซับซ้อน การทดลองพบว่าคอร์สสั้นให้ผลไม่ด้อยกว่าคอร์สมาตรฐาน ห้ามกินพร้อมนม ยาลดกรด หรือวิตามินที่มีแคลเซียม ธาตุเหล็กหรือสังกะสี ผู้ที่ไตเสื่อมต้องปรับขนาดยา",
+      "en": "Adults: usually 500 mg once daily, or 750 mg once daily in severe infection — once-daily dosing is an advantage. In complicated urinary infection a trial found a short course non-inferior to the standard one. Do not take it with milk, antacids or supplements containing calcium, iron or zinc. The dose must be adjusted in kidney impairment."
+    },
+    "sideEffects": {
+      "th": "คลื่นไส้ ท้องเสีย ปวดศีรษะและนอนไม่หลับพบได้บ่อย ที่ต่างจากฟลูออโรควิโนโลนตัวอื่นคือพบความผิดปกติของระดับน้ำตาลในเลือดมากกว่า ทั้งน้ำตาลต่ำและน้ำตาลสูง โดยเฉพาะในผู้ป่วยเบาหวาน ต้องเฝ้าระวังอาการเอ็นอักเสบและอาการชาปลายมือปลายเท้าเช่นเดียวกับยาทั้งกลุ่ม",
+      "en": "Nausea, diarrhoea, headache and insomnia are common. What sets it apart within the class is more disturbance of blood sugar, both low and high, especially in diabetes. Watch for tendon pain and numbness in the hands and feet as with the whole class."
+    },
+    "warnings": {
+      "th": "ยากลุ่มฟลูออโรควิโนโลนมีคำเตือนกรอบดำขององค์การอาหารและยาสหรัฐฯ เรื่องเอ็นอักเสบและเอ็นขาด เส้นประสาทส่วนปลายเสียหายซึ่งอาจถาวร ผลต่อระบบประสาทส่วนกลาง และการทำให้อาการ myasthenia gravis แย่ลง ปี 2561 มีการเพิ่มคำเตือนเรื่องหลอดเลือดแดงใหญ่โป่งพองและฉีกขาด องค์การอาหารและยาสหรัฐฯ ระบุว่าไม่ควรใช้ยากลุ่มนี้ ในการติดเชื้อทางเดินปัสสาวะแบบไม่ซับซ้อน หลอดลมอักเสบเฉียบพลัน และไซนัสอักเสบเฉียบพลัน หากยังมีทางเลือกอื่น ลีโวฟลอกซาซินยังมีความเสี่ยงเรื่องระดับน้ำตาลในเลือดผิดปกติสูงกว่ายาปฏิชีวนะกลุ่มอื่น ผู้ป่วยเบาหวานที่ใช้ยานี้ควรตรวจน้ำตาลถี่ขึ้น",
+      "en": "Fluoroquinolones carry a US FDA boxed warning for tendinitis and tendon rupture, peripheral neuropathy that may be permanent, central nervous system effects, and worsening of myasthenia gravis. A warning about aortic aneurysm and dissection was added in 2018. The FDA states that this class should not be used for uncomplicated urinary tract infection, acute bronchitis or acute sinusitis when other options remain. Levofloxacin also carries a higher risk of blood-sugar disturbance than other antibiotic classes; people with diabetes taking it should check their glucose more often."
+    },
+    "summary": {
+      "th": "ฟลูออโรควิโนโลนที่แรงที่สุดต่อเชื้อในปอด กินวันละครั้ง และมีบทบาทสำคัญในการป้องกันวัณโรคดื้อยา แต่ยังอยู่ใต้คำเตือนกรอบดำของยาทั้งกลุ่ม และมีความเสี่ยงเรื่องน้ำตาลในเลือดมากกว่าเพื่อนร่วมกลุ่ม",
+      "en": "The strongest fluoroquinolone against lung pathogens, taken once daily, with an important role in preventing drug-resistant tuberculosis. It still sits under the class boxed warning, and carries more blood-sugar risk than its relatives."
+    },
+    "properties": {
+      "th": "ลีโวฟลอกซาซินเป็นรูปแบบที่ออกฤทธิ์ของ ofloxacin ยับยั้ง DNA gyrase และ topoisomerase IV เช่นเดียวกับฟลูออโรควิโนโลนตัวอื่น สิ่งที่ทำให้ครอบคลุมเชื้อในปอดได้ดีกว่าคือฤทธิ์ต่อเชื้อแกรมบวกโดยเฉพาะ Streptococcus pneumoniae ที่แรงกว่าซิโปรฟลอกซาซินอย่างชัดเจน และกระจายเข้าเนื้อเยื่อปอดได้ดี ค่าครึ่งชีวิตยาวพอให้กินวันละครั้ง ส่วนผลต่อระดับน้ำตาลเชื่อว่าเกิดจากการรบกวนช่องโพแทสเซียมที่ควบคุมการหลั่งอินซูลินของตับอ่อน",
+      "en": "Levofloxacin is the active form of ofloxacin, inhibiting DNA gyrase and topoisomerase IV like the rest of the class. What widens its lung coverage is markedly stronger activity against Gram-positive organisms, especially Streptococcus pneumoniae, than ciprofloxacin, together with good penetration into lung tissue. Its half-life is long enough for once-daily dosing. The blood-sugar effect is thought to come from interference with the pancreatic potassium channels that control insulin release."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "ยับยั้ง DNA gyrase เช่นเดียวกับกลุ่ม แต่แรงกับเชื้อในปอดมากกว่า และเข้าเนื้อเยื่อปอดได้ดี",
+          "en": "Inhibits DNA gyrase like the class, but is stronger against lung pathogens and penetrates lung tissue well."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ลดวัณโรคดื้อยาในผู้สัมผัสจาก 1.1% เหลือ 0.6% และคอร์สสั้นได้ผลพอกับคอร์สมาตรฐานในทางเดินปัสสาวะ",
+          "en": "Cut drug-resistant TB in contacts from 1.1% to 0.6%, and a short course matched the standard one in urinary infection."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "คำเตือนกรอบดำของกลุ่ม บวกความเสี่ยงน้ำตาลในเลือดผิดปกติที่สูงกว่าเพื่อนร่วมกลุ่ม",
+          "en": "The class boxed warning, plus more blood-sugar disturbance than its relatives."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "เพิ่มระดับยากดภูมิคุ้มกันราว 25% ระวังยาเบาหวานและยายืด QT เว้นระยะจากนมและยาลดกรด",
+          "en": "Raises immunosuppressant levels about 25%; caution with diabetes drugs and QT-prolonging drugs; separate from milk and antacids."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ปอดอักเสบรุนแรงหรือผู้ที่ใช้ยาตัวอื่นไม่ได้ และการป้องกันวัณโรคดื้อยา ไม่ใช่ยาสำหรับโรคเล็กน้อย",
+          "en": "Severe pneumonia or people who cannot use other drugs, and drug-resistant TB prevention. Not a drug for minor illness."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Fox GJ, et al. (2024). Levofloxacin for the prevention of multidrug-resistant tuberculosis in Vietnam. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa2314325"
+      },
+      {
+        "cite": "Ren H, et al. (2017). Treatment of complicated urinary tract infection and acute pyelonephritis by short-course intravenous levofloxacin. Int Urol Nephrol.",
+        "url": "https://doi.org/10.1007/s11255-017-1507-0"
+      },
+      {
+        "cite": "Rao GA, et al. (2014). Azithromycin and levofloxacin use and increased risk of cardiac arrhythmia and death. Ann Fam Med.",
+        "url": "https://doi.org/10.1370/afm.1601"
+      },
+      {
+        "cite": "Aspinall SL, et al. (2009). Severe dysglycemia with the fluoroquinolones: a class effect? Clin Infect Dis.",
+        "url": "https://doi.org/10.1086/600294"
+      },
+      {
+        "cite": "Federico S, et al. (2006). Pharmacokinetic interaction between levofloxacin and ciclosporin or tacrolimus in kidney transplant recipients. Clin Pharmacokinet.",
+        "url": "https://doi.org/10.2165/00003088-200645020-00003"
+      },
+      {
+        "cite": "Mercadal Orfila G, et al. (2009). Retrospective assessment of potential interaction between levofloxacin and warfarin. Pharm World Sci.",
+        "url": "https://doi.org/10.1007/s11096-008-9265-9"
+      },
+      {
+        "cite": "FDA Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics (2018).",
+        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในการป้องกันวัณโรคดื้อยาหลายขนาน การทดลองสุ่มผู้สัมผัสโรค 2,041 คนพบว่ากลุ่มที่ได้ลีโวฟลอกซาซินเกิดวัณโรคยืนยัน 6 คน (0.6%) เทียบกับ 11 คน (1.1%) ในกลุ่มยาหลอก ในการติดเชื้อทางเดินปัสสาวะที่ซับซ้อนและกรวยไตอักเสบ การทดลองในผู้ป่วย 317 คนพบว่าคอร์สสั้น (ขนาดรวมเฉลี่ย 3,555 มก.) ได้ผลทางคลินิก 89.87% ไม่ด้อยกว่าคอร์สมาตรฐานที่ 89.31% และผลด้านจุลชีววิทยาก็ใกล้เคียงกัน",
+      "en": "For preventing multidrug-resistant tuberculosis, a randomised trial in 2,041 contacts found confirmed tuberculosis in 6 participants (0.6%) on levofloxacin versus 11 (1.1%) on placebo. In complicated urinary infection and pyelonephritis, a 317-patient trial found a short course (mean total dose 3,555 mg) achieved 89.87% clinical effectiveness, non-inferior to the standard course at 89.31%, with similar microbiological results.",
+      "source": "https://doi.org/10.1056/NEJMoa2314325"
+    },
+    "safety": {
+      "score": 2,
+      "th": "นอกจากคำเตือนกรอบดำของยาทั้งกลุ่มแล้ว ลีโวฟลอกซาซินยังมีข้อมูลเฉพาะเรื่องหัวใจและน้ำตาลในเลือด งานในทหารผ่านศึกพบว่าในวันที่ 1–5 ของการรักษา ผู้ที่ได้อะซิโทรมัยซินมีความเสี่ยงเสียชีวิตเพิ่มขึ้น (HR 1.48) และหัวใจเต้นผิดจังหวะรุนแรงเพิ่มขึ้น (HR 1.77) เทียบกับอะม็อกซิซิลลิน โดยลีโวฟลอกซาซินมีความเสี่ยงสูงกว่านั้นอีก ด้านน้ำตาลในเลือด อัตราการเกิดน้ำตาลต่ำและสูงรุนแรงอยู่ที่ 0.19 และ 0.18 ต่อผู้ป่วย 1,000 คน เทียบกับ 0.07 และ 0.10 ของอะซิโทรมัยซิน และในผู้ป่วยเบาหวาน ความเสี่ยงน้ำตาลต่ำสูงกว่าอะซิโทรมัยซิน 2.1 เท่า",
+      "en": "Beyond the class boxed warning, levofloxacin has its own cardiac and glucose data. In a veterans study, on treatment days 1–5 azithromycin carried increased risk of death (HR 1.48) and serious arrhythmia (HR 1.77) versus amoxicillin, with levofloxacin's risk higher still. For blood sugar, rates of severe hypo- and hyperglycaemia were 0.19 and 0.18 per 1,000 patients versus 0.07 and 0.10 for azithromycin, and among people with diabetes the odds of hypoglycaemia were 2.1 times azithromycin's.",
+      "source": "https://doi.org/10.1370/afm.1601"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาคล้ายฟลูออโรควิโนโลนตัวอื่น แต่ยับยั้งเอนไซม์ตับน้อยกว่าซิโปรฟลอกซาซิน ปัญหาหลักจึงเป็นเรื่องการดูดซึมและยาที่กดภูมิคุ้มกัน",
+      "en": "Its interactions resemble the class's, but it inhibits liver enzymes less than ciprofloxacin, so the main issues are absorption and immunosuppressants.",
+      "list": [
+        {
+          "with": {
+            "th": "ไซโคลสปอรินและทาโครลิมัส",
+            "en": "Ciclosporin and tacrolimus"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลีโวฟลอกซาซินเพิ่มปริมาณยากดภูมิคุ้มกันทั้งสองตัวในเลือดราว 25% ซึ่งสำคัญมากในผู้ปลูกถ่ายอวัยวะ เพราะระดับที่สูงเกินทำให้ไตเสียหายได้",
+            "en": "Levofloxacin raises blood levels of both immunosuppressants by about 25%, which matters greatly in transplant recipients because excessive levels damage the kidneys."
+          },
+          "evidence": {
+            "th": "งานเภสัชจลนศาสตร์ในผู้ป่วย",
+            "en": "Patient pharmacokinetic study"
+          }
+        },
+        {
+          "with": {
+            "th": "นม ยาลดกรด ธาตุเหล็กและสังกะสี",
+            "en": "Milk, antacids, iron and zinc"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "จับกับตัวยาในทางเดินอาหารจนดูดซึมไม่ได้ ต้องเว้นระยะอย่างน้อย 2 ชั่วโมง มิฉะนั้นการรักษาอาจล้มเหลว",
+            "en": "They bind the drug in the gut so it is not absorbed; separate doses by at least 2 hours or treatment may fail."
+          },
+          "evidence": {
+            "th": "ฉลากยาและงานเภสัชจลนศาสตร์",
+            "en": "Label and pharmacokinetic studies"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาเบาหวาน",
+            "en": "Diabetes medicines"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ใช้ร่วมกันเพิ่มโอกาสน้ำตาลในเลือดต่ำรุนแรง ในผู้ป่วยเบาหวานความเสี่ยงสูงกว่าการใช้อะซิโทรมัยซิน 2.1 เท่า ควรตรวจน้ำตาลถี่ขึ้นระหว่างใช้ยา",
+            "en": "Together they raise the chance of severe hypoglycaemia; in diabetes the risk is 2.1 times that with azithromycin. Check glucose more often during the course."
+          },
+          "evidence": {
+            "th": "งานสังเกตขนาดใหญ่",
+            "en": "Large observational study"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาที่ยืดช่วง QT",
+            "en": "QT-prolonging drugs"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ลีโวฟลอกซาซินยืดช่วง QT ได้เอง การใช้ร่วมกับยาอื่นที่มีผลเดียวกันเพิ่มความเสี่ยงหัวใจเต้นผิดจังหวะรุนแรง",
+            "en": "Levofloxacin lengthens the QT interval itself; combining it with other drugs that do the same raises the risk of serious arrhythmia."
+          },
+          "evidence": {
+            "th": "งานสังเกตและฉลากยา",
+            "en": "Observational data and label"
+          }
+        }
+      ],
+      "note": {
+        "th": "งานเรื่องหัวใจทำในทหารผ่านศึกสหรัฐฯ ซึ่งส่วนใหญ่เป็นผู้ชายสูงอายุ การนำมาใช้กับประชากรทั่วไปต้องระวัง",
+        "en": "The cardiac study was in US veterans, mostly older men, so extending it to the general population needs caution."
+      },
+      "source": "https://doi.org/10.2165/00003088-200645020-00003"
+    },
+    "price": {
+      "range": {
+        "th": "15–45 บาท/เม็ด",
+        "en": "0.45–1.35 USD/tab"
+      },
+      "level": 3
+    }
+  },
+  {
+    "id": "doxycycline",
+    "name": {
+      "th": "ด็อกซีไซคลิน",
+      "en": "Doxycycline"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Vibramycin",
+      "Doxymycin",
+      "Doxyhexal",
+      "Doxin",
+      "Unidox"
+    ],
+    "synonyms": [
+      "ดอกซีไซคลิน",
+      "ไวบรามัยซิน",
+      "Doxycycline hyclate",
+      "Doxycycline monohydrate",
+      "ยาแก้สิว"
+    ],
+    "indications": {
+      "th": "เตตราไซคลินรุ่นใหม่ที่ใช้กว้าง ตั้งแต่สิวอักเสบ การติดเชื้อทางเดินหายใจ หนองในเทียม ไปจนถึงโรคจากเห็บและไรอย่างสครับไทฟัสและโรคฉี่หนู ซึ่งสำคัญมากในประเทศไทย และใช้ป้องกันมาลาเรียในผู้เดินทาง",
+      "en": "A modern tetracycline with wide use — from inflammatory acne and respiratory infection to chlamydia, and to tick- and mite-borne illnesses such as scrub typhus and leptospirosis, which matter a great deal in Thailand. It is also used for malaria prophylaxis in travellers."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: โดยทั่วไป 100 มก. ทุก 12 ชั่วโมง หรือ 100 มก. วันละครั้งสำหรับการรักษาระยะยาวเช่นสิว ต้องกลืนพร้อมน้ำเต็มแก้วและห้ามนอนราบอย่างน้อย 30 นาทีหลังกินยา เพื่อป้องกันหลอดอาหารอักเสบ ห้ามกินพร้อมนม ยาลดกรด ธาตุเหล็กหรือแคลเซียม ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องให้เภสัชกรคำนวณ",
+      "en": "Adults: usually 100 mg every 12 hours, or 100 mg once daily for long courses such as acne. Swallow it with a full glass of water and stay upright for at least 30 minutes afterwards to prevent oesophagitis. Do not take it with milk, antacids, iron or calcium. Paediatric doses are by body weight and should be worked out by a pharmacist."
+    },
+    "sideEffects": {
+      "th": "คลื่นไส้และปวดท้องพบบ่อย อาการที่เป็นเอกลักษณ์คือแพ้แสงแดด ผิวไหม้ง่ายกว่าปกติมาก จึงควรกางร่มและทาครีมกันแดด อีกอย่างคือหลอดอาหารอักเสบจากเม็ดยาค้าง ซึ่งเกิดกับคนที่กลืนยาโดยดื่มน้ำน้อยหรือนอนทันทีหลังกินยา มีรายงานผู้ป่วย 5 รายที่ส่องกล้องพบแผลชัดเจน ทั้งหมดเป็นผู้หญิงวัยรุ่นถึงวัยกลางคน",
+      "en": "Nausea and stomach pain are common. The characteristic effect is photosensitivity — skin burns far more easily, so use an umbrella and sunscreen. The other is pill oesophagitis from a tablet lodging in the gullet, which happens to people who swallow it with little water or lie down straight after; five endoscopically confirmed cases were reported, all in women from their teens to middle age."
+    },
+    "warnings": {
+      "th": "คำเตือนดั้งเดิมคือห้ามใช้ในเด็กอายุต่ำกว่า 8 ปีเพราะทำให้ฟันเปลี่ยนสี แต่หลักฐานใหม่ท้าทายข้อนี้สำหรับด็อกซีไซคลินโดยเฉพาะ ในเด็ก 58 คนที่ได้ยานี้เฉลี่ย 1.8 คอร์สก่อนอายุ 8 ปี ไม่พบคราบสีแบบเตตราไซคลินเลยแม้แต่รายเดียว และสีฟันกับความผิดปกติของเคลือบฟันไม่ต่างจากเด็ก 213 คนที่ไม่เคยได้ยา ในสหรัฐฯ จึงอนุญาตให้ใช้ในเด็กสำหรับโรคจากเห็บที่อันตรายถึงชีวิต ส่วนหญิงตั้งครรภ์ยังคงเป็นข้อห้าม",
+      "en": "The traditional warning is to avoid it under age 8 because it stains teeth, but newer evidence challenges that for doxycycline specifically: among 58 children who received an average of 1.8 courses before age 8, not one showed tetracycline-like staining, and tooth shade and enamel defects did not differ from 213 children never exposed. In the US it is therefore allowed in children for life-threatening tick-borne illness. Pregnancy remains a contraindication."
+    },
+    "summary": {
+      "th": "ยาปฏิชีวนะที่มีประโยชน์เป็นพิเศษในประเทศไทย เพราะเป็นยาหลักของสครับไทฟัสและโรคฉี่หนู ใช้ได้ทั้งโรคติดเชื้อเฉียบพลันและสิวเรื้อรัง ข้อควรระวังที่คนมักมองข้ามคือต้องดื่มน้ำตามมาก ๆ และห้ามนอนทันที",
+      "en": "An antibiotic of particular value in Thailand, as the mainstay for scrub typhus and leptospirosis, and useful for both acute infection and long-term acne. The precaution people overlook is to drink plenty of water with it and not lie down straight afterwards."
+    },
+    "properties": {
+      "th": "ด็อกซีไซคลินจับกับไรโบโซมหน่วยย่อย 30S ของแบคทีเรีย ขัดขวางไม่ให้ aminoacyl-tRNA เข้าจับตำแหน่ง A ของไรโบโซม การต่อสายโปรตีนจึงหยุด ผลหลักคือยับยั้งการเจริญ ไม่ใช่ฆ่าเชื้อโดยตรง ยานี้ละลายในไขมันได้ดีกว่าเตตราไซคลินรุ่นเก่ามาก จึงเข้าเซลล์ได้ดีและออกฤทธิ์กับเชื้อที่อาศัยอยู่ในเซลล์อย่าง Rickettsia และ Chlamydia ได้ ซึ่งเป็นเหตุผลที่ใช้รักษาสครับไทฟัสได้ผล ตัวยายังจับกับแคลเซียมและโลหะอื่น ซึ่งอธิบายทั้งปัญหาการดูดซึมเมื่อกินพร้อมนม และคราบสีที่ฟันในเตตราไซคลินรุ่นเก่า",
+      "en": "Doxycycline binds the bacterial 30S ribosomal subunit, blocking aminoacyl-tRNA from reaching the ribosome's A site so the protein chain stops growing. The main effect is to halt growth rather than kill directly. It is far more fat-soluble than older tetracyclines, so it enters cells well and works against intracellular organisms such as Rickettsia and Chlamydia — the reason it treats scrub typhus effectively. The molecule also binds calcium and other metals, which explains both the absorption problem with milk and the tooth staining seen with older tetracyclines."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับไรโบโซม 30S หยุดการต่อสายโปรตีน ละลายไขมันดีจึงเข้าเซลล์ฆ่าเชื้อที่อยู่ในเซลล์ได้",
+          "en": "Binds the 30S ribosome to stop protein chains growing; fat-soluble enough to reach organisms living inside cells."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "ยาหลักของสครับไทฟัสและโรคฉี่หนู และไม่มีการรักษาล้มเหลวเลยในหนองในเทียม",
+          "en": "The mainstay for scrub typhus and leptospirosis, with zero treatment failures in urogenital chlamydia."
+        },
+        "score": 5
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "หลักฐานใหม่ไม่พบคราบสีที่ฟันในเด็ก ปัญหาจริงคือแพ้แสงแดดและหลอดอาหารอักเสบจากเม็ดยา",
+          "en": "New evidence found no tooth staining in children; the real problems are photosensitivity and pill oesophagitis."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ไรแฟมพิซินและยากันชักทำให้ระดับยาต่ำลง นมกับแร่ธาตุทำให้ดูดซึมไม่ได้",
+          "en": "Rifampicin and antiepileptics lower its level; milk and minerals block absorption."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "โรคจากเห็บและไร สครับไทฟัส โรคฉี่หนู หนองในเทียม และสิวอักเสบ ห้ามใช้ในหญิงตั้งครรภ์",
+          "en": "Tick- and mite-borne illness, scrub typhus, leptospirosis, chlamydia and inflammatory acne. Contraindicated in pregnancy."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Varghese GM, et al. (2023). Intravenous doxycycline, azithromycin, or both for severe scrub typhus. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa2208449"
+      },
+      {
+        "cite": "Geisler WM, et al. (2015). Azithromycin versus doxycycline for urogenital Chlamydia trachomatis infection. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa1502599"
+      },
+      {
+        "cite": "Todd SR, et al. (2015). No visible dental staining in children treated with doxycycline for suspected Rocky Mountain spotted fever. J Pediatr.",
+        "url": "https://doi.org/10.1016/j.jpeds.2015.02.015"
+      },
+      {
+        "cite": "Kadayifci A, et al. (2004). Doxycycline-induced pill esophagitis. Dis Esophagus.",
+        "url": "https://doi.org/10.1111/j.1442-2050.2004.00384.x"
+      },
+      {
+        "cite": "Penttilä O, et al. (1974). Interaction between doxycycline and some antiepileptic drugs. Br Med J.",
+        "url": "https://doi.org/10.1136/bmj.2.5917.470"
+      },
+      {
+        "cite": "Colmenero JD, et al. (1994). Possible implications of doxycycline-rifampin interaction for treatment of brucellosis. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.38.12.2798"
+      }
+    ],
+    "efficacy": {
+      "score": 5,
+      "th": "ในสครับไทฟัสรุนแรง การทดลองในผู้ป่วย 794 คนที่ประเทศอินเดียพบว่าการให้ด็อกซีไซคลินร่วมกับอะซิโทรมัยซินทางหลอดเลือดดำได้ผลดีกว่าด็อกซีไซคลินเดี่ยว โดยเกิดผลลัพธ์ไม่พึงประสงค์รวม 33% เทียบกับ 47% ในกลุ่มที่ได้ด็อกซีไซคลินอย่างเดียว ส่วนในหนองในเทียมที่อวัยวะเพศ การทดลองในผู้เข้าร่วม 567 คนพบว่าด็อกซีไซคลินไม่มีการรักษาล้มเหลวเลยแม้แต่รายเดียว เทียบกับอะซิโทรมัยซินที่ล้มเหลว 3.2%",
+      "en": "In severe scrub typhus, a trial of 794 patients in India found intravenous doxycycline plus azithromycin better than doxycycline alone, with the composite adverse outcome in 33% versus 47% on doxycycline alone. In urogenital chlamydia, a 567-participant trial recorded no treatment failures at all with doxycycline, against 3.2% failure with azithromycin.",
+      "source": "https://doi.org/10.1056/NEJMoa2208449"
+    },
+    "safety": {
+      "score": 4,
+      "th": "ปลอดภัยกว่าที่ชื่อเสียงของยากลุ่มเตตราไซคลินทำให้คิด หลักฐานใหม่ไม่พบคราบสีที่ฟันในเด็กที่ได้ด็อกซีไซคลินก่อนอายุ 8 ปี (0 จาก 58 คน; 95% CI 0%–5%) ปัญหาที่พบจริงในทางปฏิบัติคือแพ้แสงแดดและหลอดอาหารอักเสบจากเม็ดยา ซึ่งป้องกันได้ด้วยการดื่มน้ำตามให้มากและไม่นอนราบทันทีหลังกินยา",
+      "en": "It is safer than the tetracycline name suggests. Newer evidence found no tooth staining in children given doxycycline before age 8 (0 of 58; 95% CI 0%–5%). The problems that do arise in practice are photosensitivity and pill oesophagitis, both preventable by drinking plenty of water and staying upright after the dose.",
+      "source": "https://doi.org/10.1016/j.jpeds.2015.02.015"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาหลักมีสองแบบ คือแร่ธาตุที่จับตัวยาจนดูดซึมไม่ได้ และยาที่เร่งการทำลายด็อกซีไซคลินในตับจนระดับยาต่ำเกินไป",
+      "en": "Two main patterns: minerals that bind the drug so it cannot be absorbed, and drugs that speed its breakdown in the liver until levels fall too low.",
+      "list": [
+        {
+          "with": {
+            "th": "ไรแฟมพิซิน (Rifampicin)",
+            "en": "Rifampicin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในผู้ป่วยบรูเซลโลสิส 20 คน กลุ่มที่ได้ไรแฟมพิซินร่วมด้วยมีระดับด็อกซีไซคลินในเลือดต่ำกว่าอย่างมีนัยสำคัญ และกำจัดยาออกเร็วกว่า ซึ่งอาจทำให้การรักษาล้มเหลว",
+            "en": "In 20 patients with brucellosis, those also given rifampicin had significantly lower doxycycline blood levels and cleared the drug faster, which may cause treatment failure."
+          },
+          "evidence": {
+            "th": "การทดลองสุ่มขนาดเล็ก",
+            "en": "Small randomised trial"
+          }
+        },
+        {
+          "with": {
+            "th": "ยากันชัก (เฟนิโทอิน คาร์บามาเซพีน)",
+            "en": "Antiepileptics (phenytoin, carbamazepine)"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ผู้ที่ใช้ยากันชักระยะยาวมีค่าครึ่งชีวิตของด็อกซีไซคลินสั้นลงอย่างชัดเจน เหลือราว 7.2–8.4 ชั่วโมง เทียบกับ 15.1 ชั่วโมงในคนที่ไม่ได้ใช้ยากันชัก อาจต้องปรับวิธีให้ยา",
+            "en": "People on long-term antiepileptics had a markedly shorter doxycycline half-life, about 7.2–8.4 hours versus 15.1 hours in those not taking them, which may call for a change in dosing."
+          },
+          "evidence": {
+            "th": "งานเภสัชจลนศาสตร์ในผู้ป่วย",
+            "en": "Patient pharmacokinetic study"
+          }
+        },
+        {
+          "with": {
+            "th": "นม ยาลดกรด ธาตุเหล็กและแคลเซียม",
+            "en": "Milk, antacids, iron and calcium"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "จับกับตัวยาในทางเดินอาหารจนดูดซึมได้น้อยลงมาก ต้องเว้นระยะอย่างน้อย 2 ชั่วโมง",
+            "en": "They bind the drug in the gut and sharply reduce absorption; separate doses by at least 2 hours."
+          },
+          "evidence": {
+            "th": "ฉลากยาและงานเภสัชจลนศาสตร์",
+            "en": "Label and pharmacokinetic studies"
+          }
+        },
+        {
+          "with": {
+            "th": "วาร์ฟาริน (Warfarin)",
+            "en": "Warfarin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "อาจทำให้ค่า INR สูงขึ้น ควรติดตามระหว่างใช้ยาปฏิชีวนะ",
+            "en": "It may raise INR; monitoring during the antibiotic course is advised."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        }
+      ],
+      "note": {
+        "th": "งานเรื่องไรแฟมพิซินและยากันชักเป็นงานเก่าและกลุ่มตัวอย่างเล็ก แต่ทิศทางของผลสอดคล้องกับกลไกการเหนี่ยวนำเอนไซม์ตับที่ทราบกันดี",
+        "en": "The rifampicin and antiepileptic studies are old and small, but their direction fits the well-understood mechanism of liver-enzyme induction."
+      },
+      "source": "https://doi.org/10.1128/AAC.38.12.2798"
+    },
+    "price": {
+      "range": {
+        "th": "2–6 บาท/แคปซูล",
+        "en": "0.06–0.18 USD/capsule"
+      },
+      "level": 1
+    }
+  },
+  {
+    "id": "clindamycin",
+    "name": {
+      "th": "คลินดามัยซิน",
+      "en": "Clindamycin"
+    },
+    "category": "antibiotics",
+    "status": "draft",
+    "brandNames": [
+      "Dalacin C",
+      "Cleocin",
+      "Clindac",
+      "Clinda",
+      "Zindaclin"
+    ],
+    "synonyms": [
+      "คลินดามายซิน",
+      "ดาลาซิน",
+      "Clindamycin hydrochloride",
+      "Clindamycin phosphate",
+      "ยาแก้สิวชนิดทา"
+    ],
+    "indications": {
+      "th": "ลินโคซาไมด์ที่ใช้ในการติดเชื้อจากเชื้อแกรมบวกและเชื้อไม่ใช้ออกซิเจน เช่น ฝีและแผลติดเชื้อที่ผิวหนัง การติดเชื้อในช่องปากและฟัน การติดเชื้อในอุ้งเชิงกราน และการติดเชื้อที่กระดูก เป็นทางเลือกสำคัญสำหรับผู้ที่แพ้เพนิซิลลิน และมีรูปแบบทาสำหรับสิว",
+      "en": "A lincosamide for Gram-positive and anaerobic infections — skin abscesses and infected wounds, dental and oral infection, pelvic infection and bone infection. It is an important option for people allergic to penicillin, and a topical form treats acne."
+    },
+    "dosage": {
+      "th": "ผู้ใหญ่: ชนิดกินโดยทั่วไป 150–450 มก. ทุก 6 ชั่วโมง ชนิดฉีดใช้ขนาดสูงกว่าในโรงพยาบาล ต้องกลืนพร้อมน้ำเต็มแก้วเพื่อป้องกันการระคายหลอดอาหาร ขนาดในเด็กคำนวณตามน้ำหนักตัว ต้องให้เภสัชกรคำนวณ หากเกิดท้องเสียระหว่างหรือหลังใช้ยาต้องแจ้งแพทย์ ห้ามซื้อยาหยุดถ่ายมากินเอง",
+      "en": "Adults: orally, usually 150–450 mg every 6 hours; injectable doses are higher and given in hospital. Swallow it with a full glass of water to avoid irritating the oesophagus. Paediatric doses are by body weight and should be set by a pharmacist. Any diarrhoea during or after the course must be reported to a doctor — never treat it with an over-the-counter anti-diarrhoeal."
+    },
+    "sideEffects": {
+      "th": "ท้องเสีย คลื่นไส้ และผื่นพบได้บ่อย รสขมในปากพบได้ในชนิดกิน ส่วนชนิดทาสำหรับสิวอาจทำให้ผิวแห้งและระคายเคือง",
+      "en": "Diarrhoea, nausea and rash are common, and the oral form leaves a bitter taste. The topical acne form can dry and irritate the skin."
+    },
+    "warnings": {
+      "th": "คลินดามัยซินมีคำเตือนกรอบดำขององค์การอาหารและยาสหรัฐฯ เรื่องลำไส้อักเสบจากเชื้อ Clostridioides difficile ซึ่งมีความรุนแรงตั้งแต่ท้องเสียเล็กน้อยไปจนถึงลำไส้อักเสบที่ทำให้เสียชีวิตได้ ฉลากระบุว่าควรสงวนยานี้ไว้ใช้กับการติดเชื้อรุนแรงที่ยาซึ่งเป็นพิษน้อยกว่าใช้ไม่ได้ผล อาการอาจเกิดขึ้นหลังหยุดยาไปแล้วกว่า 2 เดือน หากมีท้องเสียรุนแรงระหว่างหรือหลังใช้ยาต้องพบแพทย์ ห้ามกินยาหยุดถ่ายเอง เพราะจะทำให้สารพิษค้างในลำไส้นานขึ้น",
+      "en": "Clindamycin carries a US FDA boxed warning for Clostridioides difficile colitis, which ranges from mild diarrhoea to fatal colitis. The label states it should be reserved for serious infections where less toxic agents are inappropriate. Symptoms can appear more than two months after the course ends. Severe diarrhoea during or after treatment needs medical attention, and anti-diarrhoeal medicines must not be taken, because they keep the toxin in the bowel longer."
+    },
+    "summary": {
+      "th": "ยาที่ได้ผลดีกับเชื้อแกรมบวกและเชื้อไม่ใช้ออกซิเจน และเป็นทางเลือกสำคัญสำหรับผู้แพ้เพนิซิลลิน แต่มีคำเตือนกรอบดำเรื่องลำไส้อักเสบจากเชื้อ C. difficile โดยความเสี่ยงสูงเป็นอันดับต้น ๆ ในบรรดายาปฏิชีวนะทั้งหมด จึงควรใช้เมื่อมีเหตุผลชัดเจน",
+      "en": "Effective against Gram-positive and anaerobic organisms and an important option in penicillin allergy — but it carries a boxed warning for C. difficile colitis, and its risk ranks among the highest of all antibiotics, so it should be used for a clear reason."
+    },
+    "properties": {
+      "th": "คลินดามัยซินจับกับ 23S rRNA ของไรโบโซมหน่วยย่อย 50S ที่ตำแหน่งใกล้เคียงกับที่แมคโครไลด์จับ แล้วขัดขวางการย้ายสายเพปไทด์ระหว่างการสร้างโปรตีน เชื้อจึงหยุดเจริญ ยานี้ซึมเข้ากระดูกได้ดีเป็นพิเศษ จึงใช้ในการติดเชื้อที่กระดูก แต่เข้าสู่น้ำไขสันหลังได้น้อยมาก จึงใช้รักษาเยื่อหุ้มสมองอักเสบไม่ได้ อีกคุณสมบัติที่มีประโยชน์คือยับยั้งการสร้างสารพิษของเชื้อสเตรปโตคอคคัสและสแตฟิโลคอคคัส จึงมีที่ใช้ในการติดเชื้อรุนแรงที่สารพิษเป็นตัวก่อโรค",
+      "en": "Clindamycin binds the 23S rRNA of the 50S ribosomal subunit close to where macrolides bind, blocking translocation of the peptide chain during protein synthesis so the organism stops growing. It penetrates bone unusually well, hence its use in bone infection, but barely reaches cerebrospinal fluid, so it cannot treat meningitis. A further useful property is that it suppresses toxin production by streptococci and staphylococci, giving it a role in severe toxin-driven infection."
+    },
+    "summaryTable": [
+      {
+        "label": {
+          "th": "ออกฤทธิ์อย่างไร",
+          "en": "How it works"
+        },
+        "text": {
+          "th": "จับไรโบโซม 50S หยุดการสร้างโปรตีน ซึมเข้ากระดูกได้ดี และยับยั้งการสร้างสารพิษของเชื้อ",
+          "en": "Binds the 50S ribosome to halt protein synthesis, penetrates bone well, and suppresses bacterial toxin production."
+        }
+      },
+      {
+        "label": {
+          "th": "ประสิทธิภาพ",
+          "en": "Efficacy"
+        },
+        "text": {
+          "th": "หายจากฝีและแผลติดเชื้อได้ราว 83% พอกับ TMP-SMX แม้ในพื้นที่ที่พบ MRSA เกือบครึ่ง",
+          "en": "About 83% cure in abscess and infected wounds, matching TMP-SMX even where MRSA made up nearly half of isolates."
+        },
+        "score": 4
+      },
+      {
+        "label": {
+          "th": "ความปลอดภัย",
+          "en": "Safety"
+        },
+        "text": {
+          "th": "คำเตือนกรอบดำเรื่องลำไส้อักเสบจาก C. difficile เสี่ยงสูงเป็นอันดับต้น ๆ ของยาปฏิชีวนะทั้งหมด",
+          "en": "Boxed warning for C. difficile colitis, with risk among the highest of all antibiotics."
+        },
+        "score": 2
+      },
+      {
+        "label": {
+          "th": "ปฏิกิริยาระหว่างยา",
+          "en": "Drug interactions"
+        },
+        "text": {
+          "th": "ไรแฟมพิซินลดระดับยาลงจนเกือบหมดฤทธิ์ โดยเฉพาะชนิดกิน และเสริมฤทธิ์ยาคลายกล้ามเนื้อ",
+          "en": "Rifampicin strips its levels almost to nothing, especially orally, and it potentiates neuromuscular blockers."
+        }
+      },
+      {
+        "label": {
+          "th": "เหมาะกับใคร",
+          "en": "Best suited for"
+        },
+        "text": {
+          "th": "ผู้ที่แพ้เพนิซิลลิน การติดเชื้อที่กระดูกและฟัน และการติดเชื้อจากเชื้อไม่ใช้ออกซิเจน ไม่ควรใช้พร่ำเพรื่อ",
+          "en": "People allergic to penicillin, bone and dental infection, and anaerobic infection. Not for casual use."
+        }
+      }
+    ],
+    "references": [
+      {
+        "cite": "Miller LG, et al. (2015). Clindamycin versus trimethoprim-sulfamethoxazole for uncomplicated skin infections. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa1403789"
+      },
+      {
+        "cite": "Daum RS, et al. (2017). A placebo-controlled trial of antibiotics for smaller skin abscesses. N Engl J Med.",
+        "url": "https://doi.org/10.1056/NEJMoa1607033"
+      },
+      {
+        "cite": "Brown KA, et al. (2013). Meta-analysis of antibiotics and the risk of community-associated Clostridium difficile infection. Antimicrob Agents Chemother.",
+        "url": "https://doi.org/10.1128/AAC.02176-12"
+      },
+      {
+        "cite": "Slimings C, Riley TV. (2014). Antibiotics and hospital-acquired Clostridium difficile infection: update of systematic review and meta-analysis. J Antimicrob Chemother.",
+        "url": "https://doi.org/10.1093/jac/dkt477"
+      },
+      {
+        "cite": "Zeller V, et al. (2021). Influence of the clindamycin administration route on the magnitude of clindamycin-rifampicin interaction. Clin Microbiol Infect.",
+        "url": "https://doi.org/10.1016/j.cmi.2021.04.017"
+      },
+      {
+        "cite": "Goulenok T, et al. (2023). Pharmacokinetic interaction between rifampicin and clindamycin in staphylococcal osteoarticular infections. Int J Antimicrob Agents.",
+        "url": "https://doi.org/10.1016/j.ijantimicag.2023.106885"
+      },
+      {
+        "cite": "CLEOCIN HCl (clindamycin hydrochloride) — US prescribing information, including boxed warning.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050162s108lbl.pdf"
+      }
+    ],
+    "efficacy": {
+      "score": 4,
+      "th": "ในการติดเชื้อที่ผิวหนังแบบไม่ซับซ้อน การทดลองสุ่มผู้ป่วย 524 คน ซึ่ง 29.6% เป็นเด็ก เทียบคลินดามัยซินกับ trimethoprim-sulfamethoxazole โดยมีทั้งฝี เซลลูไลติส และแบบผสม เพาะเชื้อพบ S. aureus ใน 41.4% ในฝีขนาดเล็ก การทดลองในผู้เข้าร่วม 786 คนพบว่าอัตราหายของกลุ่มคลินดามัยซินใกล้เคียงกับกลุ่ม TMP-SMX (221 จาก 266 คน หรือราว 83%) ทั้งที่เพาะเชื้อพบ MRSA ถึง 49.4%",
+      "en": "In uncomplicated skin infection, a randomised trial of 524 patients — 29.6% of them children — compared clindamycin with trimethoprim-sulfamethoxazole across abscess, cellulitis and mixed infection, with S. aureus isolated in 41.4%. For smaller abscesses, a 786-participant trial found the clindamycin cure rate similar to TMP-SMX (221 of 266, about 83%), even though MRSA was isolated in 49.4%.",
+      "source": "https://doi.org/10.1056/NEJMoa1607033"
+    },
+    "safety": {
+      "score": 2,
+      "th": "ความเสี่ยงที่กำหนดภาพของยาตัวนี้คือลำไส้อักเสบจากเชื้อ C. difficile การวิเคราะห์อภิมานของการติดเชื้อที่เกิดในโรงพยาบาลรวม 14 การศึกษา ผู้ป่วย 15,938 คน พบว่าคลินดามัยซินเป็นหนึ่งในยาที่เสี่ยงสูงที่สุด (OR 2.86; 95% CI 2.04–4.02) รองจากเซฟาโลสปอรินรุ่นที่ 3 เท่านั้น (OR 3.20) และการวิเคราะห์อภิมานอีกชิ้นในกลุ่มผู้ป่วยนอกก็ชี้ไปทางเดียวกัน นี่คือเหตุผลที่ฉลากยาระบุให้สงวนไว้ใช้เมื่อยาที่เป็นพิษน้อยกว่าใช้ไม่ได้",
+      "en": "The risk that defines this drug is C. difficile colitis. A meta-analysis of hospital-acquired infection covering 14 studies and 15,938 patients found clindamycin among the highest-risk agents (OR 2.86; 95% CI 2.04–4.02), second only to third-generation cephalosporins (OR 3.20), and a separate meta-analysis in community patients pointed the same way. This is why the label reserves it for cases where less toxic drugs will not do.",
+      "source": "https://doi.org/10.1093/jac/dkt477"
+    },
+    "interactions": {
+      "th": "ปฏิกิริยาที่สำคัญที่สุดคือกับไรแฟมพิซิน ซึ่งลดระดับคลินดามัยซินลงอย่างรุนแรงจนอาจรักษาไม่ได้ผล เรื่องนี้สำคัญมากเพราะทั้งสองตัวมักถูกใช้ร่วมกันในการติดเชื้อที่กระดูกและข้อเทียม",
+      "en": "The interaction that matters most is with rifampicin, which cuts clindamycin levels so severely that treatment may fail — important because the two are often combined for bone and prosthetic-joint infection.",
+      "list": [
+        {
+          "with": {
+            "th": "ไรแฟมพิซิน (Rifampicin)",
+            "en": "Rifampicin"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ในผู้ป่วย 19 คนที่ติดเชื้อสแตฟิโลคอคคัสที่กระดูกและข้อ ระดับคลินดามัยซินต่ำสุดลดจาก 2.7 มก./ล. เหลือต่ำกว่า 0.05 มก./ล. เมื่อได้ไรแฟมพิซินร่วมด้วย การกำจัดยาเพิ่มขึ้น 16 เท่า ซึ่งอาจทำให้การรักษาล้มเหลว",
+            "en": "In 19 patients with staphylococcal bone and joint infection, trough clindamycin fell from 2.7 mg/L to below 0.05 mg/L once rifampicin was added, with clearance up 16-fold — enough to cause treatment failure."
+          },
+          "evidence": {
+            "th": "งานเภสัชจลนศาสตร์ในผู้ป่วย",
+            "en": "Patient pharmacokinetic study"
+          }
+        },
+        {
+          "with": {
+            "th": "ไรแฟมพิซิน: วิธีให้ยามีผล",
+            "en": "Rifampicin: route matters"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "ขนาดของปฏิกิริยานี้แรงกว่ามากเมื่อกินคลินดามัยซินทางปาก ปริมาณยาในเลือดต่างกันถึง 12 เท่าเทียบกับการให้ทางหลอดเลือดดำ หากจำเป็นต้องใช้คู่กัน การให้ทางหลอดเลือดดำเสียหายน้อยกว่า",
+            "en": "The interaction is far stronger with oral clindamycin: exposure differed 12-fold compared with the intravenous route. If the pair must be used, intravenous dosing loses less."
+          },
+          "evidence": {
+            "th": "งานเภสัชจลนศาสตร์เปรียบเทียบ",
+            "en": "Comparative pharmacokinetic study"
+          }
+        },
+        {
+          "with": {
+            "th": "ยาคลายกล้ามเนื้อที่ใช้ในการดมยาสลบ",
+            "en": "Neuromuscular blocking agents"
+          },
+          "level": "warn",
+          "plain": {
+            "th": "คลินดามัยซินเสริมฤทธิ์ยาคลายกล้ามเนื้อ อาจทำให้การหายใจกลับมาช้าหลังผ่าตัด ควรแจ้งวิสัญญีแพทย์หากกำลังใช้ยานี้",
+            "en": "Clindamycin potentiates neuromuscular blockers, which can delay the return of breathing after surgery. Tell the anaesthetist if the patient is taking it."
+          },
+          "evidence": {
+            "th": "ฉลากยาสหรัฐฯ",
+            "en": "US label"
+          }
+        }
+      ],
+      "note": {
+        "th": "ปฏิกิริยากับไรแฟมพิซินมีความสำคัญทางคลินิกสูงมากในการรักษาการติดเชื้อที่ข้อเทียม ซึ่งเป็นสถานการณ์ที่ยาทั้งสองตัวมักถูกสั่งร่วมกัน",
+        "en": "The rifampicin interaction is highly clinically significant in prosthetic-joint infection, exactly the setting where the two are most often prescribed together."
+      },
+      "source": "https://doi.org/10.1016/j.ijantimicag.2023.106885"
+    },
+    "price": {
+      "range": {
+        "th": "5–15 บาท/แคปซูล",
+        "en": "0.15–0.45 USD/capsule"
+      },
+      "level": 2
     }
   }
 ]
