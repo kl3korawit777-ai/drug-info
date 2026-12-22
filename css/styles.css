@@ -1931,6 +1931,7 @@ button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
   background: var(--accent-soft); color: var(--primary-dark);
 }
 .chat-source:hover { background: var(--primary-soft); text-decoration: underline; }
+.chat-followups { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chat-suggest { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 14px 0; background: var(--bg); }
 .chat-suggest[hidden] { display: none; }
 .chat-chip {

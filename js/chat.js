@@ -195,6 +195,20 @@
     return { text: visible, sources: sources };
   }
 
+  var POSES = ["wave", "happy", "think", "surprised"];
+
+  // Example questions under a reply, so a greeting leads somewhere.
+  function renderFollowups(bubble) {
+    var box = el("div", "chat-followups");
+    [t("chatTry1"), t("chatTry2"), t("chatTry3")].forEach(function (q) {
+      var b = el("button", "chat-chip", q);
+      b.type = "button";
+      b.addEventListener("click", function () { ask(q); });
+      box.appendChild(b);
+    });
+    bubble.appendChild(box);
+  }
+
   function renderSources(bubble, sources, drugs) {
     var names = {};
     (drugs || []).forEach(function (d) { names[d.id] = d.name; });
@@ -248,6 +262,7 @@
     var raw = "";
     var drugs = [];
     var finished = false;
+    var doneEvt = {};
     setBusy(true);
 
     fetch(base + "/api/chat", {
@@ -268,7 +283,7 @@
         function handle(evt) {
           if (evt.type === "delta") raw += evt.text;
           else if (evt.type === "replace") raw = evt.text;
-          else if (evt.type === "done") { finished = true; drugs = evt.drugs || []; }
+          else if (evt.type === "done") { finished = true; drugs = evt.drugs || []; doneEvt = evt; }
           else if (evt.type === "error") throw new Error(evt.code === "busy" ? t("chatBusy") : t("chatError"));
           textEl.textContent = splitSources(raw).text;
           scroll();
@@ -293,10 +308,12 @@
         var out = splitSources(raw);
         textEl.textContent = out.text;
         renderSources(bubble, out.sources, drugs);
+        if (doneEvt.suggest) renderFollowups(bubble);
         bubble.classList.remove("is-typing");
         setBusy(false);
-        setPose("happy");
-        later(function () { setPose("idle"); }, 2200);
+        // Small talk tells Panta how to react (wave hello/bye, happy for thanks).
+        setPose(POSES.indexOf(doneEvt.pose) >= 0 ? doneEvt.pose : "happy");
+        later(function () { setPose("idle"); }, doneEvt.pose === "wave" ? 1800 : 2200);
       })
       .catch(function (err) {
         bubble.classList.remove("is-typing");

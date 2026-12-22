@@ -64,3 +64,18 @@ test("name in parentheses is searchable on its own", () => {
   assert.deepEqual(findDrugs("เมตามิโซลซื้อที่ไหนได้", index), ["metamizole"]);
   assert.deepEqual(findDrugs("ไดไพโรนคืออะไร", index), ["metamizole"]);
 });
+
+import { smallTalk } from "../src/smalltalk.js";
+
+test("small talk gets a fixed reply, real questions do not", () => {
+  assert.equal(smallTalk("สวัสดีครับ", "th").intent, "hello");
+  assert.equal(smallTalk("hi", "en").intent, "hello");
+  assert.equal(smallTalk("ขอบคุณมากค่ะ", "th").intent, "thanks");
+  assert.equal(smallTalk("Panta เป็นใคร", "th").intent, "who");
+  assert.equal(smallTalk("ถามอะไรได้บ้าง", "th").intent, "help");
+  assert.equal(smallTalk("what can you do?", "en").intent, "help");
+  assert.equal(smallTalk("บายจ้า", "th").intent, "bye");
+  assert.equal(smallTalk("ปวดหัวกินยาอะไรดี", "th"), null);
+  assert.equal(smallTalk("this is a much longer message that says hi somewhere in the middle of it", "en"), null);
+  assert.equal(smallTalk("ship it", "en"), null);
+});

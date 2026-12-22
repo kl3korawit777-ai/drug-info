@@ -4,7 +4,8 @@ import Anthropic from "@anthropic-ai/sdk";
 import { findDrugs, norm } from "./retrieve.js";
 import { buildContext } from "./sections.js";
 import { isEmergency, EMERGENCY_REPLY } from "./safety.js";
-import { SYSTEM_PROMPT, userMessage, REFUSAL_REPLY, NOT_FOUND_REPLY } from "./prompt.js";
+import { SYSTEM_PROMPT, userMessage, catalogMessage, REFUSAL_REPLY, NOT_FOUND_REPLY } from "./prompt.js";
+import { smallTalk } from "./smalltalk.js";
 
 const MAX_QUESTION = 500;
 const CACHE_MS = 10 * 60 * 1000;
@@ -109,14 +110,14 @@ async function mockAnswer(send, records, fields, question, lang) {
   }
 }
 
-async function claudeAnswer(env, send, context, question, lang) {
+async function claudeAnswer(env, send, content) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const stream = client.messages.stream({
     model: env.MODEL || "claude-haiku-5-5",
     max_tokens: 1500,
     output_config: { effort: "low" },
     system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
-    messages: [{ role: "user", content: userMessage(context, question, lang) }]
+    messages: [{ role: "user", content }]
   });
   for await (const event of stream) {
     if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
@@ -124,9 +125,14 @@ async function claudeAnswer(env, send, context, question, lang) {
     }
   }
   const final = await stream.finalMessage();
-  if (final.stop_reason === "refusal") await send({ type: "replace", text: REFUSAL_REPLY[lang] });
+  if (final.stop_reason === "refusal") await send({ type: "replace", text: REFUSAL_REPLY[content.includes("<lang>en</lang>") ? "en" : "th"] });
   console.log(JSON.stringify({ usage: final.usage, stop: final.stop_reason }));
   return final.stop_reason;
+}
+
+// One line per page: id | Thai name | English name | category.
+function catalogText(data) {
+  return data.drugs.map((d) => [d.id, d.name && d.name.th, d.name && d.name.en, d.category].join(" | ")).join("\n");
 }
 
 async function handleChat(request, env, origin, ctx) {
@@ -164,14 +170,28 @@ async function handleChat(request, env, origin, ctx) {
       const records = ids.map((id) => data.drugs.find((d) => d.id === id)).filter(Boolean);
       const drugs = records.map((d) => ({ id: d.id, name: d.name && (d.name[lang] || d.name.th) }));
       if (!records.length) {
+        // Greetings, thanks, "who are you": fixed replies, no AI call.
+        const talk = smallTalk(question, lang);
+        if (talk) {
+          await send({ type: "delta", text: talk.text });
+          await send({ type: "done", drugs: [], smallTalk: talk.intent, pose: talk.pose, suggest: talk.suggest });
+          return;
+        }
         await recordMiss(env, question);
-        await send({ type: "delta", text: NOT_FOUND_REPLY[lang] });
-        await send({ type: "done", drugs: [], notFound: true });
+        // Anything else that names no medicine: let Panta point to pages from the catalog.
+        if (env.MOCK === "1") {
+          await send({ type: "delta", text: NOT_FOUND_REPLY[lang] });
+          await send({ type: "done", drugs: [], notFound: true, suggest: true });
+          return;
+        }
+        await claudeAnswer(env, send, catalogMessage(catalogText(data), question, lang));
+        const all = data.drugs.map((d) => ({ id: d.id, name: d.name && (d.name[lang] || d.name.th) }));
+        await send({ type: "done", drugs: all, general: true, suggest: true });
         return;
       }
       const { text: context, fields } = buildContext(records, question, lang);
       if (env.MOCK === "1") await mockAnswer(send, records, fields, question, lang);
-      else await claudeAnswer(env, send, context, question, lang);
+      else await claudeAnswer(env, send, userMessage(context, question, lang));
       await send({ type: "done", drugs });
     } catch (err) {
       console.error(err && err.stack ? err.stack : err);
