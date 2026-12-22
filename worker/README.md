@@ -32,7 +32,8 @@ automatically. `npm test` runs the search, section and safety tests.
    the `MODEL` value there.
 4. `npx wrangler deploy` prints a `*.workers.dev` URL. Put it in
    `<meta name="pharrex-chat-url" content="...">` in home.html, drug.html and
-   compare.html, then commit and push. The chat button appears on the live
+   compare.html (already done for pharrex-chat.pharrex-chat-worker.workers.dev),
+   then commit and push. The chat button appears on the live
    site once that URL answers `/api/health`.
 
 ## Questions nobody could answer

@@ -19,7 +19,7 @@ const helmetMw = helmet({
       "style-src": ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
       "img-src": ["'self'", "data:", "https://images.unsplash.com", "https://cdn.21st.dev"],
       // Panta AI chat Worker (worker/). Set CHAT_ORIGIN in .env once it is deployed.
-      "connect-src": ["'self'"].concat(process.env.CHAT_ORIGIN ? [process.env.CHAT_ORIGIN] : isProd() ? [] : ["http://localhost:8787"]),
+      "connect-src": ["'self'"].concat(process.env.CHAT_ORIGIN ? [process.env.CHAT_ORIGIN] : isProd() ? ["https://pharrex-chat.pharrex-chat-worker.workers.dev"] : ["https://pharrex-chat.pharrex-chat-worker.workers.dev", "http://localhost:8787"]),
       "font-src": ["'self'", "data:", "https://fonts.gstatic.com"],
       "object-src": ["'none'"],
       "base-uri": ["'self'"],

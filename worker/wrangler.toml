@@ -17,8 +17,8 @@ MOCK = "0"
 # and paste the ids it prints here.
 [[kv_namespaces]]
 binding = "RATE"
-id = "local-rate"
+id = "b2cd6eade7634f249a8ab2e04e1c1008"
 
 [[kv_namespaces]]
 binding = "MISSES"
-id = "local-misses"
+id = "513619cf2c4a4756be477a36762f7c00"

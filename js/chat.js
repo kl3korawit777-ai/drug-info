@@ -202,11 +202,16 @@
     if (!valid.length) return;
     var box = el("div", "chat-sources");
     box.appendChild(el("span", "chat-sources-label", t("chatSources")));
+    var seen = {};
     valid.forEach(function (s) {
+      // A section the page doesn't have links to the drug page itself.
+      var known = !!SECTION_LABEL[s.sec];
+      var key = s.id + (known ? "#" + s.sec : "");
+      if (seen[key]) return;
+      seen[key] = true;
       var a = el("a", "chat-source");
-      a.href = "drug.html?id=" + encodeURIComponent(s.id) + "#sec-" + encodeURIComponent(s.sec);
-      var label = SECTION_LABEL[s.sec] ? t(SECTION_LABEL[s.sec]) : s.sec;
-      a.textContent = names[s.id] + " · " + label;
+      a.href = "drug.html?id=" + encodeURIComponent(s.id) + (known ? "#sec-" + encodeURIComponent(s.sec) : "");
+      a.textContent = names[s.id] + (known ? " · " + t(SECTION_LABEL[s.sec]) : "");
       box.appendChild(a);
     });
     bubble.appendChild(box);

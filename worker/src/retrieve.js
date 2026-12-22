@@ -24,8 +24,15 @@ export function levenshtein(a, b, max) {
   return prev[b.length];
 }
 
+// "เมตามิโซล (ไดไพโรน)" is also searchable as "เมตามิโซล" and "ไดไพโรน".
+function nameParts(name) {
+  if (!name) return [];
+  const parts = name.split(/[()]/).map((p) => p.trim()).filter(Boolean);
+  return parts.length > 1 ? [name, ...parts] : [name];
+}
+
 function termsOf(entry) {
-  return [entry.th, entry.en, ...(entry.brands || []), ...(entry.synonyms || [])]
+  return [...nameParts(entry.th), ...nameParts(entry.en), ...(entry.brands || []), ...(entry.synonyms || [])]
     .filter(Boolean)
     .map((t) => ({ raw: t, n: norm(t) }))
     .filter((t) => t.n.length >= 2);

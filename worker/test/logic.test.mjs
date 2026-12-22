@@ -59,3 +59,8 @@ test("emergency screen", () => {
     assert.ok(!isEmergency(q), q);
   }
 });
+
+test("name in parentheses is searchable on its own", () => {
+  assert.deepEqual(findDrugs("เมตามิโซลซื้อที่ไหนได้", index), ["metamizole"]);
+  assert.deepEqual(findDrugs("ไดไพโรนคืออะไร", index), ["metamizole"]);
+});
