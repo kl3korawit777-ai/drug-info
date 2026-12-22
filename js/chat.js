@@ -47,6 +47,7 @@
       '<svg viewBox="40 40 330 330" xmlns="http://www.w3.org/2000/svg">' +
       '<defs><linearGradient id="' + g + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a3ff0"/><stop offset=".5" stop-color="#3f6ff5"/><stop offset="1" stop-color="#31e3ea"/></linearGradient>' +
       '<radialGradient id="' + h + '" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8f8cff"/><stop offset=".6" stop-color="#4b5df2"/><stop offset="1" stop-color="#3a3fd6"/></radialGradient></defs>' +
+      '<g class="p-alert"><circle cx="318" cy="92" r="30" fill="#ffb020"/><rect x="313" y="72" width="10" height="26" rx="5" fill="#fff"/><circle cx="318" cy="108" r="6" fill="#fff"/></g>' +
       '<g class="p-zzz"><text x="300" y="98">Z</text><text x="330" y="70" font-size="26">z</text></g>' +
       '<g class="p-bob">' +
       '<g class="p-feet"><ellipse cx="165" cy="340" rx="34" ry="14" fill="#4a5ff0"/><ellipse cx="235" cy="340" rx="34" ry="14" fill="#4a5ff0"/></g>' +
@@ -97,10 +98,13 @@
   var subtitle = el("p", "chat-subtitle");
   titleBox.appendChild(title);
   titleBox.appendChild(subtitle);
+  var resetBtn = el("button", "chat-reset", "↺");
+  resetBtn.type = "button";
   var closeBtn = el("button", "chat-close", "×");
   closeBtn.type = "button";
   head.appendChild(headMascot);
   head.appendChild(titleBox);
+  head.appendChild(resetBtn);
   head.appendChild(closeBtn);
 
   var log = el("div", "chat-log");
@@ -139,6 +143,8 @@
     fab.title = t("chatOpen");
     subtitle.textContent = t("chatSubtitle");
     closeBtn.setAttribute("aria-label", t("chatClose"));
+    resetBtn.setAttribute("aria-label", t("chatReset"));
+    resetBtn.title = t("chatReset");
     input.placeholder = t("chatPlaceholder");
     inputLabel.textContent = t("chatPlaceholder");
     sendBtn.textContent = t("chatSend");
@@ -195,15 +201,47 @@
     return { text: visible, sources: sources };
   }
 
-  var POSES = ["wave", "happy", "think", "surprised"];
+  var POSES = ["wave", "happy", "think", "surprised", "warn"];
 
-  // Example questions under a reply, so a greeting leads somewhere.
-  function renderFollowups(bubble) {
+  // The last few turns, sent back so Panta understands "แล้วกินกับนมได้ไหม".
+  // Kept in memory only: a reload or "↺" starts a new conversation.
+  var MAX_TURNS = 4;
+  var history = [];
+
+  // Answers that carry a warning get the warning pose instead of the happy one.
+  var WARN = /ห้าม|อันตราย|ไม่ควร|เสี่ยง|ระวัง|1669|หยุดยา|do not|don't|avoid|danger|risk|stop taking|emergency/i;
+
+  // Next questions under a reply: the Worker's follow-ups for this medicine,
+  // or the general examples after a greeting.
+  function renderFollowups(bubble, list) {
     var box = el("div", "chat-followups");
-    [t("chatTry1"), t("chatTry2"), t("chatTry3")].forEach(function (q) {
+    (list && list.length ? list : [t("chatTry1"), t("chatTry2"), t("chatTry3")]).forEach(function (q) {
       var b = el("button", "chat-chip", q);
       b.type = "button";
       b.addEventListener("click", function () { ask(q); });
+      box.appendChild(b);
+    });
+    bubble.appendChild(box);
+  }
+
+  function renderFeedback(bubble, question, topic) {
+    var box = el("div", "chat-feedback");
+    [["up", "👍", "chatUp"], ["down", "👎", "chatDown"]].forEach(function (v) {
+      var b = el("button", "chat-vote", v[1]);
+      b.type = "button";
+      b.setAttribute("aria-label", t(v[2]));
+      b.title = t(v[2]);
+      b.addEventListener("click", function () {
+        box.innerHTML = "";
+        box.appendChild(el("span", "chat-vote-thanks", t("chatVoteThanks")));
+        setPose(v[0] === "up" ? "happy" : "think");
+        later(function () { if (!busy) setPose("idle"); }, 1600);
+        fetch(base + "/api/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ vote: v[0], question: question, topic: topic })
+        }).catch(function () { /* a lost vote is fine */ });
+      });
       box.appendChild(b);
     });
     bubble.appendChild(box);
@@ -268,7 +306,7 @@
     fetch(base + "/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question: question, lang: lang(), drugId: drugIdOnPage() })
+      body: JSON.stringify({ question: question, lang: lang(), drugId: drugIdOnPage(), history: history })
     })
       .then(function (res) {
         if (!res.ok) {
@@ -281,7 +319,7 @@
         var decoder = new TextDecoder();
         var buf = "";
         function handle(evt) {
-          if (evt.type === "delta") raw += evt.text;
+          if (evt.type === "delta") { if (!raw) setPose("talk"); raw += evt.text; }
           else if (evt.type === "replace") raw = evt.text;
           else if (evt.type === "done") { finished = true; drugs = evt.drugs || []; doneEvt = evt; }
           else if (evt.type === "error") throw new Error(evt.code === "busy" ? t("chatBusy") : t("chatError"));
@@ -308,12 +346,22 @@
         var out = splitSources(raw);
         textEl.textContent = out.text;
         renderSources(bubble, out.sources, drugs);
-        if (doneEvt.suggest) renderFollowups(bubble);
+        if (doneEvt.followups && doneEvt.followups.length) renderFollowups(bubble, doneEvt.followups);
+        else if (doneEvt.suggest) renderFollowups(bubble);
+        var answered = !doneEvt.smallTalk && !doneEvt.emergency && !doneEvt.notFound;
+        if (answered) renderFeedback(bubble, question, doneEvt.topic || []);
+        if (answered) {
+          history.push({ q: question, a: out.text, drugs: doneEvt.topic || [] });
+          if (history.length > MAX_TURNS) history.shift();
+        }
         bubble.classList.remove("is-typing");
         setBusy(false);
-        // Small talk tells Panta how to react (wave hello/bye, happy for thanks).
-        setPose(POSES.indexOf(doneEvt.pose) >= 0 ? doneEvt.pose : "happy");
-        later(function () { setPose("idle"); }, doneEvt.pose === "wave" ? 1800 : 2200);
+        // Small talk says how to react (wave hello/bye, happy for thanks);
+        // answers with a warning in them get the warning pose.
+        var pose = POSES.indexOf(doneEvt.pose) >= 0 ? doneEvt.pose
+          : doneEvt.emergency || (answered && WARN.test(out.text)) ? "warn" : "happy";
+        setPose(pose);
+        later(function () { setPose("idle"); }, pose === "warn" ? 3200 : pose === "wave" ? 1800 : 2200);
       })
       .catch(function (err) {
         bubble.classList.remove("is-typing");
@@ -354,6 +402,16 @@
 
   fab.addEventListener("click", function () { panel.hidden ? open() : close(); });
   closeBtn.addEventListener("click", close);
+  resetBtn.addEventListener("click", function () {
+    if (busy) return;
+    history = [];
+    log.innerHTML = "";
+    suggest.hidden = false;
+    addBot(t("chatHello"));
+    setPose("wave");
+    later(function () { if (!busy) setPose("idle"); }, 1600);
+    input.focus();
+  });
   panel.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
   input.addEventListener("input", function () { updateCounter(); wake(); });
   input.addEventListener("keydown", function (e) {

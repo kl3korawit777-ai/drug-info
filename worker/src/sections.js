@@ -69,7 +69,9 @@ export function buildContext(drugs, question, lang) {
       if (body === "" || (Array.isArray(body) && !body.length)) continue;
       secs.push(`<section id="${sectionIdOf(f)}">${typeof body === "string" ? body : JSON.stringify(body)}</section>`);
     }
-    parts.push(`<drug id="${d.id}" name="${name}" kind="${d.kind || "drug"}" status="${status}">\n${secs.join("\n")}\n</drug>`);
+    // Brand names, so "Shingrix" or "Sara" is recognised as this record.
+    const brands = (d.brandNames || []).slice(0, 6).join(", ");
+    parts.push(`<drug id="${d.id}" name="${name}" kind="${d.kind || "drug"}" status="${status}"${brands ? ` brands="${brands.replace(/"/g, "")}"` : ""}>\n${secs.join("\n")}\n</drug>`);
   }
   return { text: parts.join("\n"), fields };
 }

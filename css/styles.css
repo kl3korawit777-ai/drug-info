@@ -1852,14 +1852,16 @@ button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
 .panta .p-blink, .panta .p-bob, .panta .p-hand, .panta .p-zzz { transform-box: fill-box; transform-origin: center; }
 
 /* Which face parts each pose shows */
-.panta .p-eyes, .panta .p-mouth, .panta .p-zzz { display: none; }
+.panta .p-eyes, .panta .p-mouth, .panta .p-zzz, .panta .p-alert { display: none; }
 .panta.is-idle .p-eyes-open, .panta.is-idle .p-mouth-smile,
 .panta.is-wave .p-eyes-open, .panta.is-wave .p-mouth-smile,
 .panta.is-surprised .p-eyes-open, .panta.is-surprised .p-mouth-hmm,
 .panta.is-think .p-eyes-up, .panta.is-think .p-mouth-hmm,
 .panta.is-happy .p-eyes-happy, .panta.is-happy .p-mouth-grin,
 .panta.is-sleep .p-eyes-closed, .panta.is-sleep .p-mouth-hmm,
-.panta.is-sleep .p-zzz { display: inline; }
+.panta.is-sleep .p-zzz,
+.panta.is-talk .p-eyes-open, .panta.is-talk .p-mouth-smile,
+.panta.is-warn .p-eyes-open, .panta.is-warn .p-mouth-hmm, .panta.is-warn .p-alert { display: inline; }
 
 /* Motion */
 .panta.is-idle .p-bob { animation: panta-bob 3.2s ease-in-out infinite; }
@@ -1873,6 +1875,15 @@ button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
 .panta.is-sleep .p-bob { transform: rotate(-6deg) translateY(6px); transition: transform .6s; }
 .panta.is-sleep .p-zzz { animation: panta-zzz 2.4s ease-in-out infinite; }
 
+.panta .p-alert, .panta .p-mouth { transform-box: fill-box; transform-origin: center; }
+.panta.is-talk .p-bob { animation: panta-nod .6s ease-in-out infinite; }
+.panta.is-talk .p-mouth-smile { animation: panta-talk .28s ease-in-out infinite alternate; }
+.panta.is-talk .p-blink { animation: panta-blink 3s infinite; }
+.panta.is-warn .p-hand-r { transform: translateY(-110px); transition: transform .25s; }
+.panta.is-warn .p-alert { animation: panta-pulse .9s ease-in-out infinite; }
+@keyframes panta-nod { 50% { transform: translateY(5px) rotate(1.5deg); } }
+@keyframes panta-talk { from { transform: scaleY(1); } to { transform: scaleY(.35); } }
+@keyframes panta-pulse { 50% { transform: scale(1.15); } }
 @keyframes panta-bob { 50% { transform: translateY(-10px); } }
 @keyframes panta-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
 @keyframes panta-wave { from { transform: translate(0, -110px) rotate(-12deg); } to { transform: translate(0, -110px) rotate(18deg); } }
@@ -1916,7 +1927,21 @@ button.ix-chip.active { box-shadow: 0 0 0 2px currentColor inset; }
   width: 36px; height: 36px; border: 0; border-radius: 50%; cursor: pointer;
   background: rgba(255, 255, 255, .18); color: #fff; font-size: 1.4rem; line-height: 1;
 }
-.chat-close:hover { background: rgba(255, 255, 255, .3); }
+.chat-close:hover, .chat-reset:hover { background: rgba(255, 255, 255, .3); }
+.chat-reset {
+  width: 36px; height: 36px; border: 0; border-radius: 50%; cursor: pointer;
+  background: rgba(255, 255, 255, .18); color: #fff; font-size: 1.15rem; line-height: 1;
+}
+.chat-close:focus-visible, .chat-reset:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.chat-feedback { display: flex; gap: 6px; align-items: center; margin-top: 8px; }
+.chat-vote {
+  min-width: 36px; min-height: 32px; padding: 2px 8px; cursor: pointer; font-size: .95rem;
+  background: transparent; border: 1px solid var(--border); border-radius: 999px;
+  transition: background-color .2s, border-color .2s;
+}
+.chat-vote:hover { background: var(--accent-soft); border-color: var(--accent); }
+.chat-vote:focus-visible, .chat-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chat-vote-thanks { font-size: .8rem; color: var(--muted); }
 .chat-log { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: var(--bg); }
 .chat-msg { max-width: 88%; padding: 10px 12px; border-radius: 14px; font-size: .95rem; line-height: 1.6; }
 .chat-msg .chat-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }

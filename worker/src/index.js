@@ -6,8 +6,12 @@ import { buildContext } from "./sections.js";
 import { isEmergency, EMERGENCY_REPLY } from "./safety.js";
 import { SYSTEM_PROMPT, userMessage, catalogMessage, REFUSAL_REPLY, NOT_FOUND_REPLY } from "./prompt.js";
 import { smallTalk } from "./smalltalk.js";
+import { followupsFor } from "./followups.js";
 
 const MAX_QUESTION = 500;
+const MAX_HISTORY = 4;          // turns of conversation the browser may send back
+const MAX_HISTORY_ANSWER = 1200; // characters kept from each earlier answer
+const ID_RE = /^[a-z0-9-]{1,60}$/;
 const CACHE_MS = 10 * 60 * 1000;
 let dataCache = null; // { at, index, drugs, site }
 
@@ -110,7 +114,7 @@ async function mockAnswer(send, records, fields, question, lang) {
   }
 }
 
-async function claudeAnswer(env, send, content) {
+async function claudeAnswer(env, send, content, lang) {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const stream = client.messages.stream({
     model: env.MODEL || "claude-haiku-5-5",
@@ -125,14 +129,57 @@ async function claudeAnswer(env, send, content) {
     }
   }
   const final = await stream.finalMessage();
-  if (final.stop_reason === "refusal") await send({ type: "replace", text: REFUSAL_REPLY[content.includes("<lang>en</lang>") ? "en" : "th"] });
+  if (final.stop_reason === "refusal") await send({ type: "replace", text: REFUSAL_REPLY[lang] });
   console.log(JSON.stringify({ usage: final.usage, stop: final.stop_reason }));
   return final.stop_reason;
 }
 
-// One line per page: id | Thai name | English name | category.
-function catalogText(data) {
-  return data.drugs.map((d) => [d.id, d.name && d.name.th, d.name && d.name.en, d.category].join(" | ")).join("\n");
+// One line per page: id | Thai name | English name | category | used for.
+// "Used for" comes from the page itself, so symptom questions are matched
+// against the site's own text, not the model's general knowledge.
+function catalogText(data, lang) {
+  return data.drugs.map((d) => {
+    const use = d.indications || d.ageRange || d.summary || "";
+    const text = typeof use === "string" ? use : use[lang] || use.th || use.en || "";
+    const short = [...text.replace(/\s+/g, " ")].slice(0, 110).join("");
+    return [d.id, d.name && d.name.th, d.name && d.name.en, d.category, short].join(" | ");
+  }).join("\n");
+}
+
+// Earlier turns sent back by the browser. Untrusted: sizes are capped, tags
+// are stripped so a turn cannot close the <history> block early.
+function cleanHistory(raw) {
+  if (!Array.isArray(raw)) return [];
+  const strip = (v, max) => [...String(v || "").replace(/<\/?[a-z_]+[^>]*>/gi, " ")].slice(0, max).join("").trim();
+  return raw.slice(-MAX_HISTORY).map((h) => ({
+    q: strip(h && h.q, MAX_QUESTION),
+    a: strip(h && h.a, MAX_HISTORY_ANSWER),
+    drugs: Array.isArray(h && h.drugs) ? h.drugs.filter((id) => typeof id === "string" && ID_RE.test(id)).slice(0, 3) : []
+  })).filter((h) => h.q);
+}
+
+// "แล้วกินกับไอบูล่ะ" / "what about with ibuprofen?" keeps the earlier medicine in the answer.
+const FOLLOW_UP = /^(แล้ว|และ|ส่วน|กับ|ถ้า|งั้น|what about|and\b|how about|with\b|also\b)/i;
+
+// 👍 / 👎 under an answer. Kept like misses: a vote, the medicines, and a
+// normalised, shortened question. No IP, no answer text. Same KV as misses.
+async function handleFeedback(request, env, origin) {
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json(400, { error: "bad_json" }, origin);
+  }
+  const vote = body.vote === "up" || body.vote === "down" ? body.vote : null;
+  const q = typeof body.question === "string" ? norm(body.question).slice(0, 60) : "";
+  if (!vote || !q) return json(400, { error: "bad_vote" }, origin);
+  const topic = (Array.isArray(body.topic) ? body.topic : []).filter((id) => typeof id === "string" && ID_RE.test(id)).slice(0, 3);
+  if (env.MISSES) {
+    const key = `f:${vote}:${topic.join(",") || "-"}:${q}`;
+    const n = Number((await env.MISSES.get(key)) || 0);
+    await env.MISSES.put(key, String(n + 1), { expirationTtl: 60 * 60 * 24 * 180 });
+  }
+  return json(200, { ok: true }, origin);
 }
 
 async function handleChat(request, env, origin, ctx) {
@@ -144,7 +191,8 @@ async function handleChat(request, env, origin, ctx) {
   }
   const question = typeof body.question === "string" ? body.question.trim() : "";
   const lang = body.lang === "en" ? "en" : "th";
-  const drugId = typeof body.drugId === "string" && /^[a-z0-9-]{1,60}$/.test(body.drugId) ? body.drugId : null;
+  const drugId = typeof body.drugId === "string" && ID_RE.test(body.drugId) ? body.drugId : null;
+  const history = cleanHistory(body.history);
   if (!question) return json(400, { error: "empty" }, origin);
   if ([...question].length > MAX_QUESTION) return json(400, { error: "too_long", max: MAX_QUESTION }, origin);
 
@@ -166,7 +214,14 @@ async function handleChat(request, env, origin, ctx) {
         return;
       }
       const data = await loadData(env);
-      const ids = findDrugs(question, data.index, drugId);
+      let ids = findDrugs(question, data.index, drugId);
+      // The medicine the conversation was about, from the latest earlier turn that had one.
+      const known = new Set(data.drugs.map((d) => d.id));
+      const last = [...history].reverse().find((h) => h.drugs.length);
+      const prev = last ? last.drugs.filter((id) => known.has(id)) : [];
+      const asked = ids.length > 0;
+      if (!asked && prev.length && !smallTalk(question, lang)) ids = prev;
+      else if (asked && prev.length && FOLLOW_UP.test(question)) ids = [...new Set([...ids, ...prev])].slice(0, 3);
       const records = ids.map((id) => data.drugs.find((d) => d.id === id)).filter(Boolean);
       const drugs = records.map((d) => ({ id: d.id, name: d.name && (d.name[lang] || d.name.th) }));
       if (!records.length) {
@@ -184,15 +239,15 @@ async function handleChat(request, env, origin, ctx) {
           await send({ type: "done", drugs: [], notFound: true, suggest: true });
           return;
         }
-        await claudeAnswer(env, send, catalogMessage(catalogText(data), question, lang));
+        await claudeAnswer(env, send, catalogMessage(catalogText(data, lang), question, lang, history), lang);
         const all = data.drugs.map((d) => ({ id: d.id, name: d.name && (d.name[lang] || d.name.th) }));
         await send({ type: "done", drugs: all, general: true, suggest: true });
         return;
       }
       const { text: context, fields } = buildContext(records, question, lang);
       if (env.MOCK === "1") await mockAnswer(send, records, fields, question, lang);
-      else await claudeAnswer(env, send, userMessage(context, question, lang));
-      await send({ type: "done", drugs });
+      else await claudeAnswer(env, send, userMessage(context, question, lang, history), lang);
+      await send({ type: "done", drugs, topic: records.map((d) => d.id), followups: followupsFor(records[0], fields, lang) });
     } catch (err) {
       console.error(err && err.stack ? err.stack : err);
       const busy = err instanceof Anthropic.RateLimitError || err instanceof Anthropic.InternalServerError;
@@ -215,6 +270,10 @@ export default {
     }
     if (url.pathname === "/api/health" && request.method === "GET") {
       return json(200, { ok: true, mock: env.MOCK === "1" }, origin);
+    }
+    if (url.pathname === "/api/feedback" && request.method === "POST") {
+      if (!origin) return json(403, { error: "origin_not_allowed" }, null);
+      return handleFeedback(request, env, origin);
     }
     if (url.pathname === "/api/chat" && request.method === "POST") {
       if (!origin) return json(403, { error: "origin_not_allowed" }, null);

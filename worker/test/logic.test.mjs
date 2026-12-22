@@ -78,4 +78,21 @@ test("small talk gets a fixed reply, real questions do not", () => {
   assert.equal(smallTalk("ปวดหัวกินยาอะไรดี", "th"), null);
   assert.equal(smallTalk("this is a much longer message that says hi somewhere in the middle of it", "en"), null);
   assert.equal(smallTalk("ship it", "en"), null);
+  assert.equal(smallTalk("ควย", "th").intent, "rude");
+  assert.equal(smallTalk("มึงตอบได้ไหม", "th").intent, "rude");
+});
+
+import { followupsFor } from "../src/followups.js";
+
+test("follow-up questions skip what was just asked", () => {
+  const drugs = JSON.parse(readFileSync(new URL("../../data/drugs.json", import.meta.url)));
+  const ibu = drugs.find((d) => d.id === "ibuprofen");
+  const f = followupsFor(ibu, fieldsFor("ไอบูมีผลข้างเคียงอะไร"), "th");
+  assert.equal(f.length, 3);
+  assert.ok(!f.some((q) => q.includes("ผลข้างเคียง")));
+  const zoster = drugs.find((d) => d.id === "herpes-zoster-vaccine");
+  const v = followupsFor(zoster, fieldsFor("วัคซีนงูสวัดฉีดกี่เข็ม"), "th");
+  assert.ok(v.length >= 2 && !v.some((q) => q.includes("กี่เข็ม")));
+  const meta = followupsFor(drugs.find((d) => d.id === "metamizole"), ["summary"], "en");
+  assert.ok(meta[0].includes("Metamizole") && !meta[0].includes("("));
 });

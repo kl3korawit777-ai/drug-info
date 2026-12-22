@@ -41,3 +41,8 @@ automatically. `npm test` runs the search, section and safety tests.
 `npx wrangler kv key list --binding MISSES --remote` lists normalised
 questions that matched no medicine (no IPs, no full text), to help choose
 which medicines to add next.
+
+Keys starting with `m:` are misses (no medicine named). Keys starting with
+`f:up:` / `f:down:` are 👍 / 👎 votes, as `f:<vote>:<medicine ids>:<question>`.
+Review both now and then: add missing names to `synonyms` in the data, add
+pages people ask for, and fix answers that get 👎.

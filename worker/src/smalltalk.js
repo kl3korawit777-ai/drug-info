@@ -5,6 +5,17 @@
 
 const INTENTS = [
   {
+    // Seen in real misses: rude words get a calm reply, not an AI call.
+    id: "rude",
+    re: /ควย|เหี้ย|สัส|ไอ้สัตว์|มึง|เย็ด|\bfuck|\bshit\b|\bbitch|\bstupid\b|\bidiot\b/i,
+    pose: "think",
+    suggest: true,
+    reply: {
+      th: "Panta อยากช่วยนะ ถ้ามีเรื่องยาหรือวัคซีนที่สงสัย ลองพิมพ์ถามได้เลย เช่น ชื่อยาที่ใช้อยู่ หรืออาการที่อยากรู้ว่ามีหน้ายาไหนเกี่ยวข้อง",
+      en: "Panta would like to help! If you have a question about a medicine or vaccine, just ask, for example by naming the medicine or describing what you'd like to know."
+    }
+  },
+  {
     id: "thanks",
     re: /ขอบคุณ|ขอบใจ|แต๊งกิ้ว|\bthank|\bthx\b|\bty\b/i,
     pose: "happy",
