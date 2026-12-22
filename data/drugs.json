@@ -1347,6 +1347,7 @@
       "en": "Aspirin"
     },
     "category": "nsaids",
+    "photo": "images/aspirin.jpg",
     "status": "draft",
     "brandNames": [
       "Aspent",
@@ -1474,6 +1475,12 @@
         "url": "https://doi.org/10.1016/j.jacc.2005.01.045"
       }
     ],
+    "photoCredit": {
+      "author": "Ragesoss",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Regular_strength_enteric_coated_aspirin_tablets.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "การวิเคราะห์อภิมานจากข้อมูลผู้ป่วยรายบุคคลของ Antithrombotic Trialists' Collaboration แยกผลออกเป็นสองกลุ่มอย่างชัดเจน ในผู้ที่เคยเป็นโรคหลอดเลือดมาแล้ว (16 การทดลอง 17,000 คน) แอสไพรินลดเหตุการณ์หลอดเลือดรุนแรงจาก 8.2% เหลือ 6.7% ต่อปี (p<0.0001) ลดอัมพาตรวมจาก 2.54% เหลือ 2.08% ต่อปี (p=0.002) และลดเหตุการณ์หลอดเลือดหัวใจจาก 5.3% เหลือ 4.3% ต่อปี (p<0.0001) ส่วนในผู้ที่ยังไม่เคยเป็น (6 การทดลอง 95,000 คน) ประโยชน์เล็กกว่ามาก คือลดเหตุการณ์หลอดเลือดรุนแรงลง 12% จาก 0.57% เหลือ 0.51% ต่อปี มาจากการลดหัวใจขาดเลือดชนิดไม่เสียชีวิตเป็นหลัก ขณะที่อัตราตายจากหลอดเลือดไม่ต่างกัน (0.19% เทียบ 0.19%) คะแนนเต็มนี้จึงหมายถึงการใช้ในผู้ที่เคยเป็นโรคมาแล้ว ไม่ใช่การกินป้องกันเองในคนทั่วไป",
@@ -1602,6 +1609,7 @@
       "en": "Amoxicillin"
     },
     "category": "antibiotics",
+    "photo": "images/amoxicillin.jpg",
     "brandNames": [
       "Amoxil",
       "Ibiamox",
@@ -1749,6 +1757,12 @@
         "url": "https://www.gov.uk/government/publications/uk-aware-antibiotic-classification/uk-access-watch-reserve-and-other-classification-for-antibiotics-uk-aware-antibiotic-classification"
       }
     ],
+    "photoCredit": {
+      "author": "Henrysz",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Amoxicillin_500mg_capsules_on_a_plate_(Sandoz).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "ได้ผลดีกว่ายาหลอกในเด็กที่เป็นปอดอักเสบไม่รุนแรง (OR ของการรักษาล้มเหลว 0.73; 95% CI 0.62–0.86; 4 การทดลอง) และไม่พบความต่างชัดเจนเมื่อเทียบกับยาปฏิชีวนะตัวอื่น (OR ของการหาย 0.88; 0.56–1.38; 15 การทดลอง) แต่ในกลุ่มที่มีผลเพาะเชื้อ กำจัดเชื้อได้น้อยกว่ายาเปรียบเทียบ (OR 0.53; 0.32–0.87) เรื่องระยะเวลา ในเด็กปอดอักเสบ 824 คน การกิน 3 วันไม่ด้อยกว่า 7 วัน (ต้องให้ยาซ้ำ 12.5% เท่ากัน) แต่ไอนานกว่าเล็กน้อย 12 เทียบกับ 10 วัน",
@@ -1862,6 +1876,7 @@
       "en": "Azithromycin"
     },
     "category": "antibiotics",
+    "photo": "images/azithromycin.jpg",
     "brandNames": [
       "Zithromax",
       "Zithrex",
@@ -2029,6 +2044,12 @@
         "url": "https://www.gov.uk/government/publications/uk-aware-antibiotic-classification/uk-access-watch-reserve-and-other-classification-for-antibiotics-uk-aware-antibiotic-classification"
       }
     ],
+    "photoCredit": {
+      "author": "Anonymous1941",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Zithromax_(Azithromycin)_tablets.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 3,
       "th": "ในการติดเชื้อทางเดินหายใจส่วนล่าง Cochrane รวม 15 การทดลอง ผู้ป่วย 2,496 คน พบว่าการรักษาล้มเหลวไม่ต่างจากยาปฏิชีวนะอื่น (RR 1.09; 0.64–1.85) ดูดีกว่าเฉพาะกลุ่มหลอดลมอักเสบเฉียบพลัน (RR 0.63; 0.45–0.88) แต่มีเพียง 3 ใน 16 การทดลองที่ปกปิดการจัดกลุ่มได้ดีพอ ในหนองในเทียมที่ทวารหนัก การให้ครั้งเดียวแพ้ doxycycline 7 วันชัดเจน (หาย 76.4% เทียบกับ 96.9%) จุดที่สำคัญที่สุดสำหรับไทยคือเชื้อดื้อยา: S. pneumoniae ในผู้ใหญ่ 6 ประเทศเอเชียรวมไทยดื้อแมคโครไลด์ 66.8% และ Mycoplasma pneumoniae ในเอเชียดื้อ 63% เทียบกับ 3% ในยุโรป",
@@ -2142,6 +2163,7 @@
       "en": "Amoxicillin/Clavulanate"
     },
     "category": "antibiotics",
+    "photo": "images/amoxicillin-clavulanate.jpg",
     "status": "draft",
     "brandNames": [
       "Augmentin",
@@ -2269,6 +2291,12 @@
         "url": "https://doi.org/10.1503/cmaj.140848"
       }
     ],
+    "photoCredit": {
+      "author": "Sage Ross",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Generic_amoxicillin-clavulanic_acid_tablets_with_875mg_amoxicillin.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในเด็กอายุต่ำกว่า 2 ปีที่เป็นหูชั้นกลางอักเสบเฉียบพลัน อาการหายเร็วกว่ายาหลอก โดยที่วันที่ 7 หายแล้ว 80% เทียบกับ 74% ในกลุ่มยาหลอก และการหายแบบคงที่ที่วันที่ 7 อยู่ที่ 67% ในกลุ่มที่ได้ยา ส่วนในไซนัสอักเสบจากแบคทีเรียในเด็ก งานวิจัยคัดกรองเด็ก 2,135 คนแต่พบเข้าเกณฑ์เพียง 139 คน (6.5%) และสุ่มได้ 56 คน กลุ่มตัวอย่างเล็กจนสรุปได้จำกัด",
@@ -2582,6 +2610,7 @@
       "en": "Cephalexin"
     },
     "category": "antibiotics",
+    "photo": "images/cephalexin.jpg",
     "status": "draft",
     "brandNames": [
       "Keflex",
@@ -2701,6 +2730,12 @@
         "url": "https://doi.org/10.1016/j.jinf.2021.05.037"
       }
     ],
+    "photoCredit": {
+      "author": "Sage Ross",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_course_of_green_cefalexin_pills.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในผู้ป่วยเซลลูไลติสที่ไม่มีหนอง 500 คน การเพิ่ม trimethoprim-sulfamethoxazole เข้าไปกับเซฟาเล็กซินไม่ได้ช่วยให้หายดีขึ้นอย่างมีนัยสำคัญ โดยหายทางคลินิก 83.5% ในกลุ่มที่ได้ยาสองตัว แปลว่าเซฟาเล็กซินเดี่ยวเพียงพอแล้วในผู้ป่วยกลุ่มนี้ ในแผลติดเชื้อไม่ซับซ้อนในเด็ก 200 คน ซึ่ง 69% เพาะเชื้อได้ MRSA เซฟาเล็กซินกับคลินดามัยซินให้ผลใกล้เคียงกัน (ดีขึ้น 94% เทียบกับ 97% ที่ 48–72 ชั่วโมง, P=.50) และทุกคนหายภายใน 7 วัน",
@@ -2784,6 +2819,7 @@
       "en": "Ceftriaxone"
     },
     "category": "antibiotics",
+    "photo": "images/ceftriaxone.jpg",
     "status": "draft",
     "brandNames": [
       "Rocephin",
@@ -2902,6 +2938,12 @@
         "url": "https://doi.org/10.1016/j.jinf.2024.106202"
       }
     ],
+    "photoCredit": {
+      "author": "BarbariSka88",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%84%D1%82%D1%80%D0%B8%D0%B0%D0%BA%D1%81%D0%BE%D0%BD_1.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
     "efficacy": {
       "score": 5,
       "th": "ในหนองในแท้ การทดลองสุ่มผู้ป่วย 720 คนเทียบกับ gentamicin พบว่าเซฟไตรอะโซนกำจัดเชื้อได้ 98% (299 จาก 306 คน) ที่ 2 สัปดาห์หลังรักษา ซึ่งเป็นเหตุผลที่ยังเป็นยาหลักของโรคนี้ ส่วนการใช้ป้องกันปอดอักเสบจากเครื่องช่วยหายใจในผู้ป่วยบาดเจ็บสมอง การทดลองสุ่มผู้ป่วย 345 คนให้ผลที่ต้องอ่านฉบับเต็มเพื่อสรุป",
@@ -2985,6 +3027,7 @@
       "en": "Clarithromycin"
     },
     "category": "antibiotics",
+    "photo": "images/clarithromycin.jpg",
     "status": "draft",
     "brandNames": [
       "Klacid",
@@ -3107,6 +3150,11 @@
         "url": "https://doi.org/10.1111/bcpt.13343"
       }
     ],
+    "photoCredit": {
+      "author": "WODUP",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Clarithromycin_caplets.jpg"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในโรคกระเพาะจากเชื้อ H. pylori การทดลองสุ่มผู้ป่วย 127 คนพบว่าสูตร bismuth quadruple แบบปรับปรุงกำจัดเชื้อได้ดีกว่าสูตรสามตัวมาตรฐานที่มีคลาริโทรมัยซินอย่างมีนัยสำคัญ (95% เทียบกับสูตรมาตรฐาน) สะท้อนว่าเชื้อดื้อยากลุ่มนี้มากขึ้นจนสูตรดั้งเดิมเริ่มใช้ไม่ได้ผลในหลายพื้นที่ ส่วนในปอดอักเสบชุมชน การทดลองสุ่มผู้ป่วย 278 คน (ACCESS) ศึกษาการเพิ่มคลาริโทรมัยซินเข้ากับการรักษามาตรฐานเพื่อลดการอักเสบในระยะแรก",
@@ -3205,6 +3253,7 @@
       "en": "Norfloxacin"
     },
     "category": "antibiotics",
+    "photo": "images/norfloxacin.jpg",
     "status": "draft",
     "brandNames": [
       "Noroxin",
@@ -3325,6 +3374,12 @@
         "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
       }
     ],
+    "photoCredit": {
+      "author": "Leiem",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Norfloxacin_sample.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 3,
       "th": "ในผู้ป่วยตับแข็งระยะท้าย การทดลองสุ่มพบว่าอัตราตายที่ 6 เดือนไม่ต่างกันอย่างมีนัยสำคัญในการวิเคราะห์หลัก (14.8% เทียบกับ 19.7% ในกลุ่มยาหลอก, P=.21) แต่เมื่อวิเคราะห์โดยคิดการปลูกถ่ายตับเป็นเหตุการณ์แข่งขัน กลุ่มที่ได้ยามีอัตราตายสะสมต่ำกว่าอย่างมีนัยสำคัญ (SHR 0.59; 95% CI 0.35–0.99) ส่วนการป้องกันกระเพาะปัสสาวะอักเสบซ้ำในผู้หญิง มีการทดลองเทียบยาหลอกในผู้เข้าร่วมเพียง 30 คน ซึ่งเล็กเกินกว่าจะสรุปได้หนักแน่น",
@@ -3408,6 +3463,7 @@
       "en": "Ciprofloxacin"
     },
     "category": "antibiotics",
+    "photo": "images/ciprofloxacin.jpg",
     "status": "draft",
     "brandNames": [
       "Cipro",
@@ -3530,6 +3586,12 @@
         "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
       }
     ],
+    "photoCredit": {
+      "author": "Shorelander",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciprofloxacin.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในผู้หญิงที่เป็นกรวยไตอักเสบเฉียบพลัน การทดลองสุ่ม 248 คนพบว่าการให้ยา 7 วันไม่ด้อยกว่า 14 วัน โดยหายทางคลินิกระยะสั้น 97% เทียบกับ 96% และประสิทธิผลสะสมระยะยาว 93% เท่ากันทั้งสองกลุ่ม ซึ่งเป็นหลักฐานสำคัญที่ทำให้คอร์สสั้นลงได้ ในการติดเชื้อทางเดินปัสสาวะแบบไม่ซับซ้อน การทดลองเทียบกับ sulopenem พบว่าเมื่อเชื้อยังไวต่อยา ซิโปรฟลอกซาซินได้ผล 78.6% ซึ่งสูงกว่า sulopenem",
@@ -3628,6 +3690,7 @@
       "en": "Levofloxacin"
     },
     "category": "antibiotics",
+    "photo": "images/levofloxacin.jpg",
     "status": "draft",
     "brandNames": [
       "Cravit",
@@ -3750,6 +3813,12 @@
         "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics"
       }
     ],
+    "photoCredit": {
+      "author": "Yoshi 2012",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%A9%E3%83%93%E3%83%83%E3%83%88%E9%8C%A0250mg(%E7%AC%AC%E4%B8%80%E4%B8%89%E5%85%B1%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในการป้องกันวัณโรคดื้อยาหลายขนาน การทดลองสุ่มผู้สัมผัสโรค 2,041 คนพบว่ากลุ่มที่ได้ลีโวฟลอกซาซินเกิดวัณโรคยืนยัน 6 คน (0.6%) เทียบกับ 11 คน (1.1%) ในกลุ่มยาหลอก ในการติดเชื้อทางเดินปัสสาวะที่ซับซ้อนและกรวยไตอักเสบ การทดลองในผู้ป่วย 317 คนพบว่าคอร์สสั้น (ขนาดรวมเฉลี่ย 3,555 มก.) ได้ผลทางคลินิก 89.87% ไม่ด้อยกว่าคอร์สมาตรฐานที่ 89.31% และผลด้านจุลชีววิทยาก็ใกล้เคียงกัน",
@@ -3848,6 +3917,7 @@
       "en": "Doxycycline"
     },
     "category": "antibiotics",
+    "photo": "images/doxycycline.jpg",
     "status": "draft",
     "brandNames": [
       "Vibramycin",
@@ -3967,6 +4037,11 @@
         "url": "https://doi.org/10.1128/AAC.38.12.2798"
       }
     ],
+    "photoCredit": {
+      "author": "NIAID",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Doxycycline_pills.jpg"
+    },
     "efficacy": {
       "score": 5,
       "th": "ในสครับไทฟัสรุนแรง การทดลองในผู้ป่วย 794 คนที่ประเทศอินเดียพบว่าการให้ด็อกซีไซคลินร่วมกับอะซิโทรมัยซินทางหลอดเลือดดำได้ผลดีกว่าด็อกซีไซคลินเดี่ยว โดยเกิดผลลัพธ์ไม่พึงประสงค์รวม 33% เทียบกับ 47% ในกลุ่มที่ได้ด็อกซีไซคลินอย่างเดียว ส่วนในหนองในเทียมที่อวัยวะเพศ การทดลองในผู้เข้าร่วม 567 คนพบว่าด็อกซีไซคลินไม่มีการรักษาล้มเหลวเลยแม้แต่รายเดียว เทียบกับอะซิโทรมัยซินที่ล้มเหลว 3.2%",
@@ -4065,6 +4140,7 @@
       "en": "Clindamycin"
     },
     "category": "antibiotics",
+    "photo": "images/clindamycin.jpg",
     "status": "draft",
     "brandNames": [
       "Dalacin C",
@@ -4188,6 +4264,12 @@
         "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050162s108lbl.pdf"
       }
     ],
+    "photoCredit": {
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Clindamycin.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
     "efficacy": {
       "score": 4,
       "th": "ในการติดเชื้อที่ผิวหนังแบบไม่ซับซ้อน การทดลองสุ่มผู้ป่วย 524 คน ซึ่ง 29.6% เป็นเด็ก เทียบคลินดามัยซินกับ trimethoprim-sulfamethoxazole โดยมีทั้งฝี เซลลูไลติส และแบบผสม เพาะเชื้อพบ S. aureus ใน 41.4% ในฝีขนาดเล็ก การทดลองในผู้เข้าร่วม 786 คนพบว่าอัตราหายของกลุ่มคลินดามัยซินใกล้เคียงกับกลุ่ม TMP-SMX (221 จาก 266 คน หรือราว 83%) ทั้งที่เพาะเชื้อพบ MRSA ถึง 49.4%",
@@ -4271,6 +4353,7 @@
       "en": "Metamizole (dipyrone)"
     },
     "category": "other-analgesics",
+    "photo": "images/metamizole.jpg",
     "status": "draft",
     "brandNames": [
       "Novalgin",
@@ -4397,6 +4480,12 @@
         "url": "https://doi.org/10.1111/j.1365-2125.2012.04304.x"
       }
     ],
+    "photoCredit": {
+      "author": "Wesalius",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Metamizole_500mg-1ml_vials_yellow_background.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "การทบทวนของ Cochrane รวม 8 การทดลอง ผู้เข้าร่วม 809 คน พบว่าผู้ที่ได้ยาชนิดกินขนาด 500 มก. ครั้งเดียวหลังผ่าตัด มากกว่า 70% บรรเทาปวดได้อย่างน้อยครึ่งหนึ่งในช่วง 4–6 ชั่วโมง เทียบกับ 30% ในกลุ่มยาหลอก คิดเป็น NNT 2.4 (95% CI 1.8–3.1) ซึ่งถือว่าดีมากสำหรับยาแก้ปวดครั้งเดียว และผู้ที่ต้องใช้ยาแก้ปวดเสริมมีเพียง 7% เทียบกับ 34% ในกลุ่มยาหลอก ส่วนในอาการปวดนิ่วในไต การทบทวน 11 การทดลอง ผู้ป่วย 1,053 คน พบว่าได้ผลใกล้เคียงยาแก้ปวดตัวอื่น แต่การฉีดเข้ากล้ามได้ผลน้อยกว่าไดโคลฟีแนค 75 มก. และการฉีดเข้าหลอดเลือดดำได้ผลดีกว่าการฉีดเข้ากล้าม",
@@ -4480,6 +4569,7 @@
       "en": "Influenza vaccine"
     },
     "category": "vaccines",
+    "photo": "images/influenza-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "inactivated",
@@ -4613,6 +4703,11 @@
         "url": "https://doi.org/10.1016/S2213-2600(21)00409-4"
       }
     ],
+    "photoCredit": {
+      "author": "Prefeitura Campinas",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Flu_vaccine_vial_(2021)_A.jpg"
+    },
     "efficacy": {
       "score": 3,
       "th": "ในผู้สูงอายุ 65 ปีขึ้นไป การทดลองสุ่มผู้เข้าร่วม 31,989 คนพบว่าวัคซีนขนาดสูงป้องกันได้ดีกว่าขนาดมาตรฐาน โดยพบไข้หวัดใหญ่ที่ยืนยันทางห้องปฏิบัติการ 1.4% ในกลุ่มขนาดสูง เทียบกับ 1.9% ในกลุ่มขนาดมาตรฐาน ส่วนในผู้ใหญ่สุขภาพดี Cochrane รวม 52 การทดลอง ผู้เข้าร่วมกว่า 80,000 คน ซึ่งเป็นหลักฐานที่ครอบคลุมที่สุดในขณะนี้ ภาพรวมคือวัคซีนช่วยได้จริงแต่ไม่ได้ป้องกันทุกคน และผลต่างกันไปในแต่ละปีตามความตรงของสายพันธุ์",
@@ -4633,6 +4728,7 @@
       "en": "HPV vaccine"
     },
     "category": "vaccines",
+    "photo": "images/hpv-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "subunit",
@@ -4772,6 +4868,12 @@
         "url": "https://doi.org/10.1542/peds.2014-4199"
       }
     ],
+    "photoCredit": {
+      "author": "melvil",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:HPV-vaccine-_Gardasil2016JAPAN.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "ในสวีเดน การติดตามเด็กหญิงและผู้หญิงจนถึงอายุ 31 ปีพบว่าอุบัติการณ์สะสมของมะเร็งปากมดลูกอยู่ที่ 47 รายต่อ 100,000 คนในกลุ่มที่ได้วัคซีน เทียบกับ 94 รายต่อ 100,000 คนในกลุ่มที่ไม่ได้รับ ซึ่งเป็นหลักฐานโดยตรงว่าวัคซีนป้องกันมะเร็งได้จริง ส่วนการทดลองดั้งเดิมพบประสิทธิภาพป้องกันรอยโรคก่อนมะเร็งระดับรุนแรงถึง 98% ในกลุ่มที่ยังไม่เคยติดเชื้อ แต่เหลือ 44% เมื่อนับรวมผู้ที่เคยติดเชื้อมาก่อน ซึ่งอธิบายว่าทำไมจึงควรฉีดตั้งแต่อายุน้อย",
@@ -4792,6 +4894,7 @@
       "en": "Herpes zoster vaccine"
     },
     "category": "vaccines",
+    "photo": "images/herpes-zoster-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "subunit",
@@ -4930,6 +5033,12 @@
         "url": "https://doi.org/10.1016/j.vaccine.2018.05.110"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shingrix.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "ในผู้ที่อายุ 50 ปีขึ้นไป การทดลองสุ่มผู้เข้าร่วม 15,411 คนพบงูสวัดเพียง 6 รายในกลุ่มวัคซีน เทียบกับ 210 รายในกลุ่มยาหลอก คิดเป็นอัตรา 0.3 เทียบกับ 9.1 ต่อ 1,000 คน-ปี และในผู้ที่อายุ 70 ปีขึ้นไป ซึ่งเป็นกลุ่มที่วัคซีนมักได้ผลน้อยลง การทดลองในผู้เข้าร่วม 13,900 คนยังได้ประสิทธิภาพถึง 89.8% (95% CI 84 ขึ้นไป) โดยพบงูสวัด 23 รายเทียบกับ 223 ราย",
@@ -4950,6 +5059,7 @@
       "en": "Pneumococcal vaccine (adults)"
     },
     "category": "vaccines",
+    "photo": "images/pneumococcal-vaccine-adult.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "subunit",
@@ -5092,6 +5202,12 @@
         "url": "https://doi.org/10.1016/j.vaccine.2011.05.031"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pneumococcal_polysaccharide_vaccine_(PPV23).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "การทดลองสุ่มผู้สูงอายุ 84,496 คนในเนเธอร์แลนด์พบว่า PCV13 ป้องกันปอดอักเสบชุมชนจากสายพันธุ์ในวัคซีนได้ 45.6% (95.2% CI 21.8–62.5) และป้องกันการติดเชื้อนิวโมคอคคัสชนิดรุนแรงได้ 75.0% (95% CI 41.4–90.8) แต่ไม่ได้ป้องกันปอดอักเสบจากทุกสาเหตุ (5.1%) ส่วนวัคซีนชนิดโพลีแซ็กคาไรด์ Cochrane รวม 18 การทดลอง ผู้เข้าร่วม 64,852 คน พบหลักฐานหนักแน่นว่าป้องกันการติดเชื้อชนิดรุนแรงได้ (OR 0.26; 95% CI 0.14–0.45)",
@@ -5112,6 +5228,7 @@
       "en": "Dengue vaccine"
     },
     "category": "vaccines",
+    "photo": "images/dengue-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "live",
@@ -5247,6 +5364,12 @@
         "url": "https://doi.org/10.1093/infdis/jiae222"
       }
     ],
+    "photoCredit": {
+      "author": "Agência Brasília",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:08_02_2024_-_Vacina_contra_a_dengue_chega_ao_DF._Saiba_tudo_sobre_a_vacina%C3%A7%C3%A3o_(53517241213).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "การทดลองสุ่มเด็กและวัยรุ่น 20,071 คนในพื้นที่ระบาดพบประสิทธิภาพโดยรวม 80.9% (95% CI 75.2–85.3) ในปีแรก เมื่อติดตามครบ 3 ปี ประสิทธิภาพสะสมลดลงเหลือ 62.0% (95% CI 56.6–66.7) ต่อไข้เลือดออกที่ยืนยันด้วยไวรัส แต่ยังป้องกันการนอนโรงพยาบาลได้ถึง 83.6% (76.8–88.4) ซึ่งเป็นผลลัพธ์ที่สำคัญกว่า ในผู้ที่ไม่เคยติดเชื้อมาก่อนประสิทธิภาพอยู่ที่ 54.3% ต่อการป่วย และ 77.1% ต่อการนอนโรงพยาบาล",
@@ -5267,6 +5390,7 @@
       "en": "RSV vaccine"
     },
     "category": "vaccines",
+    "photo": "images/rsv-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "subunit",
@@ -5400,6 +5524,12 @@
         "url": "https://doi.org/10.1093/cid/ciad707"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Respiratory_syncytial_virus_vaccine_in_container_(UK_2024).jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
     "efficacy": {
       "score": 5,
       "th": "การทดลองสุ่มผู้สูงอายุ 24,966 คนพบประสิทธิภาพ 82.6% (96.95% CI 57.9–94.1) ต่อโรคทางเดินหายใจส่วนล่างจากอาร์เอสวีที่ยืนยันด้วย RT-PCR โดยพบ 7 รายในกลุ่มวัคซีนเทียบกับ 40 รายในกลุ่มยาหลอก วัคซีนอีกยี่ห้อในผู้เข้าร่วม 34,284 คนพบ 11 รายเทียบกับ 33 ราย เมื่อติดตามครบ 2 ฤดูกาล ประสิทธิภาพของเข็มเดียวลดลงเหลือ 67.2% (97.5% CI 48.2–80.0) และ 78.8% ต่อโรครุนแรง ซึ่งยังถือว่าดี",
@@ -5420,6 +5550,7 @@
       "en": "Tdap / dT vaccine"
     },
     "category": "vaccines",
+    "photo": "images/tdap-dt-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "toxoid",
@@ -5561,6 +5692,12 @@
         "url": "https://doi.org/10.4161/hv.9961"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:ADACEL_suspension_for_injection_in_pre-filled_syringe_and_box.jpg",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
     "efficacy": {
       "score": 4,
       "th": "หลักฐานที่หนักแน่นที่สุดมาจากอังกฤษ หลังเริ่มโครงการฉีดในหญิงตั้งครรภ์ช่วงการระบาดปี 2555 จำนวนผู้ป่วยไอกรนที่ยืนยันแล้วในช่วง 9 เดือนแรกของปี 2556 ลดลง 78% เทียบกับช่วงเดียวกันของปี 2555 (จาก 328 เหลือ 72 ราย) และการนอนโรงพยาบาลลดลงในสัดส่วนใกล้เคียงกัน (จาก 440 เหลือ 140 ครั้ง) ส่วนการทดลองในวัยรุ่นและผู้ใหญ่ 2,781 คนพบว่าวัคซีนปลอดภัยและกระตุ้นภูมิได้ดี",
@@ -5581,6 +5718,7 @@
       "en": "IPD / PCV vaccine (children)"
     },
     "category": "vaccines",
+    "photo": "images/pcv-vaccine-children.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "subunit",
@@ -5736,6 +5874,12 @@
         "url": "https://doi.org/10.1016/S0140-6736(09)61208-3"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prevenar_13.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "การทดลองสุ่มเด็ก 37,868 คนในแคลิฟอร์เนียพบประสิทธิภาพ 97.4% (95% CI 82.7–99.9) ต่อการติดเชื้อชนิดรุนแรงจากสายพันธุ์ในวัคซีนในเด็กที่ได้วัคซีนครบ และ 93.9% ในการวิเคราะห์แบบตั้งใจรักษา ส่วน Cochrane รวม 6 การทดลอง เด็กที่ได้วัคซีน 57,015 คน พบประสิทธิภาพต่อการติดเชื้อรุนแรงจากสายพันธุ์ในวัคซีน 80% (95% CI 58–90) ต่อการติดเชื้อรุนแรงทุกสายพันธุ์ 58% (29–75) และต่อปอดอักเสบที่ยืนยันด้วยภาพรังสี 27% (15–36) ซึ่งสะท้อนว่าป้องกันโรครุนแรงได้ดีกว่าโรคทั่วไป",
@@ -5911,6 +6055,7 @@
       "en": "Varicella vaccine"
     },
     "category": "vaccines",
+    "photo": "images/varicella-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "live",
@@ -6052,6 +6197,12 @@
         "url": "https://doi.org/10.1016/j.vaccine.2009.05.056"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Varivax_vial.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 4,
       "th": "การวิเคราะห์อภิมานระดับโลกพบว่าวัคซีนเข็มเดียวป้องกันอีสุกอีใสทุกระดับได้ 81% (95% CI 78–84) และป้องกันอีสุกอีใสระดับปานกลางถึงรุนแรงได้ 98% (95% CI 97–99) โดยค่ามัธยฐานของการป้องกันโรครุนแรงอยู่ที่ 100% ส่วนการฉีด 2 เข็มป้องกันอีสุกอีใสทุกระดับได้ 92% (95% CI 88–95) การติดตาม 10 ปีในเด็กพบว่าผู้ที่ได้ 2 เข็มเกิดอีสุกอีใสน้อยกว่าผู้ที่ได้เข็มเดียวถึง 3.3 เท่า (2.2% เทียบกับ 7.3%)",
@@ -6072,6 +6223,7 @@
       "en": "Hepatitis A vaccine"
     },
     "category": "vaccines",
+    "photo": "images/hepatitis-a-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "inactivated",
@@ -6212,6 +6364,12 @@
         "url": "https://doi.org/10.1080/21645515.2022.2161789"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Havrix_junior_mondose_(hepatitis_A).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "การทดลองสุ่มเด็ก 1,037 คน แบ่งเป็นกลุ่มวัคซีน 519 คนและกลุ่มยาหลอก 518 คน พบว่าตั้งแต่วันที่ 50 หลังฉีดเป็นต้นไป เกิดตับอักเสบเอที่มีอาการชัดเจน 25 รายในกลุ่มยาหลอก และไม่มีเลยในกลุ่มวัคซีน (P<0.001) คิดเป็นประสิทธิภาพ 100% ซึ่งเป็นตัวเลขที่พบได้ยากมากในวัคซีนใด ๆ ส่วนการศึกษาระยะยาวพบว่าภูมิคุ้มกันหลังฉีดครบ 2 เข็มคงอยู่ได้หลายสิบปี",
@@ -6232,6 +6390,7 @@
       "en": "Rotavirus vaccine"
     },
     "category": "vaccines",
+    "photo": "images/rotavirus-vaccine.jpg",
     "kind": "vaccine",
     "status": "draft",
     "vaccineType": "live",
@@ -6372,6 +6531,12 @@
         "url": "https://doi.org/10.1097/01.inf.0000254391.71103.e8"
       }
     ],
+    "photoCredit": {
+      "author": "Whispyhistory",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rotarix.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "efficacy": {
       "score": 5,
       "th": "การทดลองในละตินอเมริกาพบว่าวัคซีนป้องกันท้องเสียรุนแรงจากเชื้อโรต้าและการนอนโรงพยาบาลจากเชื้อโรต้าได้ 85% (P<0.001) และป้องกันได้ 100% สำหรับกรณีที่รุนแรงมาก นอกจากนี้ยังลดการนอนโรงพยาบาลจากท้องเสียทุกสาเหตุลง 42% (95% CI 29–53) ซึ่งสะท้อนว่าเชื้อโรต้าเป็นสาเหตุหลักของท้องเสียรุนแรงในเด็กเล็กจริง การทดลองของวัคซีนอีกยี่ห้อในทารก 68,038 คนก็ยืนยันผลในทิศทางเดียวกัน",

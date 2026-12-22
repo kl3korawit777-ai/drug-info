@@ -616,7 +616,7 @@
     figuresEl.innerHTML = "";
 
     var shots = [];
-    if (drug.photo) shots.push({ src: drug.photo, key: "photoAlt" });
+    if (drug.photo) shots.push({ src: drug.photo, key: drug.kind === "vaccine" ? "photoAltVaccine" : "photoAlt", credit: drug.photoCredit });
 
     if (!shots.length) {
       figuresEl.hidden = true;
@@ -644,6 +644,23 @@
       cap.textContent = I18N.t(shot.key);
       fig.appendChild(img);
       fig.appendChild(cap);
+      // Licence credit: "Photo: author · CC BY-SA 4.0 · Wikimedia Commons"
+      var cr = shot.credit;
+      if (cr && /^https:\/\//.test(cr.source)) {
+        var credit = document.createElement("p");
+        credit.className = "detail-credit";
+        credit.appendChild(document.createTextNode(I18N.t("photoBy") + " " + cr.author + " · "));
+        var lic = document.createElement(cr.licenseUrl && /^https:\/\//.test(cr.licenseUrl) ? "a" : "span");
+        lic.textContent = cr.license;
+        if (lic.tagName === "A") { lic.href = cr.licenseUrl; lic.target = "_blank"; lic.rel = "noopener license"; }
+        credit.appendChild(lic);
+        credit.appendChild(document.createTextNode(" · "));
+        var src = document.createElement("a");
+        src.href = cr.source; src.target = "_blank"; src.rel = "noopener";
+        src.textContent = /wikimedia\.org/.test(cr.source) ? "Wikimedia Commons" : I18N.t("photoSource");
+        credit.appendChild(src);
+        fig.appendChild(credit);
+      }
       figuresEl.appendChild(fig);
     });
   }

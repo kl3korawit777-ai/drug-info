@@ -76,6 +76,13 @@ const base = {
   name: biRequired,
   category: z.string().max(60).nullable().optional(),
   photo: z.string().max(300).optional(),
+  // Who took the photo and under what licence (for photos from Wikimedia Commons etc.)
+  photoCredit: z.object({
+    author: z.string().trim().min(1).max(120),
+    license: z.string().trim().min(1).max(40),
+    licenseUrl: z.string().url().max(300).optional(),
+    source: z.string().url().max(400)
+  }).optional(),
   structure: z.string().max(300).optional(),
   brandNames: z.array(z.string().trim().min(1).max(100)).max(50).default([]),
   synonyms: z.array(z.string().trim().min(1).max(100)).max(50).optional(),

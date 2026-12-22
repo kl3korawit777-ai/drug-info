@@ -18,3 +18,11 @@
 
 วิธีที่ง่ายกว่า: อัปโหลดผ่านหน้า admin (admin.html → แก้ไขยา → ปุ่ม "อัปโหลด")
 รองรับ JPG / PNG / WebP ขนาดไม่เกิน 2 MB — ระบบจะตั้งชื่อไฟล์สุ่มให้เอง
+
+รูปจาก Wikimedia Commons (เพิ่ม 2026-12-22)
+  ชื่อไฟล์ images/<id ยา>.jpg ย่อเหลือด้านยาวไม่เกิน 800 px
+  ทุกรูปต้องมีฟิลด์ "photoCredit" ใน data/drugs.json:
+    { "author": "...", "license": "CC BY-SA 4.0", "licenseUrl": "https://...", "source": "https://commons.wikimedia.org/wiki/File:..." }
+  หน้ารายละเอียดจะแสดง "ภาพ: ผู้ถ่าย · สัญญาอนุญาต · Wikimedia Commons" ใต้รูปให้เอง
+  (สัญญาอนุญาต CC BY / CC BY-SA ต้องให้เครดิตผู้ถ่ายเสมอ ห้ามลบเครดิตออก)
+  ยังไม่มีรูป: dicloxacillin, ev71-vaccine

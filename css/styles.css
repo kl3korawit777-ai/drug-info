@@ -656,6 +656,16 @@ main { flex: 1; }
   color: var(--muted);
   border-top: 1px solid var(--border);
 }
+.detail-credit {
+  margin: 0;
+  padding: 0 12px 10px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.detail-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.detail-credit a:hover { color: var(--accent); }
 
 @media (min-width: 901px) and (max-width: 1180px) {
   .detail-layout,
