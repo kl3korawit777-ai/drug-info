@@ -53,6 +53,8 @@ npm run export         # publish: เขียน data/*.json ใหม่จา
 หน้าจัดการข้อมูล (editor+): http://localhost:8000/admin.html — เพิ่ม/แก้/ลบยา+หมวด แล้วกด “เผยแพร่”
 
 Auth API: `POST /api/auth/register` (member) · `POST /api/auth/login` · `POST /api/auth/logout` · `GET /api/auth/me`
+
+เข้าสู่ระบบด้วย Google (สมาชิกทั่วไปเท่านั้น): `GET /api/auth/google-config` · `POST /api/auth/google` ตั้ง `GOOGLE_CLIENT_ID` ใน `.env` แล้วปุ่มจะขึ้นในหน้า login เอง บัญชี admin ต้องเข้าด้วยรหัสผ่านเสมอ
 Account API (member+): `GET /api/account/favorites` · `PUT|DELETE /api/account/favorites/:id` · `GET|PUT /api/account/notes/:id`
 Admin API (editor+): `GET|POST /api/admin/drugs` · `GET|PUT|DELETE /api/admin/drugs/:id` · `.../categories` · `POST /api/admin/export` · `POST /api/admin/uploads` (รูป JPG/PNG/WebP ≤ 2 MB)
 

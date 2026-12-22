@@ -1,7 +1,8 @@
 // Auth UI — vanilla port of auth-fuse.tsx (AuthUI / Typewriter / PasswordInput).
 // Split-screen sign-in / sign-up with a typewriter quote panel.
-// NOTE: purely a UI shell — the forms have no backend and only log on submit,
-// exactly like the original component.
+// Email + password go to /api/auth/login|register. "Sign in with Google"
+// uses Google's own button and /api/auth/google; it only shows when the
+// server has a GOOGLE_CLIENT_ID.
 (function () {
   "use strict";
 
@@ -71,8 +72,6 @@
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>';
   var EYE_OFF =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg>';
-  var GOOGLE =
-    '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.57c2.08-1.92 3.27-4.74 3.27-8.09Z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.76c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.84 14.09a6.6 6.6 0 0 1 0-4.18V7.07H2.18a11 11 0 0 0 0 9.86l3.66-2.84Z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1a11 11 0 0 0-9.82 6.07l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38Z"/></svg>';
 
   // ─── State ──────────────────────────────────────────────────────
   var isSignIn = true;
@@ -237,6 +236,10 @@
         invalid_input: "ข้อมูลไม่ถูกต้อง (รหัสผ่านอย่างน้อย 8 ตัว)",
         too_many_attempts: "ลองเข้าสู่ระบบบ่อยเกินไป กรุณารอสักครู่",
         network: "เชื่อมต่อเซิร์ฟเวอร์ไม่ได้",
+        google_invalid: "เข้าสู่ระบบด้วย Google ไม่สำเร็จ ลองใหม่อีกครั้ง",
+        google_unavailable: "ติดต่อ Google ไม่ได้ ลองใหม่อีกครั้ง",
+        google_admin_blocked: "บัญชีผู้ดูแลระบบต้องเข้าด้วยอีเมลและรหัสผ่าน",
+        google_other_account: "อีเมลนี้ผูกกับบัญชี Google อื่นอยู่แล้ว",
         _: "เกิดข้อผิดพลาด (" + (status || "?") + ")"
       },
       en: {
@@ -245,6 +248,10 @@
         invalid_input: "Invalid input (password must be 8+ characters)",
         too_many_attempts: "Too many attempts — please wait a moment",
         network: "Cannot reach the server",
+        google_invalid: "Google sign-in failed. Please try again.",
+        google_unavailable: "Couldn't reach Google. Please try again.",
+        google_admin_blocked: "Admin accounts must sign in with email and password",
+        google_other_account: "This email is already linked to another Google account",
         _: "Something went wrong (" + (status || "?") + ")"
       }
     };
@@ -267,23 +274,87 @@
     switcher.appendChild(switchBtn);
     wrap.appendChild(switcher);
 
+    // Hidden until the server says Google sign-in is set up.
     var divider = el("div", "auth-divider");
     divider.appendChild(el("span", null, t("orContinue")));
+    divider.hidden = true;
     wrap.appendChild(divider);
 
-    var google = el("button", "auth-btn auth-btn-google");
-    google.type = "button";
-    google.innerHTML = GOOGLE + "<span>" + t("google") + "</span>";
-    google.addEventListener("click", function () {
-      console.log("UI: Google button clicked");
-    });
+    var google = el("div", "auth-google");
+    google.hidden = true;
     wrap.appendChild(google);
+    var googleErr = el("p", "auth-error");
+    googleErr.hidden = true;
+    googleErr.setAttribute("role", "alert");
+    wrap.appendChild(googleErr);
+    mountGoogle(divider, google, googleErr);
 
     var back = el("a", "auth-back", t("back"));
     back.href = "home.html";
     wrap.appendChild(back);
 
     return wrap;
+  }
+
+  // ─── Sign in with Google ────────────────────────────────────────
+  var googleReady = null;
+  var googleErrBox = null;
+
+  function loadGoogle() {
+    if (googleReady) return googleReady;
+    googleReady = fetch("/api/auth/google-config")
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (cfg) {
+        if (!cfg.clientId) return null;
+        return new Promise(function (resolve) {
+          var s = document.createElement("script");
+          s.src = "https://accounts.google.com/gsi/client";
+          s.async = true;
+          s.onload = function () {
+            google.accounts.id.initialize({ client_id: cfg.clientId, callback: onGoogleCredential, ux_mode: "popup" });
+            resolve(true);
+          };
+          s.onerror = function () { resolve(null); };
+          document.head.appendChild(s);
+        });
+      })
+      .catch(function () { return null; });
+    return googleReady;
+  }
+
+  function mountGoogle(divider, box, errBox) {
+    googleErrBox = errBox;
+    loadGoogle().then(function (ok) {
+      if (!ok || !box.isConnected) return;
+      divider.hidden = false;
+      box.hidden = false;
+      google.accounts.id.renderButton(box, {
+        theme: "outline", size: "large", shape: "pill", text: "continue_with",
+        width: Math.min(400, box.clientWidth || 320), locale: lang()
+      });
+    });
+  }
+
+  function onGoogleCredential(resp) {
+    var errBox = googleErrBox;
+    if (errBox) errBox.hidden = true;
+    fetch("/api/auth/google", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ credential: resp && resp.credential })
+    })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, status: r.status, data: d }; });
+      })
+      .then(function (res) {
+        if (res.ok) { window.location.href = nextUrl(); return; }
+        throw res;
+      })
+      .catch(function (res) {
+        if (!errBox) return;
+        errBox.textContent = res && res.status ? authError(res.data && res.data.error, res.status) : authError("network");
+        errBox.hidden = false;
+      });
   }
 
   function buildSide() {

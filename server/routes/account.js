@@ -13,6 +13,7 @@ const {
   clearSessionCookie,
   requireAuth
 } = require("../auth");
+const { verifyGoogleIdToken } = require("../google");
 
 const router = express.Router();
 
@@ -83,6 +84,56 @@ router.post("/login", (req, res) => {
   if (!user || !verifyPassword(password, user.password_hash)) {
     return res.status(401).json({ error: "invalid_credentials" });
   }
+
+  clearAttempts(ip);
+  const { sid } = createSession(user.id);
+  setSessionCookie(res, sid);
+  res.json({ user: publicUser(user) });
+});
+
+// ─── Sign in with Google (members only) ─────────────────────────
+// The browser gets an ID token from Google's button and posts it here.
+// Admin accounts never sign in this way: they keep email + password.
+const googleClientId = () => (process.env.GOOGLE_CLIENT_ID || "").trim();
+
+router.get("/google-config", (_req, res) => {
+  res.json({ clientId: googleClientId() || null });
+});
+
+// Password hash for accounts made through Google: not a valid scrypt
+// string, so password sign-in can never succeed for them.
+const NO_PASSWORD = "google-only";
+
+router.post("/google", async (req, res) => {
+  const ip = req.ip || "unknown";
+  if (rateLimited(ip)) return res.status(429).json({ error: "too_many_attempts" });
+  if (!googleClientId()) return res.status(404).json({ error: "google_not_configured" });
+
+  let g;
+  try {
+    g = await verifyGoogleIdToken(req.body && req.body.credential, { clientId: googleClientId() });
+  } catch (err) {
+    if (/^google_certs/.test(err.message)) return res.status(502).json({ error: "google_unavailable" });
+    return res.status(401).json({ error: "google_invalid" });
+  }
+
+  let user = db.prepare("SELECT id, email, role FROM users WHERE google_sub = ?").get(g.sub);
+  if (!user) {
+    const byEmail = db.prepare("SELECT id, email, role, google_sub FROM users WHERE email = ?").get(g.email);
+    if (byEmail) {
+      if (byEmail.role !== "member") return res.status(403).json({ error: "google_admin_blocked" });
+      if (byEmail.google_sub) return res.status(409).json({ error: "google_other_account" });
+      // Google has confirmed this address belongs to the person: link it.
+      db.prepare("UPDATE users SET google_sub = ? WHERE id = ?").run(g.sub, byEmail.id);
+      user = byEmail;
+    } else {
+      const info = db
+        .prepare("INSERT INTO users (email, password_hash, role, google_sub) VALUES (?, ?, 'member', ?)")
+        .run(g.email, NO_PASSWORD, g.sub);
+      user = { id: Number(info.lastInsertRowid), email: g.email, role: "member" };
+    }
+  }
+  if (user.role !== "member") return res.status(403).json({ error: "google_admin_blocked" });
 
   clearAttempts(ip);
   const { sid } = createSession(user.id);

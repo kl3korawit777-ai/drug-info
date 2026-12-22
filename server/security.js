@@ -15,11 +15,13 @@ const helmetMw = helmet({
   contentSecurityPolicy: {
     directives: {
       "default-src": ["'self'"],
-      "script-src": ["'self'", "https://cdnjs.cloudflare.com"],
-      "style-src": ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
+      // accounts.google.com/gsi: the "Sign in with Google" button (login.html).
+      "script-src": ["'self'", "https://cdnjs.cloudflare.com", "https://accounts.google.com/gsi/client"],
+      "style-src": ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com", "https://accounts.google.com/gsi/style"],
+      "frame-src": ["https://accounts.google.com/gsi/"],
       "img-src": ["'self'", "data:", "blob:", "https://images.unsplash.com", "https://cdn.21st.dev"],
       // Panta AI chat Worker (worker/). Set CHAT_ORIGIN in .env once it is deployed.
-      "connect-src": ["'self'"].concat(process.env.CHAT_ORIGIN ? [process.env.CHAT_ORIGIN] : isProd() ? ["https://pharrex-chat.pharrex-chat-worker.workers.dev"] : ["https://pharrex-chat.pharrex-chat-worker.workers.dev", "http://localhost:8787"]),
+      "connect-src": ["'self'", "https://accounts.google.com/gsi/"].concat(process.env.CHAT_ORIGIN ? [process.env.CHAT_ORIGIN] : isProd() ? ["https://pharrex-chat.pharrex-chat-worker.workers.dev"] : ["https://pharrex-chat.pharrex-chat-worker.workers.dev", "http://localhost:8787"]),
       "font-src": ["'self'", "data:", "https://fonts.gstatic.com"],
       "object-src": ["'none'"],
       "base-uri": ["'self'"],
@@ -28,6 +30,8 @@ const helmetMw = helmet({
     }
   },
   crossOriginEmbedderPolicy: false,
+  // Google's sign-in popup must be able to report back to this page.
+  crossOriginOpenerPolicy: { policy: "same-origin-allow-popups" },
   hsts: isProd() ? { maxAge: 15552000, includeSubDomains: true } : false
 });
 

@@ -1414,6 +1414,8 @@ abbr.gloss:focus { outline: 2px solid var(--primary-soft); border-radius: 2px; }
   color: var(--text);
 }
 .auth-btn-google:hover { background: var(--bg); }
+.auth-google { display: flex; justify-content: center; min-height: 44px; }
+.auth-google[hidden], .auth-divider[hidden] { display: none; }
 .auth-error {
   margin: 0;
   padding: 8px 12px;

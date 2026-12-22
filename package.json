@@ -17,7 +17,8 @@
     "static": "node server.js",
     "validate": "node scripts/validate.js",
     "build:schema": "node scripts/build-schema.js",
-    "build:index": "node scripts/build-search-index.js"
+    "build:index": "node scripts/build-search-index.js",
+    "test": "node --test test/google.test.js"
   },
   "dependencies": {
     "express": "^4.21.2",

@@ -86,4 +86,11 @@ db.exec(`
   );
 `);
 
+// Sign in with Google: the account's Google id ("sub"). Added after the
+// first release, so older databases get the column here.
+if (!db.prepare("PRAGMA table_info(users)").all().some((c) => c.name === "google_sub")) {
+  db.exec("ALTER TABLE users ADD COLUMN google_sub TEXT");
+}
+db.exec("CREATE UNIQUE INDEX IF NOT EXISTS users_google_sub ON users(google_sub)");
+
 module.exports = { db, DB_PATH };
