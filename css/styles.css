@@ -1279,6 +1279,18 @@ abbr.gloss:focus { outline: 2px solid var(--primary-soft); border-radius: 2px; }
   color: var(--muted);
 }
 
+.related-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  text-underline-offset: 4px;
+}
+.related-link:hover { color: var(--primary); }
+
 .welcome-foot {
   padding: 20px clamp(20px, 5vw, 56px) 28px;
   text-align: center;

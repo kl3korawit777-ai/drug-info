@@ -132,6 +132,7 @@
       wDrugs: "รายการยา",
       wCats: "หมวดหมู่",
       wBil: "สองภาษา",
+      linkKnowledgeBase: "บทเรียนใน Knowledge Base",
       wSignin: "เข้าสู่ระบบสำหรับผู้ดูแล",
       disclaimer:
         "ข้อมูลนี้เพื่อการศึกษาเท่านั้น ไม่ใช่คำแนะนำทางการแพทย์ โปรดปรึกษาแพทย์หรือเภสัชกรก่อนใช้ยา"
@@ -265,6 +266,7 @@
       wDrugs: "drug entries",
       wCats: "categories",
       wBil: "bilingual",
+      linkKnowledgeBase: "Lessons in Knowledge Base",
       wSignin: "Staff sign in",
       disclaimer:
         "This information is for educational purposes only and is not medical advice. Consult a doctor or pharmacist before use."
